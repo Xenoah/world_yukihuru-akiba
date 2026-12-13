@@ -1,0 +1,38 @@
+[
+  {
+    "mode": "low",
+    "canvas": [
+      758,
+      455
+    ],
+    "frames": 6,
+    "totalMs": 1716.3999999985099,
+    "fps": 3.4956886506672156,
+    "stats": {
+      "frame": 26,
+      "calls": 65,
+      "triangles": 124646,
+      "points": 22098,
+      "lines": 0,
+      "reflected": 69160
+    }
+  },
+  {
+    "mode": "high",
+    "canvas": [
+      960,
+      576
+    ],
+    "frames": 6,
+    "totalMs": 5289.800000000745,
+    "fps": 1.1342583840597291,
+    "stats": {
+      "frame": 54,
+      "calls": 84,
+      "triangles": 171634,
+      "points": 44598,
+      "lines": 0,
+      "reflected": 131646
+    }
+  }
+]

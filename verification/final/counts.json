@@ -1,0 +1,65 @@
+{
+  "final/home": {
+    "name": "home",
+    "frame": 2,
+    "calls": 88,
+    "triangles": 119722,
+    "points": 44630,
+    "lines": 0,
+    "reflected": 84022
+  },
+  "final/car": {
+    "name": "vehicle",
+    "frame": 6,
+    "calls": 34,
+    "triangles": 50634,
+    "points": 44630,
+    "lines": 0,
+    "reflected": 48914
+  },
+  "final/shop": {
+    "name": "counter",
+    "frame": 10,
+    "calls": 17,
+    "triangles": 27340,
+    "points": 44630,
+    "lines": 0,
+    "reflected": 23710
+  },
+  "final/rail": {
+    "name": "bridge",
+    "frame": 14,
+    "calls": 44,
+    "triangles": 64796,
+    "points": 44630,
+    "lines": 0,
+    "reflected": 58080
+  },
+  "final/sign": {
+    "name": "facade",
+    "frame": 18,
+    "calls": 48,
+    "triangles": 77754,
+    "points": 44630,
+    "lines": 0,
+    "reflected": 48926
+  },
+  "final/ground": {
+    "name": "low",
+    "frame": 22,
+    "calls": 80,
+    "triangles": 106026,
+    "points": 44630,
+    "lines": 0,
+    "reflected": 86040
+  },
+  "final/coat": {
+    "name": "bokeh",
+    "frame": 26,
+    "calls": 44,
+    "triangles": 68708,
+    "points": 44630,
+    "lines": 0,
+    "reflected": 55802
+  }
+}

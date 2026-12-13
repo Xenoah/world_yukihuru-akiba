@@ -1,0 +1,64 @@
+<!doctype html><html lang="ja"><meta charset="UTF-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"><title>雪降る秋葉原 ｜ Akihabara, Tokyo</title>
+<style>
+@font-face{font-family:AK;src:url(data:font/woff;base64,FONTDATA);font-weight:100 900}
+body{margin:0;background:#121b2e;color:#fff;font:14px AK,sans-serif;overflow:hidden;touch-action:none;user-select:none}canvas{display:block}
+#load{position:fixed;inset:0;display:grid;place-items:center;letter-spacing:.18em}
+</style>
+<body><div id="load">秋葉原　／　街区を生成中…</div><style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+button{color:inherit;font:inherit;cursor:pointer;border:none;background:transparent;padding:0;display:grid;place-items:center}
+button:hover,button.active{background:#ffffff30}svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;width:19px;height:19px}
+#hud{position:fixed;inset:0;pointer-events:none;text-shadow:0 1px 4px #13152570}
+#hud button,#help,#pad{pointer-events:auto}
+.glass,#interact,#toast{background:#101727bc;backdrop-filter:blur(14px);border:1px solid #f4fcff42;border-radius:25px;box-shadow:0 4px 18px #11203b24}
+#toolbar{position:fixed;top:max(18px,env(safe-area-inset-top));right:max(20px,env(safe-area-inset-right));display:flex;align-items:center;padding:3px 5px;gap:1px}
+#toolbar button{height:34px;border-radius:24px;padding:0 9px;font-size:12px;letter-spacing:.08em}
+#toolbar:before{position:absolute;left:45px;height:14px;width:1px;background:#ffffff38;content:""}
+#audio:not(.active) .waves,#audio.active .muted{display:none}
+#hint,#interact,#toast{position:absolute;bottom:6%;left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;padding:12px 22px;display:flex;gap:12px;align-items:center;font-size:13px;letter-spacing:.09em}
+#hint{pointer-events:none!important}
+#interact{bottom:9%}#toast{bottom:72%;font-size:13px}
+#help{position:absolute;top:72px;right:20px;width:min(330px,92vw);border-radius:18px;padding:23px 24px;max-height:calc(100% - 106px);overflow:auto;touch-action:pan-y}
+h1{font-size:18px;letter-spacing:.14em;margin:0 0 17px}
+#close{float:right;border-radius:50%;padding:4px}dl{display:grid;grid-template-columns:1fr auto;font-size:13px;line-height:2.35;margin:0}
+dt{color:#d7e5f6}dd{margin:0;letter-spacing:.05em}
+#reset{padding:10px;border:1px solid #fff5;border-radius:22px;width:100%;margin-top:16px;font-size:13px}
+#dot{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:4px;height:4px;background:white;border-radius:50%;box-shadow:0 0 0 1px #15213980}
+#mobile,.touch,#dot,.clean #hud,.started #hint,.locked #toolbar,[hidden]{display:none!important}
+.locked #dot{display:block!important}
+@media(pointer:coarse),(max-width:680px){
+#mobile,.touch{display:block!important}#hint,.pc{display:none!important}
+#pad,#touchKeys{position:absolute;bottom:max(22px,env(safe-area-inset-bottom))}
+#pad{display:grid;place-items:center;border-radius:50%;width:114px;height:114px;left:26px;background:#1220384a;backdrop-filter:none}
+#knob{width:46px;height:46px;background:#fff6;border:1px solid #fffb;border-radius:50%}
+#touchKeys{right:21px;display:grid;grid-template-columns:48px 48px;gap:9px}
+#touchKeys button{height:48px;border-radius:50%}
+#jump{grid-row:span 2;height:64px!important;align-self:end}
+#interact{bottom:35%}#toast{bottom:67%}
+#help{top:64px;max-height:calc(100% - 73px);z-index:5}
+}
+</style>
+<div id="hud" hidden>
+<div class="glass" id="toolbar">
+<button id="audio" aria-pressed="false" title="環境音" aria-label="環境音"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="waves" d="M16 9a4 4 0 0 1 0 6M19 6a9 9 0 0 1 0 12"/><path class="muted" d="m16 10 5 5m0-5-5 5"/></svg></button>
+<button id="quality" title="画質を切り替える">最高画質</button>
+<button id="guide" title="操作方法" aria-label="操作方法"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5 2.25c-1.3.93-2 1.31-2 2.75M12 17h.01"/></svg></button>
+</div>
+<div class="glass" id="help" hidden>
+<button id="close" aria-label="閉じる"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+<h1>雪降る秋葉原</h1>
+<dl class="pc"><dt>歩く</dt><dd>W A S D</dd><dt>見回す</dt><dd>クリック後 マウス</dd><dt>走る ／ しゃがむ</dt><dd>Shift ／ Ctrl</dd><dt>ジャンプ</dt><dd>Space</dd><dt>自販機 ／ 信号機を使う</dt><dd>E</dd><dt>ライト</dt><dd>F</dd><dt>初期位置へ</dt><dd>R</dd><dt>画面表示の切替</dt><dd>H</dd><dt>マウスを解放</dt><dd>Esc</dd></dl>
+<div class="touch">左のパッドで移動し、外側まで倒すと走ります。右側をドラッグして周囲を見回せます。自販機などに近づき、画面に出るボタンで操作できます。</div>
+<button id="reset">交差点へ戻る</button>
+</div>
+<div id="dot"></div>
+<div id="hint" class="glass"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></svg>クリックして散策</div>
+<button id="interact" hidden><span class="pc">E</span><span id="verb"></span></button>
+<div id="toast" hidden></div>
+<div id="mobile"><div id="pad" class="glass"><div id="knob"></div></div><div id="touchKeys">
+<button id="jump" class="glass" aria-label="ジャンプ"><svg viewBox="0 0 24 24"><path d="M12 19V4m-7 7 7-7 7 7M4 22h16"/></svg></button>
+<button id="torch" class="glass" aria-label="ライト"><svg viewBox="0 0 24 24"><path d="M6 4h12v5l-3 4v8H9v-8L6 9zm0 4h12M12 13v1"/></svg></button>
+<button id="crouch" class="glass" aria-label="しゃがむ"><svg viewBox="0 0 24 24"><path d="M5 11l7 7 7-7M12 4v14M4 22h16"/></svg></button>
+</div></div>
+</div>
+<script>/*GAME*/</script></body></html>

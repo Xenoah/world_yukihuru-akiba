@@ -1,0 +1,26 @@
+{
+  "home": {
+    "triangles": 170834,
+    "reflected": 126142
+  },
+  "car": {
+    "triangles": 97178,
+    "reflected": 90754
+  },
+  "shop": {
+    "triangles": 95206,
+    "reflected": 82762
+  },
+  "sign": {
+    "triangles": 133842,
+    "reflected": 101708
+  },
+  "rail": {
+    "triangles": 94254,
+    "reflected": 92602
+  },
+  "ground": {
+    "triangles": 169058,
+    "reflected": 129912
+  }
+}
