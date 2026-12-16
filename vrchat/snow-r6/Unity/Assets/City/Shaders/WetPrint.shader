@@ -83,6 +83,14 @@ Shader "Winter/WetPrint"
                 float inset=exp2(ceil(mip))*.55/4096;
                 float2 art=clamp(i.uv+drift,i.artBounds.xy+inset,i.artBounds.zw-inset);
                 half3 panel=tex2Dlod(_MainTex,float4(art,0,mip)).rgb;
+                // Only red-rich ink receives the amber fill. Preserve neutral type and cyan.
+                half warm=smoothstep(.08,.50,panel.r-panel.g*.66-panel.b*.34);
+                panel+=warm*half3(.17*panel.r,.16*panel.r,-.44*panel.b);
+                half gold=smoothstep(.12,.60,min(panel.r,panel.g)-panel.b);
+                panel.g*=1.-.20*gold;
+                // Preserve cold sky and cyan in the coloured reflection.
+                half amber=smoothstep(.008,.17,panel.r-.65*panel.b);
+                panel+=amber*half3(.43*panel.r,.115*panel.r,-.20*panel.b);
                 half distanceFade=1-smoothstep(22,58,length(ray));
                 half response=saturate(.74+2.1*ripple)*(.20+.80*gloss);
                 half opacity=_Strength*i.energy*response*distanceFade;

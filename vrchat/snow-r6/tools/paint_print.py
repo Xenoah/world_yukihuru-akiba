@@ -498,7 +498,16 @@ for i,(title,bg,fg) in enumerate([('のりば','202d3e','ffdb67'),('電気街口
   text(title,80,27,350,73,fg,2)
   for x in (41,468):line((x,27,x,101),fg,5)
  finish(.1)
-assert len(manifest)==67
+import portrait_layout
+portrait_layout.paste(img,manifest)
+begin('A5',portrait_layout.REGIONS[5],'281c3c')
+ramp(0,0,703,255,'682845','252449')
+box(18,18,685,237,None,17,'fbb260',3)
+for i in range(7):
+ for x in [42,660]:ellipse(x-4,36+i*30,x+4,44+i*30,'ffd373')
+text('冬の電気街',75,57,554,138,'fff1c5',2,shadow='742645',glow='fa6e37')
+finish(.09)
+assert len(manifest)==73
 coverage=np.zeros((4096,4096),dtype='uint8')
 for id,m in manifest.items():
  x,y,w,h=map(m.get,('x','y','w','h'));coverage[y:y+h,x:x+w]+=1

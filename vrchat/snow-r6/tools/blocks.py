@@ -109,7 +109,10 @@ def elevation(g,w,h,bid,k,r,rich,level,active):
   if w>6.5:
    z=min(10.2,h-3.2);a=min(w*.53,7.8,h-5.1)
    g.box(-.07*w,-.26,z,a+.12,.37,a+.1,'27374a')
-   g.sign(-.07*w,-.457,z,a,a,'P',(bid+3*k)%8,.9)
+   # The listening campaign above the PC repair entrance at the crossing.
+   if bid==183 and (bid+3*k)%8==0:
+    g.sign(-.07*w,-.457,z,a,a,'A',3,.89)
+   else:g.sign(-.07*w,-.457,z,a,a,'P',(bid+3*k)%8,.9)
    g.halo(-.07*w,-.481,z,a*1.5,a*1.26,c,.18)
   if w>10 and h>15:
    g.box(0,-.19,h-2.16,w-.24,.26,2.67,STEEL)

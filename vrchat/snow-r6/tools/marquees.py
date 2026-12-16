@@ -80,6 +80,8 @@ def spot(g,w,h):
         f.panel(0,-.781,.09,.428,.029,'ffce8a',.86)
         for s in [-1,1]:
             f.box(s*.232,-.62,.191,.028,.339,.153,MID)
+# Cabinet index to original artwork. Winter, café, bench, sound and photo.
+ILLUSTRATED={4:4,5:1,6:2,8:3,10:1,14:0,17:4,19:3,20:0,21:1,22:0,26:2,27:1,29:4}
 def display(g,w,h,tile,kind,hue,i):
     # The face origin sits 0.68 m from the wall. The cabinet is entirely ahead
     # of concrete window ledges and is carried on return brackets.
@@ -94,7 +96,33 @@ def display(g,w,h,tile,kind,hue,i):
     stroke=.34 if kind=='bulbs' else .179
     W=w-stroke*2;H=h-stroke*2
     g.panel(0,-.037,0,W+.078,H+.078,hue,1.05)
-    if tile[0]=='X':
+    if i in ILLUSTRATED:
+        # Use the existing cabinet, including the old weather cap and chase.
+        # Preserve the illustration's aspect, fitting a title into narrow or wide margins.
+        art=ILLUSTRATED[i]
+        ratio=[16/9,2/3,2/3,1,1][art]
+        if W/H<ratio*.82:
+            ha=W/ratio
+            g.sign(0,-.057,(H-ha)*.5,W,ha,'A',art,.99)
+            free=H-ha
+            n=max(1,round(free/(W*.36)))
+            # Two distinct supporting strips on deep portrait signs.
+            for j in range(n):
+                typ,idx=[('A',5),('H',12 if art==2 else 15),('H',6 if art==2 else 11)][j]
+                g.sign(0,-.057,-H*.5+free*(j+.5)/n,W,free/n-.035,typ,idx,.93)
+        elif i==20:
+            # Three masks side by side at the station, no horizontal stretching.
+            wa=H*ratio
+            g.sign(0,-.057,0,wa,H,'A',art,1.03)
+            for side,j in [(-1,1),(1,2)]:
+                g.sign(side*(wa+W)*.25,-.057,0,(W-wa)*.5-.028,H,'A',j,.97)
+        elif W/H>ratio*1.22:
+            g.sign(0,-.057,0,H*ratio,H,'A',art,1.0)
+            for side in [-1,1]:
+                g.panel(side*(W+H*ratio)/4,-.057,0,.052,H*.97,'ffe498',.75)
+        else:
+            g.sign(0,-.057,0,W,H,'A',art,.98)
+    elif tile[0]=='X':
         # A two-panel advertisement with two technical demonstrations presented
         # side by side like illuminated, square department posters.
         for k in range(2):
@@ -120,5 +148,5 @@ def build():
         count=display(f,w,h,tile,kind,tint,idx)
         boards.append(dict(id=idx,building=bid,edge=edge,location=area,view=view,center=f.pt(0,-.057,0),
                            normal=[dy/width,-dx/width,0],size=[w,h],kind=kind,tile=tile,
-                           bulbs=count,phase_count=count))
+                           bulbs=count,phase_count=count,illustration=ILLUSTRATED.get(idx)))
     D['billboards']=boards

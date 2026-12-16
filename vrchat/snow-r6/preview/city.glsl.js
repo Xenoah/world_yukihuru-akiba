@@ -17,8 +17,14 @@ void main(){
   // Only the marked bulb vertices carry a negative U. The slow travelling
   // crest never switches off; ordinary solid and printed faces stay fixed.
   if(uv.x>=-6. && uv.x<=-5.){
+   T=vec3(1.,.325,.051);
    float phase=-5.-uv.x;
    glow*=.62+.95*pow(max(0.,cos(6.283185*(phase-seconds/5.))),6.);
+  } else {
+   // Restrict the warmer lamp response to emitting warm and pink fittings.
+   float lamp=smoothstep(.035,.38,T.r-.65*T.g-.35*T.b)*smoothstep(.14,.68,glow);
+   T+=lamp*vec3(.18*T.r,.046*T.r,-.32*T.b);
+   T.g*=1.-.16*lamp;
   }
  #endif
  F=mirrored * vec4(P.xy,0.,1.);
@@ -69,6 +75,11 @@ void main(){
   albedo*=texture2D(ink,U).rgb;
   #ifndef BOARD
    albedo*=.88;
+   // Only red-rich ink receives the amber fill. Preserve neutral type and cyan.
+   float warm=smoothstep(.08,.50,albedo.r-albedo.g*.66-albedo.b*.34);
+   albedo+=warm*vec3(.17*albedo.r,.16*albedo.r,-.44*albedo.b);
+   float gold=smoothstep(.12,.60,min(albedo.r,albedo.g)-albedo.b);
+   albedo.g*=1.-.20*gold;
   #endif
  #endif
  #if defined(SOLID) || defined(SNOWBANK)
@@ -94,6 +105,11 @@ void main(){
   albedo*=mix(m,1.,min(1.,glow*1.8));
  #endif
  vec3 b=lightAt(P+n*.75)*.60;
+ #if defined(SOLID) || defined(ASPHALT) || defined(GLASS)
+ // Bounce from lit shop bays, attenuated above their canopies.
+ float shop=smoothstep(.005,.16,b.r-.45*b.b)*(1.-smoothstep(3.4,5.1,P.z));
+ b+=shop*vec3(.32*b.r+.038,.054*b.r,-.20*b.b);
+ #endif
  vec3 key=normalize(vec3(-.34,-.46,.86));
  float facing=max(0.,dot(n,key));
  vec3 ai=vec3(.115,.17,.28)*(.8+n.z*.35) + facing*vec3(.151,.217,.315);
@@ -115,6 +131,9 @@ void main(){
   refl+=(texture2D(reflection,uv+du).rgb+texture2D(reflection,uv-du).rgb)*.195;
   refl+=(texture2D(reflection,uv+du.yx*vec2(.012,2.7)).rgb+texture2D(reflection,uv-du.yx*vec2(.012,2.7)).rgb)*.095;
   refl+=(texture2D(reflection,uv+du*2.63).rgb+texture2D(reflection,uv-du*2.63).rgb)*.06;
+  // Preserve cold sky and cyan in the coloured reflection.
+  float amber=smoothstep(.008,.17,refl.r-.65*refl.b);
+  refl+=amber*vec3(.43*refl.r,.115*refl.r,-.20*refl.b);
   float grazing=pow(1.-clamp(v.z,0.,1.),3.);
   c*=t.rgb*4.6*(1.-wet*.45);
   vec3 streak=vec3(0.);
@@ -126,6 +145,7 @@ void main(){
   }
   float wave=smoothstep(.02,.91,t.r*3.1-.12);
   c+=refl*(.016+wet*.21+grazing*(.04+.17*wet))*(.71+.52*wave);
+  streak+=amber*vec3(.27*streak.r,.095*streak.r,-.12*streak.b);
   c+=streak*(.056+.25*grazing+.036*wet)*(.58+wave*.83);
   c+=b*(.035+.04*wet);
   // Fine highlights stay on the grains of the asphalt, strongest in puddles.

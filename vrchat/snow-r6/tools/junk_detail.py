@@ -220,7 +220,10 @@ def _demonstration(g,w,kind,k):
     poster={'radio':7,'bench':6,'audio':0,'boards':4}[kind]
     g.box(0,.246,1.359,w-.133,.034,.871,'293641')
     g.box(0,.249,1.758,w-.073,.06,.054,_IRON)
-    g.sign(.215,.225,1.384,.737,.729,'P',poster,.71)
+    # Small 73cm counter cards at eye level echo the taller wall campaign.
+    if k in (0,5,12,14):
+        g.sign(.215,.225,1.384,.737,.729,'A',3 if kind=='audio' else 4,.74)
+    else:g.sign(.215,.225,1.384,.737,.729,'P',poster,.71)
     g.sign(-.467,.225,1.42,.502,.584,'S',(poster+k)%8,.45)
     if kind=='radio':
         for side in [-1,1]:retail._radio(g.at(side*.311,-.052,.855),k+side)

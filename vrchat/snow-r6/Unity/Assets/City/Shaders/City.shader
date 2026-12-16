@@ -102,18 +102,26 @@ Shader "Winter/City"
                 o.pos=UnityWorldToClipPos(w);
                 o.uv=v.uv;
                 o.tint=v.tint;
+                #ifndef UNITY_COLORSPACE_GAMMA
+                    o.tint.rgb=GammaToLinearSpace(max(0,v.tint.rgb));
+                #endif
                 // Only GlowRun_solid owns this reserved UV range. Advance a
                 // smooth five-second crest, leaving all other lights untouched.
                 if (_Mode==0 && v.uv.x<=-5.0 && v.uv.x>=-6.0 && v.uv.y==1.0)
                 {
+                    o.tint.rgb=half3(1.0,.325,.051);
                     float phase=-5.0-v.uv.x;
                     float crest=max(0.0,cos(6.283185*(phase-stamp/5.0)));
                     float peak=crest*crest*crest;
                     o.tint.a*=.62+.95*peak*peak;
                 }
-                #ifndef UNITY_COLORSPACE_GAMMA
-                    o.tint.rgb=GammaToLinearSpace(max(0,v.tint.rgb));
-                #endif
+                else if (_Mode==0)
+                {
+                    // Restrict the warmer lamp response to emitting warm and pink fittings.
+                    half lamp=smoothstep(.035,.38,o.tint.r-.65*o.tint.g-.35*o.tint.b)*smoothstep(.14,.68,o.tint.a);
+                    o.tint.rgb+=lamp*half3(.18*o.tint.r,.046*o.tint.r,-.32*o.tint.b);
+                    o.tint.g*=1.-.16*lamp;
+                }
                 UNITY_TRANSFER_FOG(o,o.pos);
                 return o;
             }
@@ -145,6 +153,12 @@ Shader "Winter/City"
                     h=lerp(h,1-saturate((i.world.y-8.28)*.16),above);
                 }
                 half3 bounce=field.rgb*.78*h;
+                if (_Mode==0 || _Mode==2)
+                {
+                    // Bounce from lit shop bays, attenuated above their canopies.
+                    half shop=smoothstep(.005,.16,bounce.r-.45*bounce.b)*(1.-smoothstep(3.4,5.1,i.world.y));
+                    bounce+=shop*half3(.32*bounce.r+.038,.054*bounce.r,-.20*bounce.b);
+                }
                 half occlusion=lerp(1,field.a,h*h);
                 half3 reflected=0;
                 if (_Mode==0)
@@ -157,6 +171,14 @@ Shader "Winter/City"
                     albedo*=1+pattern*saturate(1.0-i.tint.a*2.2);
                 }
                 if (_Mode==1 || _Mode==5) albedo*=tex2D(_MainTex,i.uv).rgb;
+                if (_Mode==1)
+                {
+                    // Only red-rich ink receives the amber fill. Preserve neutral type and cyan.
+                    half warm=smoothstep(.08,.50,albedo.r-albedo.g*.66-albedo.b*.34);
+                    albedo+=warm*half3(.17*albedo.r,.16*albedo.r,-.44*albedo.b);
+                    half gold=smoothstep(.12,.60,min(albedo.r,albedo.g)-albedo.b);
+                    albedo.g*=1.-.20*gold;
+                }
                 if (_Mode==2)
                 {
                     half4 grain=tex2D(_MainTex,i.uv);
@@ -175,6 +197,9 @@ Shader "Winter/City"
                     half fresnel=pow(saturate(1.0-view.y),3.0);
                     reflected=(lower*.69+upper*.50+farTint*.30+half3(.015,.029,.043))*(
                         .018+.105*gloss)*(.28+.76*fresnel);
+                    // Preserve cold sky and cyan in the coloured reflection.
+                    half amber=smoothstep(.0004,.012,reflected.r-.65*reflected.b);
+                    reflected+=amber*half3(.43*reflected.r,.115*reflected.r,-.20*reflected.b);
                     albedo*=lerp(1.15,.70,gloss);
                 }
                 if (_Mode==4) sky*=1.35;
