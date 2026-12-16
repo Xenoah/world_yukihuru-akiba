@@ -1,6 +1,6 @@
 # 雪降る秋葉原
 
-**[VRChat PC 向け r6 ｜ AIとつくった冬の夜](vrchat/snow-r6/README.md)**　17の売場と駅構内、ジャンク通り、店内音楽、歩行者、停車する列車、ジャンプを含む制作ソース。再生成と既存プロジェクトへの導入はリンク先にあります。
+**[VRChat PC 向け r7 ｜ AIとつくった冬の夜](vrchat/snow-r6/README.md)**　冬の駅前や横断歩道、店先に95人を追加。近づくと消える群衆と、低い袖看板や陳列棚を加えました。[Unity への追加と取り外し](vrchat/snow-r6/docs/R7.md) ／ [写真と演出の記録](vrchat/snow-r6/docs/OBSERVATIONS.md)
 
 ## ブラウザ公開版 v1.0.0
 

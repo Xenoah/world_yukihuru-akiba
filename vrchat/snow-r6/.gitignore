@@ -15,3 +15,6 @@
 /preview/checks/*
 !/preview/checks/ROUTE-LICENSE.md
 /docs/PRINT-sheet.jpg
+/Unity/Assets/Winter7/Materials/
+/Unity/Assets/Winter7/Meshes/
+/Unity/Assets/Winter7/Runtime/*.asset

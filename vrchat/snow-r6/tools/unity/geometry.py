@@ -11,7 +11,7 @@ def xyz(t):
     return t[0],t[2],t[1]
 def vec(t):
     return v3(xyz(t))
-def mesh(label,verts,indices,channels,expand=None):
+def mesh(label,verts,indices,channels,expand=None,explicit_bounds=None):
     path=CITY/'Meshes'/(label+'.asset')
     verts=np.ascontiguousarray(verts,dtype='<f4')
     assert len(verts)>0 and verts.shape[1]==sum(channels)
@@ -34,6 +34,7 @@ def mesh(label,verts,indices,channels,expand=None):
         low=low-np.array([58,0,58])
         high=high+np.array([58,0,58])
         low[1]=-.03
+    if explicit_bounds is not None: low,high=explicit_bounds
     center=v3((high+low)*.5)
     extent=v3(np.maximum((high-low)*.5,.005))
     ch=[]; offset=0

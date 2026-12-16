@@ -57,6 +57,7 @@ def check_archive(out):
                     assert z.read(member)==(ROOT/'geo'/member).read_bytes()
                 archives[name]=item['sha256']
     assert len(verified)>=13
+    assert {'preview/pose7.js','preview/crowd7.js','art/district7.json','art/district7.bin'} <= set(verified)
     return result,verified,archives
 
 # Read-only instrumentation. The actual HTML, WebGL draws and media playback
@@ -134,6 +135,26 @@ def exercise(page,out,build,archiveHashes,report):
     shot=page.screenshot(path=str(out/('entry-loopback.png' if 'server_paths' in report else 'entry.png')))
     image=Image.open(BytesIO(shot)).convert('RGB')
     assert sum(ImageStat.Stat(image.crop((65,90,720,340))).stddev)>8
+    # Exercise the actual r7 controls. These counts are CPU fade estimates at
+    # the starting position, not the number of on-screen pixels or draws.
+    actors=json.loads((ROOT/'art/district7.json').read_bytes())['actors']
+    counts=[]
+    for key,label,density in [(None,'多',1),('c','少',.5),('c','切',0),('button','多',1)]:
+        if key:
+            if key=='button':click(page,'#density')
+            else:page.keyboard.press(key)
+            if report['stepped_animation_frames']:page.clock.fast_forward(50)
+        assert page.locator('#density').inner_text().strip()=='群衆 '+label
+        poll(page,"d=>r7Test.enabled && r7Test.density===d && r7Test.actors.every(a=>a.rank<d || a.alpha===0)",density)
+        state=page.evaluate("""()=>({total:r7Test.actors.length,
+                    active:r7Test.actors.filter(a=>a.alpha>0).length,
+                    walkers:districtProof.walkers.length,density:r7Test.density})""")
+        assert state['total']==len(actors) and state['walkers']==11
+        counts.append(state)
+    assert counts[0]['active']>counts[1]['active']>counts[2]['active']==0
+    assert counts[3]['active']>counts[1]['active']
+    report['crowd_cpu_estimates']=counts
+    print('Verified C, C, crowd button and existing walkers',counts,flush=True)
     click(page,'#help')
     assert page.locator('dialog[open]').is_visible()
     report['sources']=page.locator('#sources').inner_text().strip()
@@ -263,9 +284,12 @@ def main():
             'stepped_animation_frames':args.step_frames,
             'byte_identical_originals':verified,'three_license_present':True,'offline_context':True,
             'file_entry':'skipped by --memory-only' if args.memory_only else 'not attempted'}
-    with TemporaryDirectory(prefix='冬の街 歩行 ') as folder,sync_playwright() as p:
+    with TemporaryDirectory(prefix='冬の街 歩行 ',dir=out) as folder,sync_playwright() as p:
         portable=Path(folder)/PAGE
-        shutil.copyfile(out/PAGE,portable)
+        try:
+            portable.hardlink_to(out/PAGE)
+        except OSError:
+            shutil.copyfile(out/PAGE,portable)
         browser=p.chromium.launch(executable_path=args.chromium,args=['--enable-unsafe-swiftshader','--disable-dev-shm-usage'],timeout=160000)
         report['browser']='Chromium '+browser.version
         ctx=browser.new_context(offline=True,accept_downloads=True,viewport={'width':850,'height':490})

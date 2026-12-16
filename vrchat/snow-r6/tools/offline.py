@@ -15,7 +15,7 @@ DEFAULT = ROOT / 'OfflineTour'
 PAGE = 'Walk.html'
 CITY = 'Unity/Assets/City/'
 GUIDE = """雪降る秋葉原 ／ 電気街口から
-AIとつくった冬の街　｜　PCブラウザ用オフライン版
+AIとつくった冬の街　｜　PCブラウザ用オフライン版 r7
 
 ジャンク通りは J キーで入口へ。「入口から一周」で北の街区を自動散策できます。
 駅の改札を通り抜けたら、右へ。点字ブロックに沿って左へ曲がり、
@@ -34,6 +34,8 @@ AIとつくった冬の街　｜　PCブラウザ用オフライン版
 
 歩き方
 　W A S D または矢印で移動。Shift で早足、Space でジャンプします。
+　C または「群衆」で新しい通行人を「多 → 少 → 切」の順に切り替えます。
+　近づくと姿が薄くなり、離れると戻ります。従来の歩行者は「切」でも残ります。
 　ドラッグで見回し。ダブルクリックでマウスを固定し、Esc で解除します。
 　下の「街を歩く」「駅と店内」「ジャンク通り」「お店巡り」で一覧を切り替え、23か所の見どころから行きたい場所を選びます。
 　自動散策中は「一時停止」で休憩、W A S D またはスティックの操作で自由歩行に戻ります。
@@ -161,7 +163,8 @@ BOOT = r"""
    return URL.createObjectURL(new Blob([code],{type:'text/javascript'}));
   }
   const engine=bind('./vendor/three.module.min.js',{'./three.core.min.js':core});
-  const entry=bind('./walk.js',{'./vendor/three.module.min.js':engine,
+  const crowd=bind('./crowd7.js',{'./vendor/three.module.min.js':engine,'./pose7.js':url('./pose7.js')});
+  const entry=bind('./walk.js',{'./vendor/three.module.min.js':engine,'./crowd7.js':crowd,
       './motion.js':url('./motion.js'),'./district.js':url('./district.js'),'./city.glsl.js':url('./city.glsl.js')});
   globalThis.__streetBundle={take,url};
   await import(entry);
@@ -200,7 +203,20 @@ def make(out=DEFAULT):
         raise ValueError('Mixed export versions. Finish the city export first.')
     resources['../art/city.json']=(world,'application/json')
     resources['../art/city.bin']=(city,'application/octet-stream')
-    for name in ('vendor/three.core.min.js','vendor/three.module.min.js','motion.js','district.js','city.glsl.js','walk.js'):
+    district=read('art/district7.json')
+    extra_meshes=read('art/district7.bin')
+    end=0
+    for mesh in json.loads(district)['meshes']:
+        stride=24 if mesh['material']=='Crowd' else 12
+        if mesh['offset']!=end or mesh['stride']!=stride:
+            raise ValueError('Unexpected district mesh layout: '+mesh['name'])
+        end+=mesh['count']*stride*4
+    if not end or end!=len(extra_meshes):
+        raise ValueError('Finish the district export before packaging the tour.')
+    resources['../art/district7.json']=(district,'application/json')
+    resources['../art/district7.bin']=(extra_meshes,'application/octet-stream')
+    for name in ('vendor/three.core.min.js','vendor/three.module.min.js','motion.js','district.js',
+                 'city.glsl.js','pose7.js','crowd7.js','walk.js'):
         blob=read('preview/'+name)
         if name=='walk.js':
             blob=local_main(blob.decode('utf-8')).encode('utf-8')

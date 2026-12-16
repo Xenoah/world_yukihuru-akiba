@@ -1,3 +1,4 @@
+import {district7} from './crowd7.js';
 import * as T from './vendor/three.module.min.js';
 import {railPose,walkerPose,buildingIndex,soundScene,trackFor} from './district.js';
 import * as gl from './city.glsl.js';
@@ -307,6 +308,7 @@ async function main(){
   }
   scene.add(obj);
  }
+ const update7=await district7(scene,surface,loadFile,search.get('r6')==='1');
  let fullDetail=false;
  const lod=(x,y,mirror)=>{
   // The wet-road pass is half resolution and blurred again by the asphalt.
@@ -400,6 +402,7 @@ async function main(){
   tour?.update();
   const rail=railPose(time);
   walkCrowd(time,player.x,player.y);
+  update7(time,player);
   shared.trainVisibility.value=rail.opacity;
   for(const car of train){car.position.set(rail.dx,rail.dy,0);car.visible=rail.opacity>0}
   mix(syncAudio,rail);syncAudio=false;

@@ -37,6 +37,10 @@ def main():
  if not opts.no_map:python('tools/junk_map.py')
  if not opts.verify_only:python('tools/unity_build.py')
  python('tools/unity_verify.py',*(['--sdk',str(opts.sdk.resolve())] if opts.sdk else []))
+ if not opts.verify_only:python("tools/district7.py")
+ python("tools/verify7.py")
+ python("tools/verify_flows.py","--out","checks/flows.json")
+ python("tools/verify_shop_scene.py")
  if opts.blender:
   if not opts.verify_only:execute(opts.blender,'-b','-t','4','--python-exit-code','1','--python',str(ROOT/'tools/studio.py'))
   for script in ['studio_verify','weather_verify']:
