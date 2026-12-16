@@ -1,0 +1,448 @@
+import * as T from './vendor/three.module.min.js';
+import {railPose,walkerPose,buildingIndex,soundScene,trackFor} from './district.js';
+import * as gl from './city.glsl.js';
+import {collision,controls,guidedWalk} from './motion.js';
+const q=id=>document.querySelector(id),canvas=q('#street');
+const search=new URLSearchParams(location.search),capture=search.has('still');
+const U=value=>({value}),V=(x=0,y=0)=>new T.Vector2(x,y);
+const base='../Unity/Assets/City/',texDir=base+'Textures/';
+const progress=n=>q('progress').value=n;
+async function loadFile(path,binary=false){
+ const r=await fetch(path);
+ if(!r.ok)throw new Error(path+' ('+r.status+')');
+ if(!binary)return await r.json();
+ if(path.endsWith('.wav'))return r.arrayBuffer();
+ const bytes=Number(r.headers.get('content-length'));
+ if(!bytes||!r.body||r.headers.has('content-encoding')){const data=await r.arrayBuffer();progress(70);return data}
+ const data=new Uint8Array(bytes),reader=r.body.getReader();let n=0;
+ for(;;){const {done,value}=await reader.read();if(done)break;data.set(value,n);n+=value.length;progress(10+60*n/bytes)}
+ return data.buffer;
+}
+// A single reusable ground shadow map. Feather footprints in metres, and
+// pick up actual tyre contact points from the vehicle meshes, not their AABBs.
+function contact(world,buf,x,y,W,H){
+ const el=document.createElement('canvas');
+ el.width=Math.min(2048,Math.ceil(W*8));el.height=Math.min(2048,Math.ceil(H*8));
+ const ctx=el.getContext('2d'),sx=el.width/W,sy=el.height/H;
+ ctx.fillStyle='black';ctx.fillRect(0,0,el.width,el.height);
+ ctx.setTransform(sx,0,0,sy,-x*sx,-y*sy);ctx.fillStyle='white';
+ for(const {center:[u,v,z],size:[w,d,h],angle} of world.boxes){
+  if(z-h*.5>.32||z+h*.5<.34||Math.max(w,d)>15)continue;
+  ctx.save();ctx.translate(u,v);ctx.rotate((angle||0)*Math.PI/180);
+  const car=w>1.58&&w<2.1&&d>3.9&&d<5.5;
+  const feather=car?.55:Math.min(.31,Math.max(.18,w*.34));
+  ctx.globalAlpha=car?.185:.124;
+  for(let i=0;i<10;i++){
+   const k=(i*.13-.45)*feather;
+   if(w+2*k>0&&d+2*k>0)ctx.fillRect(-w/2-k,-d/2-k,w+2*k,d+2*k);
+  }
+  ctx.restore();
+ }
+ const touched=new Set();
+ for(const {name,material,offset,count} of world.meshes){
+  if(!name.startsWith('Fleet_')||material!=='solid')continue;
+  const verts=new Float32Array(buf,offset,count*12);
+  for(let i=0;i<verts.length;i+=12){
+   if(verts[i+2]>.016)continue;
+   const u=verts[i],v=verts[i+1],key=Math.round(u*5)*65536+Math.round(v*5);
+   if(touched.has(key))continue;
+   touched.add(key);
+   const g=ctx.createRadialGradient(u,v,.075,u,v,.38);
+   g.addColorStop(0,'white');g.addColorStop(1,'rgba(255,255,255,0)');
+   ctx.fillStyle=g;ctx.fillRect(u-.4,v-.4,.8,.8);
+  }
+ }
+ const shade=new T.CanvasTexture(el);shade.flipY=false;shade.needsUpdate=true;
+ return shade;
+}
+function irradiance(world,buf){
+ const [x,y,bx,Y]=world.snowBounds||[-200,-200,260,300];
+ // The raised platform continues east of the former street-level bounds.
+ const X=world.station_walk?Math.max(bx,172):bx,W=X-x,H=Y-y;
+ const w=Math.min(1536,Math.ceil(W*3)),h=Math.min(1536,Math.ceil(H*3)),sx=w/W,sy=h/H;
+ const lower=new Float32Array(w*h*4),upper=new Float32Array(w*h*4);
+ for(const {position:[u,v,z],rgb,power,radius:r} of world.lights){
+  const platform=world.station_walk&&u>=102&&v<38&&v> -34&&z>8.2;
+  const data=platform?upper:lower;
+  const k=power*(platform?.91:.87)/(1.+Math.max(0,z-(platform?12:4))*.18);
+  for(let i=Math.max(0,Math.floor((u-x-r)*sx));i<Math.min(w,(u-x+r)*sx);i++)
+   for(let j=Math.max(0,Math.floor((v-y-r)*sy));j<Math.min(h,(v-y+r)*sy);j++){
+    const d2=((i+.5)/sx+x-u)**2+((j+.5)/sy+y-v)**2;
+    const f=Math.max(0,1-d2/(r*r))**2/(1+d2*.13)*k;
+    const n=(j*w+i)*4;for(let c=0;c<3;c++)data[n+c]+=rgb[c]**1.7*f;
+   }
+ }
+ const raster=data=>{
+  const pixels=new Uint8Array(data.length);
+  for(let i=0;i<data.length;i++)pixels[i]=Math.min(255,Math.round(data[i]*85));
+  const tex=new T.DataTexture(pixels,w,h,T.RGBAFormat);
+  tex.minFilter=tex.magFilter=T.LinearFilter;tex.needsUpdate=true;return tex;
+ };
+ const bounce=raster(lower),platformLight=raster(upper);
+ const el=document.createElement('canvas');el.width=w;el.height=h;
+ const ctx=el.getContext('2d');
+ ctx.setTransform(sx,0,0,sy,-x*sx,-y*sy);
+ // R blocks snow at street height. G blocks snow above the railway deck.
+ // The tracks are open to the sky, unlike the covered boarding area.
+ ctx.fillStyle='white';
+ function path(points){
+  ctx.beginPath();points.forEach(([a,b],i)=>i===0?ctx.moveTo(a,b):ctx.lineTo(a,b));
+ }
+ for(const poly of world.roofs||[]){path(poly);ctx.fill()}
+ for(const poly of world.walls||[]){path(poly);ctx.fill()}
+ if(world.bridge?.length){
+  path(world.bridge);
+  ctx.strokeStyle='white';ctx.lineWidth=10.7;ctx.stroke();
+  ctx.strokeStyle='#ff0000';ctx.lineWidth=7.6;ctx.stroke();
+ }
+ const cover=new T.CanvasTexture(el);cover.flipY=false;cover.needsUpdate=true;
+ return {bounce:U(bounce),platformLight:U(platformLight),bounceGain:U(3),shade:U(contact(world,buf,x,y,W,H)),cover:U(cover),rect:U(new T.Vector4(x,y,1/W,1/H))};
+}
+function startAudio(world,player,clock){
+ const toggle=q('#audio'),walls=buildingIndex(world.walls||[]);
+ const names=['Night','Street','Rail','Hum','Hall','Platform',...Object.values(trackFor)];
+ const tracks=new Map(),files=new Map();
+ let ctx,loading=false,enabled=false,anchor=0,master,meter;
+ async function prepare(){
+  if(!ctx){
+   ctx=new AudioContext({latencyHint:'interactive',sampleRate:32000});
+   master=ctx.createGain();master.gain.value=0;master.connect(ctx.destination);
+   if(window.__tourQA){meter=ctx.createAnalyser();meter.fftSize=2048;master.connect(meter)}
+  }
+  await ctx.resume();
+  await Promise.all(names.map(async name=>{
+   if(tracks.has(name))return;
+   if(!files.has(name))files.set(name,loadFile(base+'Audio/'+name+'.wav',true));
+   const bytes=await files.get(name);
+   const buffer=await ctx.decodeAudioData(bytes.slice(0));
+   const filter=ctx.createBiquadFilter(),panner=ctx.createStereoPanner(),amp=ctx.createGain();
+   filter.type='lowpass';filter.frequency.value=15000;filter.Q.value=-3;
+   amp.gain.value=0;
+   filter.connect(panner).connect(amp).connect(master);
+   tracks.set(name,{buffer,filter,panner,amp});
+   files.delete(name);
+  }));
+ }
+ function align(all){
+  const now=ctx.currentTime,time=clock(),at=now+.035;
+  anchor=now-time;
+  for(const [name,t] of tracks){
+   if(!all&&!['Rail','Platform'].includes(name))continue;
+   t.source?.stop(at);
+   const s=ctx.createBufferSource();s.buffer=t.buffer;s.loop=true;
+   t.start=at;t.offset=(time+.035)%s.buffer.duration;
+   s.connect(t.filter);s.start(t.start,t.offset);
+   t.source=s;
+  }
+ }
+ function mix(reset=false,rail=railPose(clock())){
+  if(!enabled)return;
+  const now=ctx.currentTime;
+  if(reset||Math.abs((now-anchor)-clock())>.25)align(false);
+  const result=soundScene(world,walls,player,rail);
+  for(const [name,t] of tracks){
+   const {gain,pan,hz}=result.scene[name];
+   t.amp.gain.setTargetAtTime(gain,now,.035);
+   t.panner.pan.setTargetAtTime(pan,now,.055);
+   t.filter.frequency.setTargetAtTime(hz,now,.07);
+  }
+  return result;
+ }
+ function status(){
+  toggle.setAttribute('aria-pressed',String(enabled));
+  const label=loading?'音を準備中':enabled?'音を消す':'音を入れる';
+  toggle.querySelector('span').textContent=label;toggle.setAttribute('aria-label',label);
+ }
+ toggle.onclick=async()=>{
+  if(loading)return;
+  if(enabled){
+   enabled=false;master.gain.setTargetAtTime(0,ctx.currentTime,.012);
+   for(const t of tracks.values()){t.source?.stop(ctx.currentTime+.07);t.source=null}
+   status();return;
+  }
+  loading=true;status();
+  try{
+   await prepare();align(true);enabled=true;mix();
+   master.gain.setTargetAtTime(1,ctx.currentTime,.035);
+  }catch(error){
+   files.clear();console.error(error);enabled=false;
+   toggle.title='音を読み込めません。展開したデータを確認してください。';
+  }finally{loading=false;status()}
+ };
+ document.addEventListener('visibilitychange',async()=>{
+  if(!ctx)return;
+  if(document.hidden)await ctx.suspend();
+  else if(enabled){await ctx.resume();align(false)}
+ });
+ function rms(){
+  if(!meter)return 0;
+  const x=new Float32Array(meter.fftSize);meter.getFloatTimeDomainData(x);
+  return Math.sqrt(x.reduce((s,v)=>s+v*v,0)/x.length);
+ }
+ if(window.__tourQA)window.soundProof=()=>({
+  rms:rms(),
+  enabled,clock:ctx?.currentTime,anchor,worldSeconds:clock(),state:ctx?.state,
+  ...soundScene(world,walls,player,railPose(clock())),
+  tracks:[...tracks].map(([name,t])=>({name,playing:!!t.source,start:t.start,offset:t.offset,duration:t.buffer.duration,gain:t.amp.gain.value,
+    pan:t.panner.pan.value,filter:t.filter.frequency.value,loop:!!t.source?.loop}))
+ });
+ return mix;
+}
+// Keep the full source mesh at close range. At distance, share the same
+// vertex buffer with a smaller index list. Skip only tiny, unlit triangles
+// on solid surfaces. Long thin railings, signs and luminous faces stay intact.
+function distantShape(geo,limit,span){
+ const v=geo.attributes.position.data.array,n=v.length/12;
+ if(n<300)return geo;
+ const keep=[];
+ for(let i=0;i<n;i+=3){
+  const a=i*12,b=a+12,c=b+12;
+  if(v[a+11]<.08&&v[b+11]<.08&&v[c+11]<.08){
+   const ux=v[b]-v[a],uy=v[b+1]-v[a+1],uz=v[b+2]-v[a+2];
+   const vx=v[c]-v[a],vy=v[c+1]-v[a+1],vz=v[c+2]-v[a+2];
+   const x=uy*vz-uz*vy,y=uz*vx-ux*vz,z=ux*vy-uy*vx;
+   if(x*x+y*y+z*z<4*limit*limit&&
+      Math.max(ux*ux+uy*uy+uz*uz,vx*vx+vy*vy+vz*vz,(ux-vx)**2+(uy-vy)**2+(uz-vz)**2)<span*span)continue;
+  }
+  keep.push(i,i+1,i+2);
+ }
+ if(keep.length>.88*n)return geo;
+ const coarse=new T.BufferGeometry();
+ coarse.attributes=geo.attributes;coarse.boundingSphere=geo.boundingSphere;
+ coarse.setIndex(keep);
+ return coarse;
+}
+async function main(){
+ const renderer=new T.WebGLRenderer({canvas,alpha:false,antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:capture});
+ renderer.debug.onShaderError=(ctx,p,v,f)=>{throw new Error([ctx.getProgramInfoLog(p),ctx.getShaderInfoLog(v),ctx.getShaderInfoLog(f)].join(' / '))};
+ const world=await loadFile('../art/city.json');progress(10);
+ const [buf,print,board,asphalt]=await Promise.all([loadFile('../art/city.bin',true),...['Print','Guide','Asphalt'].map(file=>new T.TextureLoader().loadAsync(texDir+file+'.png'))]);
+ if(world.meshes.reduce((end,m)=>Math.max(end,m.offset+m.count*48),0)!==buf.byteLength)throw new Error('街区データが一致しません。展開し直してからお試しください。');
+ for(const tex of [print,board,asphalt]){tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy())}
+ asphalt.wrapS=asphalt.wrapT=T.RepeatWrapping;
+ progress(71);
+ const scene=new T.Scene(),cam=new T.PerspectiveCamera(62,1,.048,465),mirror=cam.clone();
+ cam.up.set(0,0,1);mirror.up.set(0,0,-1);
+ const hdr=renderer.extensions.has('EXT_color_buffer_float')||renderer.extensions.has('EXT_color_buffer_half_float');
+ const rt=(depth=false)=>new T.WebGLRenderTarget(16,16,{depthBuffer:depth,stencilBuffer:false,type:hdr?T.HalfFloatType:T.UnsignedByteType});
+ const image=rt(true),reflection=rt(true),smallX=rt(),smallY=rt(),broadX=rt(),broadY=rt();
+ image.depthTexture=new T.DepthTexture(16,16,T.UnsignedIntType);
+ const coarse=matchMedia('(pointer:coarse)').matches;
+ function fit(){
+  const w=window.innerWidth,h=window.innerHeight,pix=Math.min(devicePixelRatio,Math.sqrt((coarse?1120000:2420000)/(w*h)));
+  renderer.setSize(w,h,false);renderer.setPixelRatio(pix);
+  const W=Math.floor(w*pix),H=Math.floor(h*pix);
+  image.setSize(W,H);reflection.setSize(Math.max(1,W>>1),Math.max(1,H>>1));
+  smallX.setSize(Math.max(1,W>>1),Math.max(1,H>>1));smallY.setSize(smallX.width,smallX.height);
+  broadX.setSize(Math.max(1,W>>3),Math.max(1,H>>3));broadY.setSize(broadX.width,broadX.height);
+  cam.aspect=w/h;cam.fov=w>h?60:70;cam.updateProjectionMatrix();mirror.copy(cam);mirror.up.set(0,0,-1);
+ }
+ fit();window.addEventListener('resize',fit);
+ const shared={...irradiance(world,buf),trainVisibility:U(1),grainMap:U(asphalt),night:U(1.05),seconds:U(0),pscale:U(1),pixel:U(V()),mirrored:U(new T.Matrix4()),isMirror:U(false)};
+ const actors=new Map();
+ for(const w of world.walkers||[]){
+  // Vertices arrive in world coordinates. Bind each limb about its model
+  // joint, then transform the entire walker about the point between shoes.
+  const root=new T.Group(),parts=[];
+  root.name=w.name;
+  scene.add(root);
+  actors.set(w.name,{w,parts,root,lateral:new T.Vector3(-Math.sin(w.heading),Math.cos(w.heading),0)});
+ }
+ // A single instanced pass adds moving foot contact on the two levels.
+ const contactMat=new T.ShaderMaterial({
+  transparent:true,depthWrite:false,
+  vertexShader:'varying vec2 loc; void main(){loc=uv*2.-1.;gl_Position=projectionMatrix*viewMatrix*instanceMatrix*vec4(position,1.);}',
+  fragmentShader:'varying vec2 loc; void main(){float r=dot(loc,loc);gl_FragColor=vec4(.003,.003,.009,.55*max(0.,exp(-4.2*r)-.016));}'
+ });
+ const feet=new T.InstancedMesh(new T.PlaneGeometry(1.35,.89),contactMat,Math.max(1,actors.size));
+ const footMatrix=new T.Matrix4();feet.frustumCulled=false;scene.add(feet);
+ function walkCrowd(seconds,x,y){
+  feet.count=0;
+  for(const {w,root,parts,lateral} of actors.values()){
+   const a=walkerPose(w,seconds);
+   const r2=(a.x-x)**2+(a.y-y)**2;
+   root.visible=r2<145*145&&r2>.235**2;
+   if(!root.visible)continue;
+   root.position.set(a.x,a.y,a.z-.8*(1-Math.cos(Math.max(0,Math.abs(.39*a.stride)-.14))));
+   root.rotation.z=a.theta;
+   if(r2<58**2)feet.setMatrixAt(feet.count++,footMatrix.makeRotationZ(a.theta+w.heading).setPosition(a.x,a.y,a.z+.017));
+   for(const {joint,rad} of parts)joint.quaternion.setFromAxisAngle(lateral,rad*a.stride);
+  }
+  feet.instanceMatrix.needsUpdate=true;
+ }
+ const materials={},mats={print,board,asphalt},train=[],terrain=[],levels=[];
+ function surface(id){
+  if(materials[id])return materials[id];
+  const flags={};if(mats[id]&&id!=='asphalt')flags.PRINT=1;flags[id.toUpperCase()]=1;
+  const transparent=id==='glass'||id==='halo';
+  return materials[id]=new T.ShaderMaterial({side:T.DoubleSide,transparent:transparent||id==='train',depthWrite:!transparent,forceSinglePass:true,
+   blending:id==='halo'?T.AdditiveBlending:T.NormalBlending,
+   defines:flags,vertexShader:gl.vertex,fragmentShader:gl.frag,
+   uniforms:{...shared,ink:U(mats[id]||null),reflection:U(id==='asphalt'?reflection.texture:null)}
+  });
+ }
+ for(const {name,material:id,offset,count} of world.meshes){
+  if(!count)continue;
+  const data=new T.InterleavedBuffer(new Float32Array(buf,offset,count*12),12),geo=new T.BufferGeometry();
+  for(const [attr,len,start] of [['position',3,0],['normal',3,3],['uv',2,6],['tint',4,8]])geo.setAttribute(attr,new T.InterleavedBufferAttribute(data,len,start));
+  geo.computeBoundingSphere();
+  const obj=new T.Mesh(geo,surface(id));obj.name=name;
+  if(id==='train'){obj.renderOrder=-1;train.push(obj)}
+  if(id==='asphalt')terrain.push(obj);
+  if(id==='halo')obj.renderOrder=3;
+  const [key,piece]=name.split('_');
+  if(actors.has(key)){
+   const {root,w,parts}=actors.get(key);
+   const leg=piece.startsWith('leg'),arm=piece.startsWith('arm');
+   const pivot=leg?.80:arm?1.39:0;
+   const joint=new T.Group();root.add(joint);joint.position.z=pivot;
+   obj.position.fromArray(w.start).negate();obj.position.z-=pivot;
+   joint.add(obj);
+   if(leg||arm)parts.push({joint,rad:(leg?.39:-.31)*(piece.endsWith('L')?1:-1)});
+   continue;
+  }
+  if(id==='solid'&&!name.startsWith('Marquee')&&!name.startsWith('GlowRun')){
+   const medium=distantShape(geo,.023,.9),far=distantShape(geo,.16,2.1);
+   if(far!==geo)levels.push({obj,geo,medium,far,center:geo.boundingSphere.center,r:geo.boundingSphere.radius});
+  }
+  scene.add(obj);
+ }
+ let fullDetail=false;
+ const lod=(x,y,mirror)=>{
+  // The wet-road pass is half resolution and blurred again by the asphalt.
+  const k=mirror?.53:1;
+  for(const {obj,geo,medium,far,center,r} of levels){
+   const d=(x-center.x)**2+(y-center.y)**2;
+   obj.geometry=fullDetail?geo:d>(r+125*k)**2?far:d>(r+65*k)**2?medium:geo;
+   obj.visible=obj.geometry.index?.count!==0;
+  }
+ };
+ const sky=new T.Mesh(new T.BoxGeometry(2,2,2),new T.ShaderMaterial({uniforms:{seconds:shared.seconds},side:T.BackSide,vertexShader:gl.skyV,fragmentShader:gl.skyF,depthWrite:false}));
+ sky.frustumCulled=false;sky.renderOrder=100;scene.add(sky);
+ const points=coarse?5400:10200;
+ const snowGeo=new T.BufferGeometry();
+ let seed=149839;
+ function rand(){seed=Math.imul(seed,1664525)+1013904223|0;return (seed>>>0)/4294967296}
+ snowGeo.setAttribute('position',new T.BufferAttribute(Float32Array.from({length:3*points},(_,i)=>rand()*(i%3===2?17:48)),3));
+ snowGeo.setAttribute('params',new T.BufferAttribute(Float32Array.from({length:4*points},rand),4));
+ const snow=new T.Points(snowGeo,new T.ShaderMaterial({uniforms:shared,vertexShader:gl.snowV,fragmentShader:gl.snowF,transparent:true,depthWrite:false}));
+ snow.renderOrder=7;snow.frustumCulled=false;scene.add(snow);
+ const pass=new T.Scene(),screen=new T.OrthographicCamera(-1,1,1,-1,0,1);
+ const blur=new T.ShaderMaterial({uniforms:{source:U(null),du:U(V()),first:U(true)},vertexShader:gl.quadV,fragmentShader:gl.blurF,depthWrite:false,depthTest:false});
+ const compose=new T.ShaderMaterial({uniforms:{source:U(image.texture),bloom0:U(smallY.texture),bloom1:U(broadY.texture),exposure:U(.87),depthMap:U(image.depthTexture),eyeScale:U(V()),pixel:shared.pixel},vertexShader:gl.quadV,fragmentShader:gl.composeF,depthWrite:false,depthTest:false});
+ const rect=new T.Mesh(new T.PlaneGeometry(2,2),blur);rect.frustumCulled=false;pass.add(rect);
+ function convolute(input,target,dx,dy,first=false){
+  blur.uniforms.first.value=first;blur.uniforms.source.value=input.texture;blur.uniforms.du.value.set(dx/target.width,dy/target.height);renderer.setRenderTarget(target);renderer.render(pass,screen);
+ }
+ const player={x:0,y:0,z:0,yaw:0,pitch:0},ground=collision(world),buttons=[];
+ const views=world.views?.length?world.views:world.spawns.map(([x,y,z,a],i)=>({name:'地点 '+(i+1),eye:[x,y,1.6],target:[x+Math.sin(a*Math.PI/180),y+Math.cos(a*Math.PI/180),1.6]}));
+ const nav=q('#stops'),cityTab=q('#city-tab'),terminalTab=q('#terminal-tab'),hint=q('#station-hint');
+ const grouped=views.length>9,hintText=hint.textContent,junkTab=q('#junk-tab');
+ const extended=views.length>15&&world.junk?.length>1;
+ const tour=extended?guidedWalk(world.junk,player,ground,()=>go(15)):null;
+ junkTab.hidden=q('#loop-help').hidden=!extended;
+ const shopsTab=q('#shops-tab');
+ shopsTab.hidden=views.length<=20;
+ const tabs=[cityTab,terminalTab,junkTab,shopsTab];
+ const category=i=>i<9?0:i<15?1:i<20?2:3;
+ q('#areas').hidden=!grouped;
+ nav.classList.toggle('grouped',grouped);
+ let area=0,eyeZ=0,elapsed=Number(search.get('time')||0),syncAudio=false;
+ function mark(n){
+  area=n;
+  tabs.forEach((tab,i)=>tab.setAttribute('aria-pressed',String(i===n)));
+  tour?.show(n===2);
+ }
+ function pane(n){
+  mark(n);
+  nav.scrollLeft=n*(nav.clientWidth+5);
+ }
+ tabs.forEach((tab,i)=>tab.onclick=()=>pane(i));
+ nav.onscroll=()=>{
+  if(nav.clientWidth)mark(Math.round(nav.scrollLeft/(nav.clientWidth+5)));
+ };
+ window.addEventListener('resize',()=>pane(area));
+ const go=i=>{
+  tour?.cancel();
+  const {name,eye:[x,y,z],target:[u,v,w],floor:level=0}=views[i],floor=ground(x,y,level);
+  eyeZ=z;
+  Object.assign(player,{x,y,lift:0,velocity:0,z:Number.isFinite(floor)?floor:level,overrideZ:z,yaw:Math.atan2(u-x,v-y),pitch:Math.atan2(w-z,Math.hypot(u-x,v-y))});
+  // A platform preset begins during the approach. Walking there on foot
+  // leaves the city's uninterrupted clock and its audio phase untouched.
+  if(!capture&&level>=8&&world.train){elapsed=26;syncAudio=true}
+  hint.textContent=hintText;hint.hidden=!name.includes('改札');
+  q('#location').textContent=name;
+  buttons.forEach((b,j)=>b.setAttribute('aria-current',i===j?'true':'false'));
+  pane(category(i));
+ };
+ for(const [i,item] of views.entries()){
+  const button=document.createElement('button'),n=document.createElement('span');n.textContent=String(i+1).padStart(2,'0');
+  button.append(n,document.createTextNode(item.name));button.onclick=()=>go(i);buttons.push(button);nav.appendChild(button);
+  const page=category(i),index=i-[0,9,15,20][page];
+  const cols=page===2&&index>=3?3:2;
+  button.dataset.area=['city','terminal','north','shops'][page];
+  if(page===3)button.style.setProperty('--shop-row',1+2*index);
+  button.style.setProperty('--col',1+index%3*cols+page*6);
+  button.style.setProperty('--width',cols);
+  button.style.setProperty('--row',1+Math.floor(index/3)*(page?3:2));
+ }
+ for(const line of world.credits||[]){const el=document.createElement('p');el.textContent=line;q('#sources').appendChild(el)}
+ q('#hud').hidden=search.has('hide');if(search.has('hide'))document.body.classList.add('clean');
+ go(Math.min(views.length-1,Math.max(0,parseInt(search.get('view')||'0',10)||0)));
+ const move=controls(canvas,world,player,ground,go,buttons),mix=startAudio(world,player,()=>elapsed);
+ let last=performance.now(),first=true;
+ document.addEventListener('visibilitychange',()=>{last=performance.now()});
+ const draw=()=>{
+  const now=performance.now(),wall=(now-last)/1000,dt=Math.min(.10,wall);last=now;
+  if(!capture&&!first&&!syncAudio)elapsed+=wall;
+  const time=elapsed;
+  if(move(dt))tour?.cancel();
+  tour?.update();
+  const rail=railPose(time);
+  walkCrowd(time,player.x,player.y);
+  shared.trainVisibility.value=rail.opacity;
+  for(const car of train){car.position.set(rail.dx,rail.dy,0);car.visible=rail.opacity>0}
+  mix(syncAudio,rail);syncAudio=false;
+  const {x,y,z,yaw,pitch}=player;
+  if(grouped&&player.overrideZ===undefined){
+   const close=z<.55&&x>117&&x<130.2&&Math.abs(y-11.4)<4.75;
+   if(hint.hidden===close)hint.hidden=!close;
+   if(close){
+    const label=Math.sin(yaw)<-.3?'振り返って、改札へ。'+hintText:hintText;
+    if(hint.textContent!==label)hint.textContent=label;
+   }
+  }
+  eyeZ=player.overrideZ??(capture?z+1.6:T.MathUtils.damp(eyeZ,z+1.6,18,dt));
+  const Z=Math.min(eyeZ,z+1.60+ground.headroom(x,y,z)-player.lift)+player.lift;
+  if(window.__tourQA)window.districtProof={player:{...player},eye:Z,rail,train:train[0]?.position.toArray(),
+   walkers:[...actors].map(([key,{root,parts}])=>({key,xyz:root.position.toArray(),visible:root.visible,theta:root.rotation.z,joints:parts.map(a=>a.joint.quaternion.toArray())}))};
+  const ax=x+Math.sin(yaw)*Math.cos(pitch),ay=y+Math.cos(yaw)*Math.cos(pitch),az=Z+Math.sin(pitch);
+  compose.uniforms.eyeScale.value.set(cam.aspect,1).multiplyScalar(Math.tan(cam.fov*Math.PI/360));
+  cam.position.set(x,y,Z);cam.lookAt(ax,ay,az);
+  mirror.position.set(x,y,-Z);mirror.lookAt(ax,ay,-az);mirror.updateMatrixWorld(true);
+  shared.mirrored.value.multiplyMatrices(mirror.projectionMatrix,mirror.matrixWorldInverse);
+  shared.pscale.value=image.height*.5/Math.tan(cam.fov*Math.PI/360);shared.seconds.value=time;shared.pixel.value.set(1/image.width,1/image.height);
+  terrain.forEach(o=>o.visible=false);snow.visible=false;shared.isMirror.value=true;
+  lod(x,y,true);
+  renderer.setRenderTarget(reflection);renderer.render(scene,mirror);
+  const reflectionTriangles=renderer.info.render.triangles;
+  terrain.forEach(o=>o.visible=true);snow.visible=true;shared.isMirror.value=false;
+  lod(x,y,false);
+  renderer.setRenderTarget(image);renderer.render(scene,cam);
+  if(capture)window.frameInfo={sceneTriangles:renderer.info.render.triangles,reflectionTriangles,
+   sceneDraws:renderer.info.render.calls};
+  rect.material=blur;
+  convolute(image,smallX,.95,0,true);convolute(smallX,smallY,0,.95);
+  convolute(smallY,broadX,1.52,0);convolute(broadX,broadY,0,1.52);
+  rect.material=compose;
+  renderer.setRenderTarget(null);renderer.render(pass,screen);
+  if(first){q('#loading').hidden=true;document.body.classList.add('ready');first=false;pane(area)}
+ };
+ progress(94);
+ if(capture){draw();window.frame=(i,t,full=false)=>{fullDetail=full;if(typeof i==='number')go(i);if(typeof t==='number')elapsed=t;draw()};window.setLocation=go;window.pose=player;window.check=ground}
+ else{const run=()=>{draw();requestAnimationFrame(run)};run()}
+}
+main().catch(e=>{
+ console.error(e);q('progress').hidden=true;
+ q('#loading span').textContent=location.protocol==='file:'?'フォルダを展開して、付属の起動スクリプトから開いてください。':'読み込みに失敗しました。\n'+String(e?.message||e).slice(0,260);
+});

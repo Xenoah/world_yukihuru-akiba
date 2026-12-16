@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: c4a8cb35dbc84f298320d56f75433647
+  companyName: Independent
+  productName: 雪降る秋葉原・駅から北の電気街へ
+  defaultScreenWidth: 1920
+  defaultScreenHeight: 1080
+  m_ActiveColorSpace: 1
+  runInBackground: 1
+  scriptingRuntimeVersion: 1
+  activeInputHandler: 2
+  apiCompatibilityLevelPerPlatform:
+    Standalone: 6

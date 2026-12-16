@@ -1,0 +1,139 @@
+{
+  "audio": [
+    {
+      "file": "Maid.wav",
+      "length_seconds": 43.2,
+      "rate_hz": 32000,
+      "channels": 1,
+      "peak_dbfs": -5.81,
+      "rms_dbfs": -19.148,
+      "max_dc": 7.1e-05,
+      "loop": true,
+      "seam_delta_dbfs": -51.721,
+      "sample_delta_99_5_percentile_dbfs": -27.619,
+      "sha256": "757a5e680e5aba8126d5496e376d3b7c86b10bf5cabc15406c7da85cebfef247",
+      "bpm": 100,
+      "metre": 3,
+      "bars": 24,
+      "bar_range_dbfs": [
+        -20.718,
+        -17.288
+      ]
+    },
+    {
+      "file": "PC.wav",
+      "length_seconds": 32.0,
+      "rate_hz": 32000,
+      "channels": 1,
+      "peak_dbfs": -5.438,
+      "rms_dbfs": -19.149,
+      "max_dc": 1.97e-05,
+      "loop": true,
+      "seam_delta_dbfs": -40.426,
+      "sample_delta_99_5_percentile_dbfs": -23.308,
+      "sha256": "3d0217e47a1b6a8f5b193dd908f29bd4c65fa90870d29a5579b6b53a57177ab8",
+      "bpm": 120,
+      "metre": 4,
+      "bars": 16,
+      "bar_range_dbfs": [
+        -21.263,
+        -17.645
+      ]
+    },
+    {
+      "file": "Discount.wav",
+      "length_seconds": 30.0,
+      "rate_hz": 32000,
+      "channels": 1,
+      "peak_dbfs": -4.399,
+      "rms_dbfs": -19.168,
+      "max_dc": 0.0001594,
+      "loop": true,
+      "seam_delta_dbfs": -42.247,
+      "sample_delta_99_5_percentile_dbfs": -21.347,
+      "sha256": "b4a8710a5c281d58c6ec22c5ada88cfa439452171303f026ab7e0cf92862c0dd",
+      "bpm": 128,
+      "metre": 4,
+      "bars": 16,
+      "bar_range_dbfs": [
+        -19.677,
+        -18.583
+      ]
+    },
+    {
+      "file": "Parts.wav",
+      "length_seconds": 40.0,
+      "rate_hz": 32000,
+      "channels": 1,
+      "peak_dbfs": -5.945,
+      "rms_dbfs": -19.147,
+      "max_dc": 9.94e-05,
+      "loop": true,
+      "seam_delta_dbfs": -36.793,
+      "sample_delta_99_5_percentile_dbfs": -25.074,
+      "sha256": "9af3646d24f9e535a00e0cc0b83d65ef8cb06f2a79a978315b19b208f3c3151f",
+      "bpm": 96,
+      "metre": 4,
+      "bars": 16,
+      "bar_range_dbfs": [
+        -19.759,
+        -18.548
+      ]
+    },
+    {
+      "file": "Rail.wav",
+      "length_seconds": 60.0,
+      "rate_hz": 32000,
+      "channels": 1,
+      "peak_dbfs": -4.28,
+      "rms_dbfs": -21.633,
+      "max_dc": 1e-07,
+      "loop": true,
+      "seam_delta_dbfs": -41.943,
+      "sample_delta_99_5_percentile_dbfs": -23.12,
+      "sha256": "ae9593e3c602bc39ca5152e55918b26cf748dd4a1f95300eb91f2698e2905b01",
+      "window_rms_dbfs": {
+        "cruise": -19.354,
+        "approach": -23.575,
+        "braking": -28.638,
+        "stop": -30.853,
+        "start": -30.282,
+        "accelerating": -22.866
+      }
+    },
+    {
+      "file": "Platform.wav",
+      "length_seconds": 60.0,
+      "rate_hz": 32000,
+      "channels": 1,
+      "peak_dbfs": -5.413,
+      "rms_dbfs": -24.103,
+      "max_dc": 1.7e-06,
+      "loop": true,
+      "seam_delta_dbfs": -54.051,
+      "sample_delta_99_5_percentile_dbfs": -23.158,
+      "sha256": "33099ed25237aa9d915cacedecfcacff4e3857bf81c8a1cccd24a33dd7fb2857",
+      "window_rms_dbfs": {
+        "cruise": -32.09,
+        "approach": -23.657,
+        "braking": -19.555,
+        "stop": -21.087,
+        "start": -22.171,
+        "accelerating": -23.686
+      }
+    }
+  ],
+  "track_length_metres": 506.6664146595864,
+  "station_stop_x_displacement": 392,
+  "dwell_seconds": [
+    36.0,
+    44.0
+  ],
+  "axles": 12,
+  "rail_joints": 20,
+  "axle_events": 240,
+  "max_sample_grid_joint_error_m": 0.00021926,
+  "first_contact_after_departure_s": 45.16289,
+  "last_contact_before_arrival_s": 33.151886,
+  "note": "Composed PCM sources, not a runtime capture. All times use one 60 s local cycle."
+}

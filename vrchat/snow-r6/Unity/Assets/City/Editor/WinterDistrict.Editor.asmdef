@@ -1,0 +1,25 @@
+{
+    "name": "WinterDistrict.Editor",
+    "rootNamespace": "WinterDistrict",
+    "references": [],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.vrchat.worlds",
+            "expression": "3.10.7",
+            "define": "WINTER_WORLDS"
+        },
+        {
+            "name": "com.vrchat.base",
+            "expression": "3.10.7",
+            "define": "WINTER_BASE"
+        }
+    ],
+    "noEngineReferences": false
+}

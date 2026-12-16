@@ -1,0 +1,12 @@
+{
+  "compare_files": {
+    "buildings.json": "d3753af8a4f664eb79817673e08d145c81cdf758a5c4028ad2f3cff622f3db13",
+    "provenance.json": "88e3db617009642f4d231e5f4b915b2f84a89b133f47f41fe168b3f522d559e7",
+    "source.json": "1483ae4d459c5e8e999f050cdb5bd77b4cfad350394b760de5aef8e3a0668877",
+    "lod2.json": "19b22054f16a9652a75f5e19c9e9b7eb559cd20fc6646029633b97592cc1813b",
+    "courtyards.json": "4d9d3f6ba5d1ad87e8442089c566e2e115d52995decc4262f1d30bab37ade6cc"
+  },
+  "valid_polygons": 446,
+  "valid_polygons_with_holes": 12,
+  "xyz_lod2_vertices": 57054
+}

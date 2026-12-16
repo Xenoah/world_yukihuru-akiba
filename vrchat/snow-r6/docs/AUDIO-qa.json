@@ -1,0 +1,59 @@
+{
+  "audio": [
+    {
+      "file": "Night.wav",
+      "length_seconds": 80.0,
+      "rate_hz": 32000,
+      "channels": 2,
+      "peak_dbfs": -6.017,
+      "rms_dbfs": -20.643,
+      "max_dc": 3.3e-06,
+      "loop": true,
+      "seam_delta_dbfs": -50.846,
+      "sample_delta_99_5_percentile_dbfs": -31.896,
+      "sha256": "89b35937619485792821d8b37ab5b8f517b9952d6c3746d512434e6096420b11",
+      "stereo_correlation": 0.8814,
+      "mono_fold_dbfs": -20.909
+    },
+    {
+      "file": "Street.wav",
+      "length_seconds": 37.0,
+      "rate_hz": 32000,
+      "channels": 1,
+      "peak_dbfs": -5.848,
+      "rms_dbfs": -20.115,
+      "max_dc": 3.8e-06,
+      "loop": true,
+      "seam_delta_dbfs": -41.182,
+      "sample_delta_99_5_percentile_dbfs": -23.108,
+      "sha256": "8d00012f800e66f08373976f781678322795907dcbd9233de5750e8b5b36c3bb"
+    },
+    {
+      "file": "Hum.wav",
+      "length_seconds": 11.0,
+      "rate_hz": 32000,
+      "channels": 1,
+      "peak_dbfs": -10.182,
+      "rms_dbfs": -22.067,
+      "max_dc": 4.6e-06,
+      "loop": true,
+      "seam_delta_dbfs": -49.02,
+      "sample_delta_99_5_percentile_dbfs": -30.231,
+      "sha256": "abcb0e983698812d55b361a3fbd72b348c7eda963ae8048c35884c328ce908b8"
+    },
+    {
+      "file": "Chime.wav",
+      "length_seconds": 1.7,
+      "rate_hz": 32000,
+      "channels": 1,
+      "peak_dbfs": -8.708,
+      "rms_dbfs": -22.141,
+      "max_dc": 2.8e-05,
+      "loop": false,
+      "seam_delta_dbfs": -240.0,
+      "sample_delta_99_5_percentile_dbfs": -27.449,
+      "sha256": "380bc57c30b09d0313ab0b38d064e72c38817054f024367916031ef0c20e9dd0"
+    }
+  ],
+  "tested": "PCM file metrics and wrap step vs in-loop differences; no Unity playback or headset test."
+}

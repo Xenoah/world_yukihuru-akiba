@@ -1,0 +1,12 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[VV]alidation/
+/Packages/com.vrchat.*/
+/Packages/packages-lock.json
+*.csproj
+*.sln
+.vs/
+.idea/

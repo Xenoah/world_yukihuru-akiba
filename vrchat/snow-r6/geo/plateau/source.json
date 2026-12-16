@@ -1,0 +1,54 @@
+{
+  "dataset": "https://www.geospatial.jp/ckan/dataset/plateau-13101-chiyoda-ku-2025",
+  "year": 2025,
+  "spec": "5.0",
+  "catalog": "https://api.plateauview.mlit.go.jp/datacatalog/citygml/r:139.76865,35.69685,139.77425,35.70146",
+  "bbox_intersects_m_EN": [
+    -230,
+    -160,
+    275,
+    350
+  ],
+  "bbox_lon_lat": [
+    139.76865828268316,
+    35.696857908968006,
+    139.77423900983533,
+    35.7014545741325
+  ],
+  "origin_lon_lat": [
+    139.7712,
+    35.6983
+  ],
+  "metres_per_degree_lon_lat": [
+    90490,
+    110950
+  ],
+  "source_crs": "EPSG:6697",
+  "source_files": [
+    {
+      "code": "53394631",
+      "url": "https://assets.cms.plateau.reearth.io/assets/5d/dc07c5-ace7-465a-9c99-53f6d78f6164/13101_chiyoda-ku_pref_2025_citygml_1_op/udx/bldg/53394631_bldg_6697_op.gml",
+      "uncompressed_bytes": 230411661,
+      "download_finished_utc": "2026-12-16T03:34:29.037118+00:00",
+      "sha256_uncompressed": "564292e4bc03a2611ea426149bbe68f8c7ccd8a50f64ac152d7afcacd75bcaf5"
+    },
+    {
+      "code": "53394641",
+      "url": "https://assets.cms.plateau.reearth.io/assets/5d/dc07c5-ace7-465a-9c99-53f6d78f6164/13101_chiyoda-ku_pref_2025_citygml_1_op/udx/bldg/53394641_bldg_6697_op.gml",
+      "uncompressed_bytes": 104381993,
+      "download_finished_utc": "2026-12-16T03:34:26.337144+00:00",
+      "sha256_uncompressed": "236c20f5a697c52ee4a8c3c66a96c4e8e9946352ad6cc252e2fe3342f67d335a"
+    }
+  ],
+  "counts": {
+    "source_buildings_inspected": 5819,
+    "height_measuredHeight": 430,
+    "from_53394631": 250,
+    "height_lod1_zrange": 16,
+    "from_53394641": 196
+  },
+  "creationDates_of_extracted": {
+    "2024-03-15": 446
+  },
+  "buildings": 446
+}

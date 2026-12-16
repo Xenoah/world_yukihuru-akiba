@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06111e">
+<title>雪降る秋葉原 ／ 電気街口から</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./night.css">
+</head>
+<body>
+<canvas id="street" aria-label="街を歩く。画面のドラッグで見回す。" tabindex="0"></canvas>
+<div id="loading" role="status"><div class="flake">✳</div><strong>雪降る秋葉原</strong><progress max="100" value="5"></progress><span>街区を読み込んでいます</span>
+<aside id="data-badge">
+<b>AIとつくった冬の街　／　秋葉原駅西側</b>
+<div>道と線路は © OpenStreetMap contributors</div>
+<div>openstreetmap.org/copyright　ODbL 1.0</div>
+<div>3D都市モデル（Project PLATEAU）千代田区（2025年度）</div>
+<div>東京都・国土交通省都市局　CC BY 4.0</div>
+<div>2026.12.16 取得　建物形状と高さを抽出・加工</div>
+</aside></div>
+<section id="hud" hidden>
+<header>
+<div id="identity"><svg width="33" height="33" viewBox="-16 -16 32 32" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"><g id="arms"><path d="M0 0V-14M-4 -11L0 -7L4 -11M0 -4L3 -2"/></g><use href="#arms" transform="rotate(60)"/><use href="#arms" transform="rotate(120)"/><use href="#arms" transform="rotate(180)"/><use href="#arms" transform="rotate(240)"/><use href="#arms" transform="rotate(300)"/></svg><div><span class="small">AIとつくった冬の街<span>　／　ブラウザ版</span></span><h1>雪降る秋葉原<span>電気街口から</span></h1></div></div>
+<div id="controls">
+<button id="audio" aria-pressed="false" title="音楽と街の音を切り替え"><i id="bars"><b></b><b></b><b></b><b></b></i><span>音を入れる</span></button>
+<button id="help" title="歩き方とデータ出典" aria-label="歩き方と出典">案内</button>
+<button id="hide" title="表示を隠す [H]" aria-label="表示を隠す"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button>
+</div></header>
+<aside id="journey" aria-label="ジャンク通りの周回路" hidden>
+<svg viewBox="0 0 82 108" aria-label="北が上。丸印が現在地" role="img">
+ <path stroke="#bddfee" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" id="course"/>
+ <path stroke="#f6c578" fill="none" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" id="trail"/>
+ <g fill="#c8e7ee"><text x="4" y="17" font-size="10">北</text><path d="M9 0l3 6-3-1-3 1Z"/></g>
+ <circle id="origin" r="3" stroke="#fff" fill="#143a45"/>
+ <g id="marker"><path fill="#b6f8ff" d="M0 -11l-4 6h8Z"/><circle r="4" fill="#7ef0ff" stroke="#0a2338" stroke-width="1.5"/></g>
+</svg>
+<div><strong id="route-title">ジャンク通り</strong><span id="odometer"></span>
+<button type="button" id="loop-go">入口から一周</button></div></aside>
+<footer>
+<div id="station-hint" hidden>改札を抜けて右へ。点字ブロックに沿って左へ曲がり、階段を上るとホームです。</div>
+<div class="roadline"><div id="areas" aria-label="見どころの切り替え"><button id="city-tab" aria-pressed="true" aria-controls="stops">街を歩く</button><button id="terminal-tab" aria-pressed="false" aria-controls="stops">駅と店内</button><button id="junk-tab" hidden aria-pressed="false" aria-controls="stops">ジャンク通り</button><button id="shops-tab" hidden aria-pressed="false" aria-controls="stops">お店巡り</button></div><div></div><span id="location"></span></div>
+<nav id="stops" aria-label="見どころ"></nav>
+<div id="lower"><span id="tip">W A S D　移動　／　Space　ジャンプ　／　ドラッグ　見回す</span><button id="credits" title="データの出典を表示">© OpenStreetMap contributors　／　3D都市モデル 千代田区 加工</button></div>
+</footer>
+</section>
+<button id="jump" type="button" aria-label="ジャンプ"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h14M10 13V3M5 8l5-5 5 5"/></svg>跳ぶ</button>
+<div id="pad" aria-label="移動スティック"><div id="cursor"></div></div><button id="show" hidden aria-label="案内を表示">表示</button>
+<dialog id="about"><form method="dialog"><button aria-label="閉じる">×</button></form>
+<div class="small">街区案内</div><h2>冬の秋葉原を歩く</h2>
+<p>左右にドラッグして周囲を見回せます。画面下の地名で別の場所へ移動できます。</p>
+<p id="loop-help" hidden>「ジャンク通り」で北の街区を選びます。J で入口に移動。「入口から一周」で入口から自動で歩き、ドラッグで見回せます。「一時停止」で止まり、移動キーやスティックで自由に歩けます。</p>
+<p>「駅と店内」から改札やホームへ。駅の出現地点では振り返って改札を通り、右に進みます。点字ブロックに沿って左へ曲がり、階段を上ってください。列車は約1分に1本。ホームで8秒間停車して発車します。乗車はできません。</p>
+<p>「お店巡り」では、メイドカフェ、中古パソコン、ディスカウント店へ移動できます。右上で音を入れ、店内ごとの音楽やホームを離れる車輪の音に耳を傾けてください。</p>
+<p>数字の 1〜9 は街の見どころ、0 は改札前です。角括弧のキーで前後の視点を選べます。</p>
+<p>キーボードでは W A S D または矢印で移動、Space でジャンプ。ダブルクリックで視点を固定し、Esc で解除。H で案内を隠し、R で最初の場所に戻れます。タッチ操作では左の丸で移動、右の「跳ぶ」でジャンプします。</p>
+<p>街並みを実際の地理データに重ねた創作風景です。現地の道案内にはご利用いただけません。</p>
+<h3>地理データと加工</h3><div id="sources"></div>
+<p id="osm"><a href="https://www.openstreetmap.org/copyright" rel="noreferrer noopener" target="_blank">© OpenStreetMap contributors<br>openstreetmap.org/copyright</a></p>
+<p><a href="https://www.geospatial.jp/ckan/dataset/plateau-13101-chiyoda-ku-2025" rel="noreferrer noopener" target="_blank">東京都・国土交通省都市局　建築物モデル原典</a><br>建物形状と高さを抽出・座標変換し、外装を創作。<br><a href="https://creativecommons.org/licenses/by/4.0/" rel="noreferrer noopener" target="_blank">CC BY 4.0　利用条件</a></p>
+</dialog>
+<script>
+if(location.protocol==='file:'){
+ document.querySelector('progress').hidden=true;
+ document.querySelector('#loading span').textContent='展開先で preview/start.cmd を起動するか、\npython3 preview/serve.py --port 0 --open を実行してください。';
+}
+</script>
+<script type="module" src="./walk.js"></script></body></html>

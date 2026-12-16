@@ -1,0 +1,17 @@
+/art/
+/checks/
+/OfflineTour/
+/Unity/Verification/
+/Unity/Assets/City/Audio/
+/Unity/Assets/City/Lighting/
+/Unity/Assets/City/Materials/
+/Unity/Assets/City/Meshes/
+/Unity/Assets/City/Scenes/
+/Unity/Assets/City/Textures/
+/Unity/Assets/City/Runtime/*.asset
+/Unity/Assets/City/Editor/Waypoints.json
+/Unity/Assets/SerializedUdonPrograms/
+*.meta
+/preview/checks/*
+!/preview/checks/ROUTE-LICENSE.md
+/docs/PRINT-sheet.jpg

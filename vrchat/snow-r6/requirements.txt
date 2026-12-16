@@ -1,0 +1,8 @@
+# Reproduction environment (Python 3.12), optional Blender and browser checks are separate.
+numpy==2.3.5
+scipy==1.17.0
+Pillow==13.0.0
+fonttools==4.61.1
+shapely==2.2.0
+PyYAML==6.0.3
+

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.cmd -text
+*.png binary
+*.jpg binary
+*.wav binary
+*.bin binary
+*.blend binary
