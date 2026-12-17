@@ -126,7 +126,7 @@ def elevation(g,w,h,bid,k,r,rich,level,active):
   for j in range(2):
    g.at(1.12*j-w*.36,-.215,5.27).box(0,0,-.06,.92,.51,.11,STEEL)
    furniture.condenser(g.at(1.12*j-w*.36,-.215,5.27))
-def buildings():
+def buildings(record=None):
  source=json.loads((ROOT/'geo/plateau/buildings.json').read_text())
  osm=json.loads((ROOT/'geo/osm/routes.json').read_text())
  walk=LineString(osm['walk']['line'])
@@ -170,9 +170,11 @@ def buildings():
    D['walls'].append(list(floor.exterior.coords)[:-1])
    for a,b0 in zip(list(floor.exterior.coords),list(floor.exterior.coords)[1:]):
     w=dist(a,b0);f=frame(a,b0,sector)
+    if record:record.lower(i,f,w)
     f.panel(0,0,1.6,w,3.24,base)
   for k,(a,b0) in enumerate(zip(ring,ring[1:]+ring[:1])):
    w=dist(a,b0);f=frame(a,b0,sector)
+   if record:record.edge(i,k,f,w,h,base,shop,shop_width if shop else None)
    bottom=3.2 if rich else -.13
    f.panel(0,0,(bottom+h)/2,w,h-bottom,base)
    if w<1.55:continue
@@ -210,8 +212,9 @@ def buildings():
      open_shop=has_shop and hypot(unitf.x-shop.x,unitf.y-shop.y)<pitch/2+4.9
      feature(unitf,pitch,retail.PLAN[i][2] if open_shop else (i+side*5+k)%16,r,open_shop)
    if w>2.2 and h>5:elevation(f,w,h,i,k,r,True,level,has_shop)
+  if record:record.close()
   detail_log.append(dict(id=i,height=h,frontage=rich,open_shop=bool(shop)))
- detail_log.extend(north_facades.build(source,north))
+ detail_log.extend(north_facades.build(source,north,record))
  detail_log.sort(key=lambda record:record['id'])
  (ROOT/'checks/buildings.json').write_text(json.dumps(detail_log,indent=2))
 

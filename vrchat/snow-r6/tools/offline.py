@@ -15,7 +15,10 @@ DEFAULT = ROOT / 'OfflineTour'
 PAGE = 'Walk.html'
 CITY = 'Unity/Assets/City/'
 GUIDE = """雪降る秋葉原 ／ 電気街口から
-AIとつくった冬の街　｜　PCブラウザ用オフライン版 r7
+AIとつくった冬の街　｜　PCブラウザ用オフライン版 r8
+B キーで、駅前から中央通りの東西、北の交差点、路地の食堂まで8か所を順に巡れます。
+Shift と B で一つ戻ります。タッチ操作では「案内」で街角を選んでください。
+新しい飾り窓や階段は外から見る展示です。元からの17店は中まで歩けます。
 
 ジャンク通りは J キーで入口へ。「入口から一周」で北の街区を自動散策できます。
 駅の改札を通り抜けたら、右へ。点字ブロックに沿って左へ曲がり、
@@ -89,6 +92,7 @@ async function loadFile(path,binary=false){
     script=replace_once(script,"location.protocol==='file:'?'フォルダを展開して、付属の起動スクリプトから開いてください。':","")
     script=replace_once(script,"const progress=n=>q('progress').value=n;",
                         "const progress=n=>q('progress').value=Math.max(n,q('progress').value);")
+    script=replace_once(script, "loadAsync(art8Path)", "loadAsync(resources.url(art8Path))")
     # Numeric camera telemetry is used only by the local QA script, on request.
     script=replace_once(script,"const move=controls(canvas,world,player,ground,go,buttons),",
         "if(window.__tourQA){window.tourPosition=()=>({...player});window.tourGround=ground;}\n const move=controls(canvas,world,player,ground,go,buttons),")
@@ -215,6 +219,11 @@ def make(out=DEFAULT):
         raise ValueError('Finish the district export before packaging the tour.')
     resources['../art/district7.json']=(district,'application/json')
     resources['../art/district7.bin']=(extra_meshes,'application/octet-stream')
+    for rel,kind in (('art/front8.json','application/json'),('art/front8.bin','application/octet-stream'),
+                     ('Unity/Assets/Winter8/Textures/Front.png','image/png')):
+        resources['../'+rel]=(read(rel),kind)
+    if digest(resources['../art/front8.bin'][0])!=json.loads(resources['../art/front8.json'][0])['sha']:
+        raise ValueError('Rebuild the frontage layer before packaging.')
     for name in ('vendor/three.core.min.js','vendor/three.module.min.js','motion.js','district.js',
                  'city.glsl.js','pose7.js','crowd7.js','walk.js'):
         blob=read('preview/'+name)

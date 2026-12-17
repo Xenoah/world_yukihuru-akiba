@@ -1,6 +1,6 @@
 # 雪降る秋葉原
 
-**[VRChat PC 向け r7 ｜ AIとつくった冬の夜](vrchat/snow-r6/README.md)**　冬の駅前や横断歩道、店先に95人を追加。近づくと消える群衆と、低い袖看板や陳列棚を加えました。[Unity への追加と取り外し](vrchat/snow-r6/docs/R7.md) ／ [写真と演出の記録](vrchat/snow-r6/docs/OBSERVATIONS.md)
+**[VRChat PC 向け r8 ｜ AIとつくった冬の電気街](vrchat/snow-r6/README.md)**　改札から中央通りへ。西の赤いゲーム街、東の電気店、路地に並ぶ麺の屋台や模型の棚を、51棟の間口に合わせて作りました。[Unityへの追加と撤去](vrchat/snow-r6/docs/R8.md) ／ [資料と売場の比較](vrchat/snow-r6/docs/MIX8.md) ／ [写真と動画の観察](vrchat/snow-r6/docs/STREET8.md)
 
 ## ブラウザ公開版 v1.0.0
 

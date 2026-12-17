@@ -1,0 +1,979 @@
+{
+  "as_of": "2026-12-17",
+  "timezone": "Asia/Tokyo",
+  "method": "docs/SURVEY8.md",
+  "count_unit": "outlet",
+  "sources": {
+    "A": "https://akiba.or.jp/astyle/img/akibaAstyle155_map.pdf",
+    "B": "https://akiba.or.jp/denkigai2026winter/img/map.pdf",
+    "C": "https://akiba.or.jp/astyle/img/omotenashi2026map.pdf",
+    "M": "https://e-akihabara.jp/member/",
+    "T": "https://e-akihabara.jp/dutyfree/index.html",
+    "W2": "https://www.matahari-hd.co.jp/news/news-detail.php?id=26",
+    "W10": "https://www.akiba-scope.net/shop/?c=0400&p=5",
+    "W13b": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2164382.html",
+    "W13": "https://prtimes.jp/main/html/rd/p/000000812.000041970.html",
+    "W14": "https://visit-chiyoda.tokyo/app/spot/detail/819",
+    "E4": "https://www.gdm.or.jp/crew/2022/0216/427904",
+    "E8": "https://www.akiba-scope.net/shop/418.html",
+    "E8b": "https://tabelog.com/tokyo/A1310/A131001/13045716/",
+    "G8": "https://cardkingdom.jp/stores/akihabara-2/",
+    "G9": "https://cardkingdom.jp/stores/akihabara-ekimae/",
+    "G11": "https://bandainamco-am.co.jp/game_center/loc/akihabara/",
+    "G12": "https://maps.zensho.co.jp/jp/detail/5391.html",
+    "G13": "https://www.akindo-sushiro.biz/shop/detail.php?id=2143&pref=13",
+    "J1": "https://www.dandadan.jp/news/7680/",
+    "J2b": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2154679.html",
+    "J2": "https://www.akiba-scope.net/shop/649.html?c=0400",
+    "J3": "https://akhp.jp/log/a202611.html#1107pf",
+    "J3b": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2156902.html",
+    "J3c": "https://www.gdm.or.jp/crew/2026/0929/654109",
+    "J4": "https://www.akiba-scope.net/shop/2127.html",
+    "J5b": "https://akiba-pc.watch.impress.co.jp/docs/sale/2163823.html",
+    "J5": "https://akiba-pc.watch.impress.co.jp/shop/at/pccom.html",
+    "J6": "https://otachu-akiba.com/1go/access/",
+    "J7": "https://www.akiba-scope.net/shop/664.html",
+    "J8": "https://www.akiba-scope.net/shop/?c=0500&p=10",
+    "J9": "https://www.mandarake.co.jp/dir/cmp2/",
+    "J10": "https://www.mandarake.co.jp/dir/cmp/",
+    "S167": "https://akiba.or.jp/store/s167/",
+    "S075": "https://akiba.or.jp/store/s075/",
+    "S113": "https://akiba.or.jp/store/s113/",
+    "S004": "https://akiba.or.jp/store/s004/",
+    "S050": "https://akiba.or.jp/store/s050/",
+    "S238": "https://akiba.or.jp/store/s238/",
+    "S193": "https://akiba.or.jp/store/s193/",
+    "S192": "https://akiba.or.jp/store/s192/",
+    "S153": "https://akiba.or.jp/store/s153/",
+    "S003": "https://akiba.or.jp/store/s003/",
+    "S021": "https://akiba.or.jp/store/s021/",
+    "S001": "https://akiba.or.jp/store/s001/",
+    "S029": "https://akiba.or.jp/store/s029/",
+    "S227": "https://akiba.or.jp/store/s227/",
+    "S194": "https://akiba.or.jp/store/s194/",
+    "S232": "https://akiba.or.jp/store/s232/",
+    "S184": "https://akiba.or.jp/store/s184/",
+    "S083": "https://akiba.or.jp/store/s083/",
+    "S082": "https://akiba.or.jp/store/s082/",
+    "S037": "https://akiba.or.jp/store/s037/",
+    "S038": "https://akiba.or.jp/store/s038/",
+    "W3a": "https://www.akiba-ty2.net/",
+    "W6a": "https://www.akiba-scope.net/shop/?c=1012",
+    "G5a": "https://xn--lcke1fam3w.com/",
+    "GD": "https://maps.gsi.go.jp/"
+  },
+  "totals": {
+    "total": 47,
+    "hobby": 11,
+    "game": 6,
+    "electronics": 13,
+    "food": 9,
+    "maid": 3,
+    "discount": 0,
+    "other": 5,
+    "vacant": 0,
+    "unknown": 0
+  },
+  "by_district": {
+    "west": {
+      "total": 14,
+      "hobby": 4,
+      "game": 4,
+      "electronics": 2,
+      "food": 3,
+      "maid": 0,
+      "discount": 0,
+      "other": 1,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "east": {
+      "total": 11,
+      "hobby": 0,
+      "game": 1,
+      "electronics": 5,
+      "food": 1,
+      "maid": 2,
+      "discount": 0,
+      "other": 2,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "gate": {
+      "total": 12,
+      "hobby": 3,
+      "game": 1,
+      "electronics": 4,
+      "food": 2,
+      "maid": 1,
+      "discount": 0,
+      "other": 1,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "junk": {
+      "total": 10,
+      "hobby": 4,
+      "game": 0,
+      "electronics": 2,
+      "food": 3,
+      "maid": 0,
+      "discount": 0,
+      "other": 1,
+      "vacant": 0,
+      "unknown": 0
+    }
+  },
+  "by_level": {
+    "ground": {
+      "total": 27,
+      "hobby": 8,
+      "game": 5,
+      "electronics": 7,
+      "food": 3,
+      "maid": 0,
+      "discount": 0,
+      "other": 4,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "upper": {
+      "total": 9,
+      "hobby": 2,
+      "game": 0,
+      "electronics": 1,
+      "food": 2,
+      "maid": 3,
+      "discount": 0,
+      "other": 1,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "unknown": {
+      "total": 11,
+      "hobby": 1,
+      "game": 1,
+      "electronics": 5,
+      "food": 4,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    }
+  },
+  "by_district_level": {
+    "west": {
+      "ground": {
+        "total": 8,
+        "hobby": 2,
+        "game": 3,
+        "electronics": 2,
+        "food": 0,
+        "maid": 0,
+        "discount": 0,
+        "other": 1,
+        "vacant": 0,
+        "unknown": 0
+      },
+      "upper": {
+        "total": 2,
+        "hobby": 1,
+        "game": 0,
+        "electronics": 0,
+        "food": 1,
+        "maid": 0,
+        "discount": 0,
+        "other": 0,
+        "vacant": 0,
+        "unknown": 0
+      },
+      "unknown": {
+        "total": 4,
+        "hobby": 1,
+        "game": 1,
+        "electronics": 0,
+        "food": 2,
+        "maid": 0,
+        "discount": 0,
+        "other": 0,
+        "vacant": 0,
+        "unknown": 0
+      }
+    },
+    "east": {
+      "ground": {
+        "total": 6,
+        "hobby": 0,
+        "game": 1,
+        "electronics": 3,
+        "food": 0,
+        "maid": 0,
+        "discount": 0,
+        "other": 2,
+        "vacant": 0,
+        "unknown": 0
+      },
+      "upper": {
+        "total": 2,
+        "hobby": 0,
+        "game": 0,
+        "electronics": 0,
+        "food": 0,
+        "maid": 2,
+        "discount": 0,
+        "other": 0,
+        "vacant": 0,
+        "unknown": 0
+      },
+      "unknown": {
+        "total": 3,
+        "hobby": 0,
+        "game": 0,
+        "electronics": 2,
+        "food": 1,
+        "maid": 0,
+        "discount": 0,
+        "other": 0,
+        "vacant": 0,
+        "unknown": 0
+      }
+    },
+    "gate": {
+      "ground": {
+        "total": 5,
+        "hobby": 3,
+        "game": 1,
+        "electronics": 1,
+        "food": 0,
+        "maid": 0,
+        "discount": 0,
+        "other": 0,
+        "vacant": 0,
+        "unknown": 0
+      },
+      "upper": {
+        "total": 4,
+        "hobby": 0,
+        "game": 0,
+        "electronics": 1,
+        "food": 1,
+        "maid": 1,
+        "discount": 0,
+        "other": 1,
+        "vacant": 0,
+        "unknown": 0
+      },
+      "unknown": {
+        "total": 3,
+        "hobby": 0,
+        "game": 0,
+        "electronics": 2,
+        "food": 1,
+        "maid": 0,
+        "discount": 0,
+        "other": 0,
+        "vacant": 0,
+        "unknown": 0
+      }
+    },
+    "junk": {
+      "ground": {
+        "total": 8,
+        "hobby": 3,
+        "game": 0,
+        "electronics": 1,
+        "food": 3,
+        "maid": 0,
+        "discount": 0,
+        "other": 1,
+        "vacant": 0,
+        "unknown": 0
+      },
+      "upper": {
+        "total": 1,
+        "hobby": 1,
+        "game": 0,
+        "electronics": 0,
+        "food": 0,
+        "maid": 0,
+        "discount": 0,
+        "other": 0,
+        "vacant": 0,
+        "unknown": 0
+      },
+      "unknown": {
+        "total": 1,
+        "hobby": 0,
+        "game": 0,
+        "electronics": 1,
+        "food": 0,
+        "maid": 0,
+        "discount": 0,
+        "other": 0,
+        "vacant": 0,
+        "unknown": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "W01",
+      "district": "west",
+      "level": "ground",
+      "use": "other",
+      "floor": "1F",
+      "source": "S167",
+      "locator": "B2・高架脇・薬と日用品、1〜2階",
+      "corroboration": [
+        "B",
+        "C"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "W02",
+      "district": "west",
+      "level": "ground",
+      "use": "game",
+      "floor": "1F",
+      "source": "W2",
+      "locator": "B2・高架北の街区・遊技、地下1〜8階",
+      "corroboration": [
+        "A"
+      ],
+      "basement": "B1F",
+      "lowest_sales_floor": "B1F"
+    },
+    {
+      "id": "W04",
+      "district": "west",
+      "level": "ground",
+      "use": "hobby",
+      "floor": "1F",
+      "source": "S113",
+      "locator": "B2・模型とゲームの物販、公式フロア案内の1階模型売場",
+      "corroboration": [
+        "A",
+        "B"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "W05",
+      "district": "west",
+      "level": "upper",
+      "use": "food",
+      "floor": "7F",
+      "source": "A",
+      "locator": "B2・W04内、7階の独立した喫茶",
+      "corroboration": [
+        "C"
+      ],
+      "lowest_sales_floor": "7F"
+    },
+    {
+      "id": "W06",
+      "district": "west",
+      "level": "ground",
+      "use": "electronics",
+      "floor": "1F",
+      "source": "S004",
+      "locator": "B2・海外向け家電と旅行用品、外国語版9番、店舗索引に1階",
+      "corroboration": [
+        "B",
+        "C",
+        "T",
+        "W6a"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "W07",
+      "district": "west",
+      "level": "ground",
+      "use": "game",
+      "floor": "1F",
+      "source": "A",
+      "locator": "B2・外国語版8番の遊技1〜4階、運営元店舗番号00001703",
+      "corroboration": [
+        "C"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "W08",
+      "district": "west",
+      "level": "unknown",
+      "use": "hobby",
+      "floor": "B1F",
+      "source": "A",
+      "locator": "B2・外国語版8番の地下書籍売場",
+      "corroboration": [
+        "C"
+      ],
+      "lowest_sales_floor": "B1F"
+    },
+    {
+      "id": "W09",
+      "district": "west",
+      "level": "unknown",
+      "use": "game",
+      "floor": null,
+      "source": "A",
+      "locator": "B2・1-11街区・大通り側の遊技3号館",
+      "corroboration": [
+        "C"
+      ],
+      "lowest_sales_floor": null
+    },
+    {
+      "id": "W10",
+      "district": "west",
+      "level": "ground",
+      "use": "hobby",
+      "floor": "1F",
+      "source": "W10",
+      "locator": "B2・1-11-7・漫画専門、1階の掲載と公式の上階案内",
+      "corroboration": [
+        "A"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "W11",
+      "district": "west",
+      "level": "unknown",
+      "use": "food",
+      "floor": null,
+      "source": "A",
+      "locator": "B2・1-11-7・カレー、公式店舗番号58",
+      "corroboration": [
+        "C"
+      ],
+      "lowest_sales_floor": null
+    },
+    {
+      "id": "W12",
+      "district": "west",
+      "level": "unknown",
+      "use": "food",
+      "floor": null,
+      "source": "A",
+      "locator": "B2・1-11-8・丼、公式店舗番号061319",
+      "corroboration": [
+        "C"
+      ],
+      "lowest_sales_floor": null
+    },
+    {
+      "id": "W13",
+      "district": "west",
+      "level": "ground",
+      "use": "game",
+      "floor": "1F",
+      "source": "W13",
+      "locator": "B2・W07隣の別館・景品ゲーム、開設案内の1階",
+      "corroboration": [
+        "W13b"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "W14",
+      "district": "west",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "3F",
+      "source": "W14",
+      "locator": "B2・西の裏手、3〜5階の旧作ゲーム物販",
+      "corroboration": [
+        "A"
+      ],
+      "side_street": true,
+      "lowest_sales_floor": "3F"
+    },
+    {
+      "id": "W15",
+      "district": "west",
+      "level": "ground",
+      "use": "electronics",
+      "floor": "1F",
+      "source": "S050",
+      "locator": "B2・西の裏手、店舗サイトの1階中古本体・2階部品",
+      "corroboration": [
+        "A",
+        "B"
+      ],
+      "side_street": true,
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "E01",
+      "district": "east",
+      "level": "unknown",
+      "use": "electronics",
+      "floor": null,
+      "source": "S238",
+      "locator": "C1・高架南・中古携帯端末",
+      "corroboration": [
+        "B"
+      ],
+      "lowest_sales_floor": null
+    },
+    {
+      "id": "E02",
+      "district": "east",
+      "level": "upper",
+      "use": "maid",
+      "floor": "2F",
+      "source": "S193",
+      "locator": "C1・E01と同じ住所、2階の接客喫茶",
+      "corroboration": [
+        "A",
+        "B"
+      ],
+      "lowest_sales_floor": "2F"
+    },
+    {
+      "id": "E03",
+      "district": "east",
+      "level": "upper",
+      "use": "maid",
+      "floor": "3F",
+      "source": "S192",
+      "locator": "C1・E02とは別支店、3階の接客喫茶",
+      "corroboration": [
+        "A",
+        "B"
+      ],
+      "lowest_sales_floor": "3F"
+    },
+    {
+      "id": "E04",
+      "district": "east",
+      "level": "ground",
+      "use": "game",
+      "floor": "1F",
+      "source": "C",
+      "locator": "C2・高架北の遊技、開設時1階は景品機",
+      "corroboration": [
+        "E4"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "E05",
+      "district": "east",
+      "level": "ground",
+      "use": "other",
+      "floor": "1F",
+      "source": "A",
+      "locator": "C2・1-13-2・カラオケ、公式店舗案内の1階",
+      "corroboration": [
+        "C"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "E06",
+      "district": "east",
+      "level": "ground",
+      "use": "other",
+      "floor": "1F",
+      "source": "S153",
+      "locator": "C2・外国語版15番・衣料、地下1〜4階",
+      "corroboration": [
+        "B",
+        "C"
+      ],
+      "basement": "B1F",
+      "lowest_sales_floor": "B1F"
+    },
+    {
+      "id": "E07",
+      "district": "east",
+      "level": "ground",
+      "use": "electronics",
+      "floor": "1F",
+      "source": "S003",
+      "locator": "C2・外国語版16番・海外向け家電、地下1〜3階",
+      "corroboration": [
+        "B",
+        "C",
+        "T"
+      ],
+      "basement": "B1F",
+      "lowest_sales_floor": "B1F"
+    },
+    {
+      "id": "E08",
+      "district": "east",
+      "level": "unknown",
+      "use": "food",
+      "floor": null,
+      "source": "C",
+      "locator": "C2・外国語版17番・喫茶、1階と2階の記載が異なる",
+      "corroboration": [
+        "A",
+        "E8",
+        "E8b"
+      ],
+      "lowest_sales_floor": null
+    },
+    {
+      "id": "E09",
+      "district": "east",
+      "level": "unknown",
+      "use": "electronics",
+      "floor": null,
+      "source": "S021",
+      "locator": "C2・外国語版18番・電熱と計測",
+      "corroboration": [
+        "B",
+        "C"
+      ],
+      "lowest_sales_floor": null
+    },
+    {
+      "id": "E10",
+      "district": "east",
+      "level": "ground",
+      "use": "electronics",
+      "floor": "1F",
+      "source": "S001",
+      "locator": "C2・外国語版19番・電線、英語版営業案内に地下1階工具と1階配線",
+      "corroboration": [
+        "B",
+        "C"
+      ],
+      "basement": "B1F",
+      "lowest_sales_floor": "B1F"
+    },
+    {
+      "id": "E11",
+      "district": "east",
+      "level": "ground",
+      "use": "electronics",
+      "floor": "1F",
+      "source": "S029",
+      "locator": "C3・大交差点北東・総合家電、1階から7階",
+      "corroboration": [
+        "B",
+        "C"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "G01",
+      "district": "gate",
+      "level": "ground",
+      "use": "electronics",
+      "floor": "1F",
+      "source": "S227",
+      "locator": "C1・南口前・公式案内258、地下1階中古本体と1階中古携帯",
+      "corroboration": [
+        "A",
+        "B"
+      ],
+      "basement": "B1F",
+      "lowest_sales_floor": "B1F"
+    },
+    {
+      "id": "G02",
+      "district": "gate",
+      "level": "upper",
+      "use": "maid",
+      "floor": "6F",
+      "source": "S194",
+      "locator": "C1・南口・6階の接客喫茶",
+      "corroboration": [
+        "A",
+        "B"
+      ],
+      "lowest_sales_floor": "6F"
+    },
+    {
+      "id": "G04",
+      "district": "gate",
+      "level": "upper",
+      "use": "other",
+      "floor": "2F",
+      "source": "S184",
+      "locator": "C2・北口側・記録媒体復旧サービス",
+      "corroboration": [
+        "A",
+        "B"
+      ],
+      "lowest_sales_floor": "2F"
+    },
+    {
+      "id": "G05",
+      "district": "gate",
+      "level": "upper",
+      "use": "electronics",
+      "floor": "4F",
+      "source": "S083",
+      "locator": "C2・高架下の拡大図下段、4階で営業。事前連絡推奨、関係者用区域。",
+      "corroboration": [
+        "A",
+        "B",
+        "G5a"
+      ],
+      "lowest_sales_floor": "4F"
+    },
+    {
+      "id": "G06",
+      "district": "gate",
+      "level": "unknown",
+      "use": "electronics",
+      "floor": null,
+      "source": "S082",
+      "locator": "C2・拡大図の中央・制御部品",
+      "corroboration": [
+        "A"
+      ],
+      "lowest_sales_floor": null
+    },
+    {
+      "id": "G07",
+      "district": "gate",
+      "level": "unknown",
+      "use": "electronics",
+      "floor": null,
+      "source": "S037",
+      "locator": "C2・拡大図上段・電子部品と工具、同一店扱い",
+      "corroboration": [
+        "S038",
+        "A",
+        "B"
+      ],
+      "lowest_sales_floor": null
+    },
+    {
+      "id": "G08",
+      "district": "gate",
+      "level": "ground",
+      "use": "hobby",
+      "floor": "1F",
+      "source": "G8",
+      "locator": "C2・拡大図の右・カード専門2号、1階",
+      "corroboration": [
+        "A"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "G09",
+      "district": "gate",
+      "level": "ground",
+      "use": "hobby",
+      "floor": "1F",
+      "source": "G9",
+      "locator": "C1・南口・駅前カード店、公式記載の1・3・4・5階",
+      "corroboration": [],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "G10",
+      "district": "gate",
+      "level": "ground",
+      "use": "hobby",
+      "floor": "1F",
+      "source": "M",
+      "locator": "C1・南口・1-14-7の漫画と関連商品、一覧冒頭",
+      "corroboration": [
+        "T",
+        "W10"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "G11",
+      "district": "gate",
+      "level": "ground",
+      "use": "game",
+      "floor": "1F",
+      "source": "G11",
+      "locator": "C1・南口・1-15-9の遊技、地下1〜5階",
+      "corroboration": [],
+      "basement": "B1F",
+      "lowest_sales_floor": "B1F"
+    },
+    {
+      "id": "G12",
+      "district": "gate",
+      "level": "upper",
+      "use": "food",
+      "floor": "3F",
+      "source": "G12",
+      "locator": "C2・北口駅前・すし、公式店舗番号5391",
+      "corroboration": [
+        "A"
+      ],
+      "lowest_sales_floor": "3F"
+    },
+    {
+      "id": "G13",
+      "district": "gate",
+      "level": "unknown",
+      "use": "food",
+      "floor": "B1F",
+      "source": "G13",
+      "locator": "C2・北口西寄り・すし、公式店舗番号2143",
+      "corroboration": [
+        "A"
+      ],
+      "lowest_sales_floor": "B1F"
+    },
+    {
+      "id": "J01",
+      "district": "junk",
+      "level": "ground",
+      "use": "food",
+      "floor": "1F",
+      "source": "J1",
+      "locator": "A3・入口西の角・餃子、開店告知と公式の現行店一覧",
+      "corroboration": [],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "J02",
+      "district": "junk",
+      "level": "ground",
+      "use": "electronics",
+      "floor": "1F",
+      "source": "J2",
+      "locator": "A3・入口西・記録媒体と雑貨、1階の販売区画",
+      "corroboration": [
+        "J2b"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "J03",
+      "district": "junk",
+      "level": "ground",
+      "use": "food",
+      "floor": "1F",
+      "source": "J3",
+      "locator": "A3・西側の角、11月7日撮影の路面飲食、統合後のみ",
+      "corroboration": [
+        "J3b",
+        "J3c"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "J04",
+      "district": "junk",
+      "level": "ground",
+      "use": "other",
+      "floor": "1F",
+      "source": "A",
+      "locator": "A3・西側の小交差点・コンビニ、1階表記",
+      "corroboration": [
+        "J4",
+        "C"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "J05",
+      "district": "junk",
+      "level": "unknown",
+      "use": "electronics",
+      "floor": null,
+      "source": "J5",
+      "locator": "A3・西へ折れる脇道・中古本体、12月10〜11日調査にも掲載",
+      "corroboration": [
+        "J5b"
+      ],
+      "side_street": true,
+      "lowest_sales_floor": null
+    },
+    {
+      "id": "J06",
+      "district": "junk",
+      "level": "ground",
+      "use": "hobby",
+      "floor": "1F",
+      "source": "J6",
+      "locator": "A3・西側・立体模型、道順末尾の1〜2階",
+      "corroboration": [],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "J07",
+      "district": "junk",
+      "level": "ground",
+      "use": "food",
+      "floor": "1F",
+      "source": "J7",
+      "locator": "A3・西側・カレー、住所がJ06と同じ別店舗",
+      "corroboration": [
+        "A"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "J08",
+      "district": "junk",
+      "level": "ground",
+      "use": "hobby",
+      "floor": "1F",
+      "source": "J8",
+      "locator": "B3・入口東の角・模型、店舗案内52の1階",
+      "corroboration": [
+        "A"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "J09",
+      "district": "junk",
+      "level": "ground",
+      "use": "hobby",
+      "floor": "1F",
+      "source": "J9",
+      "locator": "B3・東側の南棟・カード売場1〜2階から上の収集品店",
+      "corroboration": [
+        "A"
+      ],
+      "lowest_sales_floor": "1F"
+    },
+    {
+      "id": "J10",
+      "district": "junk",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "2F",
+      "source": "J10",
+      "locator": "B3・東側の北棟・1階買取、常設物販を確認した最下階は2階",
+      "corroboration": [
+        "A"
+      ],
+      "lowest_sales_floor": "2F"
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "id": "W03",
+      "district": "west",
+      "source": "S075",
+      "corroboration": [
+        "W3a"
+      ],
+      "reason": "既存取引先のみへの対応。一般売場を確認できず除外。"
+    },
+    {
+      "id": "G03",
+      "district": "gate",
+      "source": "S232",
+      "corroboration": [
+        "GD"
+      ],
+      "reason": "南方の10階の接客喫茶。住居表示の代表点が南端の外にあるため除外。"
+    }
+  ]
+}

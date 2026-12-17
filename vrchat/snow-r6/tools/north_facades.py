@@ -413,7 +413,7 @@ def _fit_edge(i,p,k,f,w,h,grade,base,details):
     _upper(f,w,4.78,h,r,grade,base,i==418)
 
 
-def build(source,polys):
+def build(source,polys,record=None):
     """Promote walls in place. Store indexes for independent exported-mesh QA."""
     added=[]
     near=sh.box(*OLD_NEAR)
@@ -424,6 +424,7 @@ def build(source,polys):
         h=b['height']
         colour=Random(i+961).choice(PAINT)
         body=G('ZoneNorthBody'+suffix)
+        if record:record.slab(i,p,body)
         _slab(body,p,-.035,cut,colour)
         for top in tops:
             _slab(body,top,cut,h,colour)
@@ -438,7 +439,9 @@ def build(source,polys):
         D['walls'].append(shape)
         details=dict(windows=0,shutters=0,awnings=0,blades=0)
         for k,f,w,grade in frames:
+            if record:record.edge(i,k,f,w,cut,colour,None,None)
             _fit_edge(i,p,k,f,w,cut,grade,colour,details)
+            if record:record.close()
         added.append(dict(id=i,height=h,frontage=True,open_shop=False,
                           north=True,previous='distant' if i in promoted else 'middle',
                           wall=idx,shell=body.name,ledge=cut,step_loops=len(tops),

@@ -26,7 +26,7 @@ def native_meta(path,fid):
     meta(path,'NativeFormatImporter',f'  mainObjectFileID: {fid}\n')
 def texture(path):
     name=path.stem
-    atlas=name in ['Print','Guide']
+    atlas=name in ['Print','Guide','Front']
     # Soft spill LUT alpha is procedural ambient occlusion, asphalt alpha stores smoothness.
     linear=name in ('Spill','Upper')
     custom_format=4 if name=='Guide' else 25  # RGBA32 or BC7 on Windows

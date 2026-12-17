@@ -57,7 +57,7 @@ def check_archive(out):
                     assert z.read(member)==(ROOT/'geo'/member).read_bytes()
                 archives[name]=item['sha256']
     assert len(verified)>=13
-    assert {'preview/pose7.js','preview/crowd7.js','art/district7.json','art/district7.bin'} <= set(verified)
+    assert {'preview/pose7.js','preview/crowd7.js','art/district7.json','art/district7.bin','art/front8.bin','art/front8.json','Unity/Assets/Winter8/Textures/Front.png'} <= set(verified)
     return result,verified,archives
 
 # Read-only instrumentation. The actual HTML, WebGL draws and media playback
@@ -135,6 +135,24 @@ def exercise(page,out,build,archiveHashes,report):
     shot=page.screenshot(path=str(out/('entry-loopback.png' if 'server_paths' in report else 'entry.png')))
     image=Image.open(BytesIO(shot)).convert('RGB')
     assert sum(ImageStat.Stat(image.crop((65,90,720,340))).stddev)>8
+    assert page.evaluate('r8QA.enabled && r8QA.stats.faces===74')
+    stops=[]
+    for i,(x,y) in enumerate([(109,-18),(73,-6.7),(5,-22),(10,-6.4),(3,51),(16,42),(16,137),(-71.7,175.2)]):
+        page.keyboard.press('b')
+        if report['stepped_animation_frames']:page.clock.fast_forward(50)
+        poll(page,"([x,y])=>{const p=districtProof.player;return p.x===x&&p.y===y&&Math.abs(districtProof.eye-p.z-1.6)<.002}",[x,y])
+        stops.append(page.locator('#location').inner_text())
+    assert len(set(stops))==8
+    page.keyboard.press('Shift+b')
+    assert page.locator('#location').inner_text()==stops[-2]
+    click(page,'#help')
+    click(page,'#corners8 button:first-child')
+    assert page.locator('#location').inner_text()==stops[0]
+    page.keyboard.press('r')
+    if report['stepped_animation_frames']:page.clock.fast_forward(50)
+    poll(page,"()=>districtProof.player.x===112")
+    report['frontage8_stops']=stops
+    print('Verified B, reverse, dialog and return to station',stops,flush=True)
     # Exercise the actual r7 controls. These counts are CPU fade estimates at
     # the starting position, not the number of on-screen pixels or draws.
     actors=json.loads((ROOT/'art/district7.json').read_bytes())['actors']

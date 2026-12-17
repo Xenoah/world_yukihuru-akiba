@@ -6,7 +6,7 @@ import argparse,mimetypes,re,webbrowser,threading
 ROOT=Path(__file__).resolve().parent.parent
 def allowed():
  files=['preview/'+x for x in ('index.html','night.css','walk.js','motion.js','district.js','crowd7.js','pose7.js','city.glsl.js','vendor/three.module.min.js','vendor/three.core.min.js','vendor/LICENSE','vendor/source.txt')]
- files.extend(['art/city.bin','art/city.json','art/district7.json','art/district7.bin'])
+ files.extend(['art/city.bin','art/city.json','art/district7.json','art/district7.bin','art/front8.json','art/front8.bin','Unity/Assets/Winter8/Textures/Front.png'])
  files.extend(['Unity/Assets/City/Textures/'+x+'.png' for x in ('Asphalt','Print','Guide')])
  files.extend(['Unity/Assets/City/Audio/'+x+'.wav' for x in ('Night','Street','Rail','Hum','Hall','Platform','Maid','PC','Discount','Parts')])
  # Only the two packaged guide pages, their static illustrations and cited notes.

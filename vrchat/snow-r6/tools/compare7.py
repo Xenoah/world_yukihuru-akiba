@@ -335,7 +335,7 @@ def main():
                 if args.mode not in ('controls', 'mobile'):
                     page = browser.new_page(viewport={'width': args.width, 'height': args.width * 9 // 16})
                     attach(page, url, report)
-                    ready(page, url + '?still&hide&time=12')
+                    ready(page, url + '?still&hide&time=12&r7=1')
                     report['walkable_spawn_floors'] = page.evaluate(
                         'points=>points.map(([x,y,z])=>check(x,y,z))', json.loads((ROOT/'art/city.json').read_bytes())['spawns'])
                     assert len(report['walkable_spawn_floors']) >= 4 and None not in report['walkable_spawn_floors']

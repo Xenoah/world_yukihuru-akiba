@@ -1,0 +1,637 @@
+{
+  "as_of": "2026-12-17",
+  "timezone": "Asia/Tokyo",
+  "district": "gate",
+  "scope": "One multi-tenant building at the Electric Town exit. Count permanent public outlets once at the lowest sales floor. Separate from the street sample.",
+  "method": "docs/GATE8.md",
+  "sources": {
+    "GH-F": "https://akihabara-radiokaikan.co.jp/shop-list/shop-list-floor/",
+    "GH-C": "https://akihabara-radiokaikan.co.jp/shop-list/shop-list-category/",
+    "GH-S": "https://akihabara-radiokaikan.co.jp/shop-list/",
+    "GH-A": "https://akihabara-radiokaikan.co.jp/access/",
+    "GH-5": "https://akihabara-radiokaikan.co.jp/floor-guide/?f=5",
+    "GH-7": "https://akihabara-radiokaikan.co.jp/floor-guide/?f=7",
+    "GH-E": "https://akihabara-radiokaikan.co.jp/10f-event-space/how-to-inquire/",
+    "GH-M": "https://e-akihabara.jp/member/"
+  },
+  "retrieval": {
+    "GH-M": "Direct HTTP 200, pages 1–3. Cross-check only.",
+    "facility": "First-party publisher text via search index. Floor and category snapshots labelled four days old. Direct HTTPS returned 503."
+  },
+  "count_unit": "outlet",
+  "levels": {
+    "ground": "1F",
+    "upper": "2F–10F",
+    "unknown": "B1F only in this building. Use floor for basement."
+  },
+  "reconciliation": {
+    "floor_entries_with_event": 32,
+    "category_entries_with_repetitions": 34,
+    "category_tags_with_event": {
+      "other": 6,
+      "card_books": 11,
+      "doll": 4,
+      "collectibles": 11,
+      "electronics": 2
+    },
+    "overlapping_categories": 2,
+    "untagged_floor_entry": "5F・2",
+    "floor_list_supplement": "B1F",
+    "all_directory_entries": 33,
+    "same_outlet_on_multiple_floors": 0
+  },
+  "excluded": [
+    {
+      "floor": "10F",
+      "source": "GH-E",
+      "locator": "10F・1",
+      "reason": "Event rental space, no permanent outlet."
+    }
+  ],
+  "totals": {
+    "total": 32,
+    "hobby": 26,
+    "game": 0,
+    "electronics": 2,
+    "food": 1,
+    "maid": 0,
+    "discount": 0,
+    "other": 3,
+    "vacant": 0,
+    "unknown": 0
+  },
+  "by_floor": {
+    "B1F": {
+      "total": 1,
+      "hobby": 0,
+      "game": 0,
+      "electronics": 0,
+      "food": 1,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "1F": {
+      "total": 7,
+      "hobby": 4,
+      "game": 0,
+      "electronics": 0,
+      "food": 0,
+      "maid": 0,
+      "discount": 0,
+      "other": 3,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "2F": {
+      "total": 5,
+      "hobby": 4,
+      "game": 0,
+      "electronics": 1,
+      "food": 0,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "3F": {
+      "total": 1,
+      "hobby": 1,
+      "game": 0,
+      "electronics": 0,
+      "food": 0,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "4F": {
+      "total": 1,
+      "hobby": 1,
+      "game": 0,
+      "electronics": 0,
+      "food": 0,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "5F": {
+      "total": 7,
+      "hobby": 6,
+      "game": 0,
+      "electronics": 1,
+      "food": 0,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "6F": {
+      "total": 1,
+      "hobby": 1,
+      "game": 0,
+      "electronics": 0,
+      "food": 0,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "7F": {
+      "total": 4,
+      "hobby": 4,
+      "game": 0,
+      "electronics": 0,
+      "food": 0,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "8F": {
+      "total": 2,
+      "hobby": 2,
+      "game": 0,
+      "electronics": 0,
+      "food": 0,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "9F": {
+      "total": 3,
+      "hobby": 3,
+      "game": 0,
+      "electronics": 0,
+      "food": 0,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "10F": {
+      "total": 0,
+      "hobby": 0,
+      "game": 0,
+      "electronics": 0,
+      "food": 0,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    }
+  },
+  "by_level": {
+    "ground": {
+      "total": 7,
+      "hobby": 4,
+      "game": 0,
+      "electronics": 0,
+      "food": 0,
+      "maid": 0,
+      "discount": 0,
+      "other": 3,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "upper": {
+      "total": 24,
+      "hobby": 22,
+      "game": 0,
+      "electronics": 2,
+      "food": 0,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    },
+    "unknown": {
+      "total": 1,
+      "hobby": 0,
+      "game": 0,
+      "electronics": 0,
+      "food": 1,
+      "maid": 0,
+      "discount": 0,
+      "other": 0,
+      "vacant": 0,
+      "unknown": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "GH01",
+      "district": "gate",
+      "level": "ground",
+      "use": "hobby",
+      "floor": "1F",
+      "source": "GH-F",
+      "locator": "1F・1",
+      "tags": [
+        "card_books"
+      ]
+    },
+    {
+      "id": "GH02",
+      "district": "gate",
+      "level": "ground",
+      "use": "hobby",
+      "floor": "1F",
+      "source": "GH-F",
+      "locator": "1F・2",
+      "tags": [
+        "card_books"
+      ]
+    },
+    {
+      "id": "GH03",
+      "district": "gate",
+      "level": "ground",
+      "use": "other",
+      "floor": "1F",
+      "source": "GH-F",
+      "locator": "1F・3",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "GH04",
+      "district": "gate",
+      "level": "ground",
+      "use": "hobby",
+      "floor": "1F",
+      "source": "GH-F",
+      "locator": "1F・4",
+      "tags": [
+        "card_books"
+      ]
+    },
+    {
+      "id": "GH05",
+      "district": "gate",
+      "level": "ground",
+      "use": "other",
+      "floor": "1F",
+      "source": "GH-F",
+      "locator": "1F・5",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "GH06",
+      "district": "gate",
+      "level": "ground",
+      "use": "other",
+      "floor": "1F",
+      "source": "GH-F",
+      "locator": "1F・6",
+      "tags": [
+        "other"
+      ]
+    },
+    {
+      "id": "GH07",
+      "district": "gate",
+      "level": "ground",
+      "use": "hobby",
+      "floor": "1F",
+      "source": "GH-F",
+      "locator": "1F・7",
+      "tags": [
+        "card_books"
+      ]
+    },
+    {
+      "id": "GH08",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "2F",
+      "source": "GH-F",
+      "locator": "2F・1",
+      "tags": [
+        "card_books"
+      ]
+    },
+    {
+      "id": "GH09",
+      "district": "gate",
+      "level": "upper",
+      "use": "electronics",
+      "floor": "2F",
+      "source": "GH-F",
+      "locator": "2F・2",
+      "tags": [
+        "electronics"
+      ]
+    },
+    {
+      "id": "GH10",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "2F",
+      "source": "GH-F",
+      "locator": "2F・3",
+      "tags": [
+        "collectibles"
+      ]
+    },
+    {
+      "id": "GH11",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "2F",
+      "source": "GH-F",
+      "locator": "2F・4",
+      "tags": [
+        "card_books"
+      ]
+    },
+    {
+      "id": "GH12",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "2F",
+      "source": "GH-F",
+      "locator": "2F・5",
+      "tags": [
+        "collectibles"
+      ],
+      "checks": [
+        "GH-C",
+        "GH-M"
+      ]
+    },
+    {
+      "id": "GH13",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "3F",
+      "source": "GH-F",
+      "locator": "3F・1",
+      "tags": [
+        "collectibles",
+        "other"
+      ]
+    },
+    {
+      "id": "GH14",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "4F",
+      "source": "GH-F",
+      "locator": "4F・1",
+      "tags": [
+        "collectibles"
+      ]
+    },
+    {
+      "id": "GH15",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "5F",
+      "source": "GH-F",
+      "locator": "5F・1",
+      "tags": [
+        "collectibles"
+      ]
+    },
+    {
+      "id": "GH16",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "5F",
+      "source": "GH-F",
+      "locator": "5F・2",
+      "tags": [],
+      "checks": [
+        "GH-5",
+        "GH-S"
+      ]
+    },
+    {
+      "id": "GH17",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "5F",
+      "source": "GH-F",
+      "locator": "5F・3",
+      "tags": [
+        "collectibles"
+      ]
+    },
+    {
+      "id": "GH18",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "5F",
+      "source": "GH-F",
+      "locator": "5F・4",
+      "tags": [
+        "collectibles"
+      ]
+    },
+    {
+      "id": "GH19",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "5F",
+      "source": "GH-F",
+      "locator": "5F・5",
+      "tags": [
+        "collectibles"
+      ]
+    },
+    {
+      "id": "GH20",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "5F",
+      "source": "GH-F",
+      "locator": "5F・6",
+      "tags": [
+        "doll"
+      ]
+    },
+    {
+      "id": "GH21",
+      "district": "gate",
+      "level": "upper",
+      "use": "electronics",
+      "floor": "5F",
+      "source": "GH-F",
+      "locator": "5F・7",
+      "tags": [
+        "electronics"
+      ]
+    },
+    {
+      "id": "GH22",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "6F",
+      "source": "GH-F",
+      "locator": "6F・1",
+      "tags": [
+        "collectibles",
+        "card_books"
+      ]
+    },
+    {
+      "id": "GH23",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "7F",
+      "source": "GH-F",
+      "locator": "7F・1",
+      "tags": [
+        "doll"
+      ]
+    },
+    {
+      "id": "GH24",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "7F",
+      "source": "GH-F",
+      "locator": "7F・2",
+      "tags": [
+        "collectibles"
+      ]
+    },
+    {
+      "id": "GH25",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "7F",
+      "source": "GH-F",
+      "locator": "7F・3",
+      "tags": [
+        "card_books"
+      ]
+    },
+    {
+      "id": "GH26",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "7F",
+      "source": "GH-F",
+      "locator": "7F・4",
+      "tags": [
+        "doll"
+      ],
+      "checks": [
+        "GH-C",
+        "GH-S"
+      ]
+    },
+    {
+      "id": "GH27",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "8F",
+      "source": "GH-F",
+      "locator": "8F・1",
+      "tags": [
+        "doll"
+      ]
+    },
+    {
+      "id": "GH28",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "8F",
+      "source": "GH-F",
+      "locator": "8F・2",
+      "tags": [
+        "collectibles"
+      ]
+    },
+    {
+      "id": "GH29",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "9F",
+      "source": "GH-F",
+      "locator": "9F・1",
+      "tags": [
+        "card_books"
+      ]
+    },
+    {
+      "id": "GH30",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "9F",
+      "source": "GH-F",
+      "locator": "9F・2",
+      "tags": [
+        "card_books"
+      ]
+    },
+    {
+      "id": "GH31",
+      "district": "gate",
+      "level": "upper",
+      "use": "hobby",
+      "floor": "9F",
+      "source": "GH-F",
+      "locator": "9F・3",
+      "tags": [
+        "card_books"
+      ]
+    },
+    {
+      "id": "GH32",
+      "district": "gate",
+      "level": "unknown",
+      "use": "food",
+      "floor": "B1F",
+      "source": "GH-C",
+      "locator": "その他・6 → B1F",
+      "tags": [
+        "other"
+      ],
+      "checks": [
+        "GH-A",
+        "GH-S"
+      ]
+    }
+  ]
+}

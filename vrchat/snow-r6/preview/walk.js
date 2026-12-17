@@ -213,13 +213,33 @@ function distantShape(geo,limit,span){
  coarse.setIndex(keep);
  return coarse;
 }
+// Spans are vertex offsets into the unchanged r6.1 triangle streams, checked at export.
+function trimElevation(raw,ranges){
+ if(!ranges)return raw;
+ const n=raw.length/12;
+ const out=new Float32Array(12*(n-ranges.reduce((m,[a,b])=>m+b-a,0)));
+ let from=0,offset=0;
+ for(const [a,b] of ranges){
+  if(a<from||a>=b||b>n||a%3||b%3)throw new Error('街区の間口と建物の組合せが一致しません');
+  out.set(raw.subarray(from*12,a*12),offset);
+  offset+=(a-from)*12;from=b;
+ }
+ out.set(raw.subarray(from*12),offset);
+ return out;
+}
 async function main(){
  const renderer=new T.WebGLRenderer({canvas,alpha:false,antialias:false,powerPreference:'high-performance',preserveDrawingBuffer:capture});
  renderer.debug.onShaderError=(ctx,p,v,f)=>{throw new Error([ctx.getProgramInfoLog(p),ctx.getShaderInfoLog(v),ctx.getShaderInfoLog(f)].join(' / '))};
  const world=await loadFile('../art/city.json');progress(10);
  const [buf,print,board,asphalt]=await Promise.all([loadFile('../art/city.bin',true),...['Print','Guide','Asphalt'].map(file=>new T.TextureLoader().loadAsync(texDir+file+'.png'))]);
  if(world.meshes.reduce((end,m)=>Math.max(end,m.offset+m.count*48),0)!==buf.byteLength)throw new Error('街区データが一致しません。展開し直してからお試しください。');
- for(const tex of [print,board,asphalt]){tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy())}
+ const useFront=search.get('r7')!=='1'&&search.get('r6')!=='1';
+ const art8Path='../Unity/Assets/Winter8/Textures/Front.png';
+ const [r8,extra,front]=useFront?await Promise.all([loadFile('../art/front8.json'),loadFile('../art/front8.bin',true),
+   new T.TextureLoader().loadAsync(art8Path)]):[{cuts:{},meshes:[]},null,null];
+ if(useFront&&r8.meshes.reduce((pos,m)=>pos===m.offset?pos+m.count*48:-1,0)!==extra.byteLength)throw new Error('追加街区の再展開が必要です。');
+ if(window.__tourQA)window.r8QA={enabled:useFront,stats:r8.stats};
+ for(const tex of [print,board,asphalt,front].filter(Boolean)){tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy())}
  asphalt.wrapS=asphalt.wrapT=T.RepeatWrapping;
  progress(71);
  const scene=new T.Scene(),cam=new T.PerspectiveCamera(62,1,.048,465),mirror=cam.clone();
@@ -271,7 +291,7 @@ async function main(){
   }
   feet.instanceMatrix.needsUpdate=true;
  }
- const materials={},mats={print,board,asphalt},train=[],terrain=[],levels=[];
+ const materials={},mats={print,board,asphalt,front},train=[],terrain=[],levels=[];
  function surface(id){
   if(materials[id])return materials[id];
   const flags={};if(mats[id]&&id!=='asphalt')flags.PRINT=1;flags[id.toUpperCase()]=1;
@@ -282,9 +302,12 @@ async function main(){
    uniforms:{...shared,ink:U(mats[id]||null),reflection:U(id==='asphalt'?reflection.texture:null)}
   });
  }
- for(const {name,material:id,offset,count} of world.meshes){
+ for(const [index,{name,material:id,offset,count}] of [...world.meshes,...r8.meshes].entries()){
   if(!count)continue;
-  const data=new T.InterleavedBuffer(new Float32Array(buf,offset,count*12),12),geo=new T.BufferGeometry();
+  const stream=index<world.meshes.length?buf:extra;
+  const verts=trimElevation(new Float32Array(stream,offset,count*12),r8.cuts[index]);
+  if(!verts.length)continue;
+  const data=new T.InterleavedBuffer(verts,12),geo=new T.BufferGeometry();
   for(const [attr,len,start] of [['position',3,0],['normal',3,3],['uv',2,6],['tint',4,8]])geo.setAttribute(attr,new T.InterleavedBufferAttribute(data,len,start));
   geo.computeBoundingSphere();
   const obj=new T.Mesh(geo,surface(id));obj.name=name;
@@ -391,6 +414,44 @@ async function main(){
  for(const line of world.credits||[]){const el=document.createElement('p');el.textContent=line;q('#sources').appendChild(el)}
  q('#hud').hidden=search.has('hide');if(search.has('hide'))document.body.classList.add('clean');
  go(Math.min(views.length-1,Math.max(0,parseInt(search.get('view')||'0',10)||0)));
+ if(useFront){
+  // Optional eye-level stops, independent of the 23 existing navigation indices.
+  const corners=[
+   ['駅前のアーケード',109,-18,84,-3.7,7.2],
+   ['ホビー館の売場',73,-6.7,69.76,-24.19,9.9],
+   ['高架と中央通り',5,-22,7.4,13.7,10.7],
+   ['西のゲーム街',10,-6.4,-12.8,6.2,9.5],
+   ['東のビル街',3,51,27.4,65.8,11.3],
+   ['高架脇の角',16,42,-9.6,59,10.6],
+   ['北の交差点',16,137,36,174,10.8],
+   ['路地の食堂',-71.7,175.2,-78,183.4,3.65]
+  ];
+  let current=-1;
+  const showCorner=index=>{
+   const [name,x,y,u,v,w]=corners[index],floor=ground(x,y,0);
+   if(!Number.isFinite(floor))throw new Error('街角の床を確認できません。');
+   tour?.cancel();current=index;
+   eyeZ=floor+1.6;
+   Object.assign(player,{x,y,z:floor,lift:0,velocity:0,overrideZ:eyeZ,yaw:Math.atan2(u-x,v-y),
+                         pitch:Math.atan2(w-eyeZ,Math.hypot(u-x,v-y))});
+   hint.hidden=true;
+   q('#location').textContent=name;
+   buttons.forEach(b=>b.removeAttribute('aria-current'));
+   pane(index===7?2:0);
+  };
+  q('#street8').hidden=false;
+  corners.forEach(([name],i)=>{
+   const pick=document.createElement('button');
+   pick.type='button';pick.textContent=(i+1)+'　'+name;
+   pick.onclick=()=>{q('#about').close();showCorner(i)};
+   q('#corners8').appendChild(pick);
+  });
+  window.addEventListener('keydown',e=>{
+   if(e.code!=='KeyB'||q('#about').open||e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;
+   const n=corners.length,step=e.shiftKey?-1:1;
+   showCorner(current<0?(step>0?0:n-1):(current+step+n)%n);
+  });
+ }
  const move=controls(canvas,world,player,ground,go,buttons),mix=startAudio(world,player,()=>elapsed);
  let last=performance.now(),first=true;
  document.addEventListener('visibilitychange',()=>{last=performance.now()});

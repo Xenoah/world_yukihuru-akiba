@@ -29,7 +29,7 @@ def mesh(label,verts,indices,channels,expand=None,explicit_bounds=None):
         high=high+np.array([1.2,.20,1.2])
     if label.startswith('Flurry_'):
         low=low-np.array([.4,.15,.4])
-    if label=='ReflectedPrint':
+    if label in ('ReflectedPrint','FrontWet8'):
         # All reflected points lie between their panel and either eye.
         low=low-np.array([58,0,58])
         high=high+np.array([58,0,58])
@@ -114,7 +114,7 @@ def render_mesh(label,raw,travel=None):
     data=np.ascontiguousarray(raw[:,[0,2,1,3,5,4,6,7,8,9,10,11]])
     verts,ix=np.unique(data.view('V48').reshape(-1),return_inverse=True)
     return mesh(label,verts.view('<f4').reshape(-1,12),ix.reshape(-1,3)[:,[0,2,1]],(3,3,0,0,2,4),travel)
-def reflections(data,binary):
+def reflections(data,binary,label='ReflectedPrint'):
     # Merge a small subset of printed surfaces into one projected decal draw.
     # Paired triangles form the quads used by the storefront generator.
     panels=np.concatenate([unpack(binary,m) for m in data['meshes'] if m['material']=='print']).reshape(-1,3,12)
@@ -126,7 +126,7 @@ def reflections(data,binary):
     bounds=np.repeat(np.concatenate([lo,hi],axis=1),3,axis=0)
     corners=np.concatenate([panel.reshape(-1,12)[:,[0,2,1,3,5,4,6,7,8,9,10,11]],bounds],axis=1)
     raw,ix=np.unique(np.ascontiguousarray(corners).view('V64').reshape(-1),return_inverse=True)
-    result=mesh('ReflectedPrint',raw.view('<f4').reshape(-1,16),ix.reshape(-1,3)[:,[0,2,1]],(3,3,0,0,2,4,4))
+    result=mesh(label,raw.view('<f4').reshape(-1,16),ix.reshape(-1,3)[:,[0,2,1]],(3,3,0,0,2,4,4))
     result['material']='reflection'
     return result
 def walls(rings):
