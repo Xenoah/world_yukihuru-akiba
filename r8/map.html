@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080f1a">
+<link rel="icon" type="image/svg+xml" href="./crystal.svg">
+<title>電気街の街区図 ｜ 雪降る秋葉原 r8</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#050b13;color:white;font-family:"Yu Gothic",Meiryo,sans-serif;font-size:14px;display:flex;flex-direction:column;height:100vh;height:100dvh}
+header,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header,footer{padding:9px max(14px,3vw);justify-content:space-between;background:#0c1826}
+button,a{font:inherit;color:#a4edff;cursor:pointer;text-decoration:none;touch-action:manipulation}
+button{border:1px solid #496071;padding:0 12px;min-width:40px;height:40px;border-radius:5px;background:transparent}
+button:disabled{opacity:.55;cursor:default}button:enabled:hover{background:#16314a}a:hover{text-decoration:underline}
+strong{font-family:"Yu Mincho",serif;font-size:19px;letter-spacing:.12em}
+main{flex:1;overflow:auto;overscroll-behavior:contain;display:flex;min-height:0}
+img{height:auto;display:block;flex:none;align-self:flex-start;margin:auto;user-select:none;cursor:zoom-in}
+footer{font-size:12px;line-height:1.65;color:#bccada}
+@media(max-width:640px){header{gap:4px}nav{width:100%;justify-content:space-between}strong{font-size:16px}footer{font-size:11px;gap:2px}}
+@media(max-height:480px){strong{display:none}header,footer{padding:4px 12px;font-size:12px}button{height:34px}footer{font-size:10px}}
+</style></head>
+<body>
+<header><a href="./#map">← 入口へ</a><strong>電気街の街区図</strong>
+<nav aria-label="拡大と縮小"><button id="fit">全体</button><button id="less" aria-label="縮小">−</button><output id="ratio">100%</output><button id="more" aria-label="拡大">＋</button><button id="full">原寸</button></nav>
+</header>
+<main tabindex="0" aria-label="街区図。タップで拡大、スクロールで移動">
+<img src="./media/map.webp" alt="雪降る秋葉原 r8の建物配置と74面の階別間口。北が上。中央通り西・東、電気街口南北、高架の北側、ジャンク通り南口を掲載" width="4800" height="3390"></main>
+<footer><span><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>　道路等を加工　／　東京都・国土交通省都市局「3D都市モデル（Project PLATEAU）千代田区（2025年度）」建物を加工　<a href="./#credits">出典・利用条件</a></span><a href="./media/map.webp" download="Akihabara-r8-map.webp">原寸画像を保存 ↓</a></footer>
+<script>
+const $=s=>document.querySelector(s),area=$('main'),image=$('img');
+let w=0,min=0;
+function zoom(width,e){
+ const rect=image.getBoundingClientRect();
+ const ax=e?e.clientX:innerWidth/2,ay=e?e.clientY:area.getBoundingClientRect().top+area.clientHeight/2;
+ const rx=(ax-rect.left)/rect.width,ry=(ay-rect.top)/rect.height;
+ min=Math.floor(Math.min(area.clientWidth,area.clientHeight*4800/3390,4800));
+ w=Math.max(min,Math.min(4800,width));
+ image.style.width=w+'px';
+ $('#ratio').value=Math.round(w/48)+'%';
+ $('#less').disabled=w<=min;$('#more').disabled=w>=4800;
+ image.style.cursor=w===4800?'zoom-out':'zoom-in';
+ const next=image.getBoundingClientRect();
+ area.scrollLeft+=rx*next.width+next.left-ax;
+ area.scrollTop+=ry*next.height+next.top-ay;
+}
+$('#fit').onclick=()=>zoom(0);
+$('#less').onclick=()=>zoom(w/1.6);
+$('#more').onclick=()=>zoom(w*1.6);
+$('#full').onclick=()=>zoom(4800);
+image.onclick=e=>zoom(w===4800?0:Math.max(w*2.3,1650),e);
+window.addEventListener('resize',()=>zoom(w<=min?0:w));
+zoom(0);
+</script>
+</body></html>

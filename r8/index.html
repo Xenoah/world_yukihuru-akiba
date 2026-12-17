@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>雪降る秋葉原 ｜ 電気街口から — 3D散策 r8</title>
+<meta name="description" content="電気街口から中央通り、ジャンク通りへ。AIとつくった冬の秋葉原を、8つの視点からブラウザで歩けます。短い映像、街区図と新旧比較も。">
+<meta name="theme-color" content="#080f1a">
+<link rel="icon" href="./crystal.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./night.css">
+<script src="./street.js" defer></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3v18l15-9Z"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+ <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+ <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2-9 5v10l9 5 9-5V7L12 2Zm0 10v10M3 7l9 5 9-5"/></symbol>
+</svg>
+<a class="skip" href="#scenes">視点の選択へ</a>
+<header>
+ <div class="wrap menubar">
+  <a class="mark" href="./"><img width="36" height="36" src="./crystal.svg" alt=""><span>雪降る秋葉原</span></a>
+  <nav id="nav" aria-label="メイン"><a href="#scenes">8つの視点</a><a href="#compare">新旧比較</a><a href="#map">街区図</a><a href="#guide">操作方法</a><a href="#credits">制作資料</a></nav>
+  <a class="quick start" href="./walk/?corner=3">3Dで歩く <svg class="icon tilt"><use href="#next"/></svg></a>
+  <button id="menu" aria-label="メニュー" aria-expanded="false" aria-controls="nav"><span></span></button>
+ </div>
+</header>
+<main id="top">
+ <section class="hero" aria-label="街の風景">
+  <img alt="青い夜空の下、灯りをともした電車が中央通りの高架を渡る" fetchpriority="high" id="view" src="./media/hero.webp" srcset="./media/hero-sm.webp 960w, ./media/hero.webp 1920w" sizes="100vw">
+  <div class="veil"></div><div class="flakes" aria-hidden="true"></div>
+  <div class="wrap stage">
+   <div class="intro">
+    <p class="kicker">AKIHABARA <b>/</b> TOKYO <b>·</b> R8</p>
+    <h1>雪降る秋葉原</h1>
+    <p class="copy">電気街口から、高架をくぐって路地裏へ。<br>AIとつくった冬の夜を、自由に歩こう。</p>
+    <div class="actions">
+     <a class="cta start" href="./walk/?corner=3"><svg class="icon"><use href="#cube"/></svg>3Dで散策する<svg class="icon"><use href="#next"/></svg></a>
+     <a class="film" id="movie" href="./media/walk.mp4"><svg class="icon"><use href="#play"/></svg>映像を見る</a>
+    </div>
+   </div>
+   <div class="selector">
+    <button id="large" aria-label="選択中の風景を拡大"><svg class="icon"><use href="#expand"/></svg></button>
+    <div class="local" aria-live="polite"><svg class="icon"><use href="#pin"/></svg><span id="place">高架と中央通り</span></div>
+    <span class="counter"><strong id="count">03</strong><i>/</i>08</span>
+    <button class="arrow" data-step="-1" aria-label="前の視点"><svg class="icon prev"><use href="#next"/></svg></button>
+    <button class="arrow" data-step="1" aria-label="次の視点"><svg class="icon"><use href="#next"/></svg></button>
+   </div>
+  </div>
+ </section>
+ <section id="scenes" class="strip" aria-label="8つの視点">
+  <div class="wrap rail">
+   <a class="thumb" href="./media/1.webp" data-n="1" aria-current="false"><span><img alt="" width="512" height="288" src="./media/1-sm.webp"><b>01</b></span><em>駅前のアーケード</em></a>
+   <a class="thumb" href="./media/2.webp" data-n="2" aria-current="false"><span><img alt="" width="512" height="288" src="./media/2-sm.webp"><b>02</b></span><em>ホビー館の売場</em></a>
+   <a class="thumb" href="./media/3.webp" data-n="3" aria-current="true"><span><img alt="" width="512" height="288" src="./media/3-sm.webp"><b>03</b></span><em>高架と中央通り</em></a>
+   <a class="thumb" href="./media/4.webp" data-n="4" aria-current="false"><span><img alt="" width="512" height="288" src="./media/4-sm.webp"><b>04</b></span><em>西のゲーム街</em></a>
+   <a class="thumb" href="./media/5.webp" data-n="5" aria-current="false"><span><img alt="" width="512" height="288" src="./media/5-sm.webp"><b>05</b></span><em>東のビル街</em></a>
+   <a class="thumb" href="./media/6.webp" data-n="6" aria-current="false"><span><img alt="" width="512" height="288" src="./media/6-sm.webp"><b>06</b></span><em>高架脇の角</em></a>
+   <a class="thumb" href="./media/7.webp" data-n="7" aria-current="false"><span><img alt="" width="512" height="288" src="./media/7-sm.webp"><b>07</b></span><em>北の交差点</em></a>
+   <a class="thumb" href="./media/8.webp" data-n="8" aria-current="false"><span><img alt="" width="512" height="288" src="./media/8-sm.webp"><b>08</b></span><em>路地の食堂</em></a>
+  </div>
+  <noscript><p class="wrap">各画像で風景を拡大できます。3D散策と画像の比較にはJavaScriptを有効にしてください。</p></noscript>
+ </section>
+ <section class="wrap feature" id="compare">
+  <div class="heading">
+   <div><p class="kicker">BEFORE &amp; AFTER</p><h2>街の変化を見比べる</h2></div>
+   <label class="select"><svg class="icon"><use href="#pin"/></svg><select id="spot" aria-label="比較する場所"><option value="1">駅前のアーケード</option><option value="2">ホビー館の売場</option><option value="3" selected>高架と中央通り</option><option value="4">西のゲーム街</option><option value="5">東のビル街</option><option value="6">高架脇の角</option><option value="7">北の交差点</option><option value="8">路地の食堂</option></select></label>
+  </div>
+  <noscript><p>同じ場所で撮った<a href="./media/3-old.webp">r7の画像</a>と<a href="./media/3.webp">r8の画像</a>を開けます。</p><style>.reveal,.select,.caption,.mapimage,#large,.selector .arrow,#menu,.start{display:none}</style></noscript>
+  <div class="reveal" style="--split:46%">
+   <img id="now" alt="r8の高架と中央通り" width="1600" height="900" loading="lazy">
+   <img id="then" alt="r7の高架と中央通り" width="1600" height="900" loading="lazy">
+   <span class="tag old">r7</span><span class="tag new">r8</span>
+   <div class="line"><span>‹　›</span></div>
+   <input id="scrub" type="range" min="0" max="100" value="46" aria-label="新旧の境界を左右に動かす">
+  </div>
+  <div class="caption"><p id="detail" aria-live="polite">高架の左右を見比べてみてください。西の遊技フロアと、東の電気店のショーウィンドウが向かい合います。</p><span>左右にドラッグして比較</span></div>
+ </section>
+ <section class="atlas" id="map">
+  <div class="wrap maplayout">
+   <div>
+    <p class="kicker">DISTRICT MAP</p>
+    <h2>電気街の街区図</h2>
+    <p>西はゲームやホビー、東は電気と部品。駅前のビルにはカードの売場を上の階まで重ねました。色ごとに店の種類が分かります。</p>
+    <dl class="numbers">
+     <div><dt>改装した建物</dt><dd>51<small>棟</small></dd></div>
+     <div><dt>描いた店舗</dt><dd>123<small>区画</small></dd></div>
+     <div><dt>入れる店</dt><dd>17<small>店</small></dd></div>
+    </dl>
+    <a class="textlink" href="./map.html" target="_blank" rel="noopener">街区図を拡大する <svg class="icon tilt"><use href="#next"/></svg></a>
+   </div>
+   <a href="./map.html" class="mapimage" target="_blank" rel="noopener"><img alt="電気街口と中央通りの建物配置、各階の業種と間口を示した街区図。別タブで拡大" loading="lazy" width="1260" height="890" data-src="./media/map-sm.webp"><span><svg class="icon"><use href="#expand"/></svg></span></a>
+  </div>
+  <details class="wrap research">
+   <summary>店舗の配置はどう決めた？</summary>
+   <p>2026年12月17日に確認した商店街の地図やフロア案内から、街路4区間の候補49件を調べました。対象外2件、地下のみ2件、階不明9件を除き、階を比べられたのは36店です。</p>
+   <table><caption>1階にも売場がある店と、上階のみにある店</caption><thead><tr><th>対象</th><th>1階あり</th><th>上階のみ</th><th>計</th></tr></thead>
+    <tbody><tr><th>街路の標本</th><td>27</td><td>9</td><td>36</td></tr><tr><th>街路の再構成</th><td>71</td><td>21</td><td>92</td></tr><tr><th>駅前の大型館</th><td>7</td><td>24</td><td>31</td></tr></tbody>
+   </table>
+   <p>街路の標本で1階にも売場がある店は75％。作中の街路では約77％です。別に集計した駅前の大型館と合わせて123区画を描きました。資料には掲載店の偏りがあり、現地全体の店舗比率は分かりません。</p>
+   <p class="refs"><a href="https://github.com/Xenoah/world_yukihuru-akiba/blob/c427ba21f28d46b77abde3bc6479f0bc75e7c32e/vrchat/snow-r6/docs/MIX8.md">区間別の業種と集計方法 ↗</a><a href="https://github.com/Xenoah/world_yukihuru-akiba/blob/c427ba21f28d46b77abde3bc6479f0bc75e7c32e/vrchat/snow-r6/docs/GATE8.md">大型館の構成 ↗</a><a href="https://github.com/Xenoah/world_yukihuru-akiba/blob/c427ba21f28d46b77abde3bc6479f0bc75e7c32e/vrchat/snow-r6/docs/STREET8.md">風景の調査記録 ↗</a></p>
+  </details>
+ </section>
+ <section id="guide" class="wrap feature">
+  <div class="heading"><div><p class="kicker">WALK GUIDE</p><h2>街の歩き方</h2></div><a class="cta start" href="./walk/?corner=3">この視点から歩く<svg class="icon"><use href="#next"/></svg></a></div>
+  <div class="directions">
+   <div><h3>パソコン</h3><p><kbd>W A S D</kbd> または矢印キーで移動。ドラッグで視点を回し、<kbd>Space</kbd> でジャンプします。</p><p><kbd>B</kbd> で次の視点、<kbd>J</kbd> でジャンク通りへ移動。<kbd>C</kbd> で人混みの密度を切り替えます。</p></div>
+   <div><h3>スマートフォン</h3><p>左下のスティックで移動し、景色を指でなぞって見回します。横向きにすると通りを広く見渡せます。</p><p>街の音や店内の音楽は、散策画面で音をオンにすると始まります。</p></div>
+  </div>
+  <p class="hint">3D散策にはWebGL 2対応の新しいブラウザが必要です。初回はPCで約26MB、スマートフォンで約14MB、音は別途約14MBを読み込みます。動作が重いときは<a href="#top">静止画</a>や<a href="./media/walk.mp4" class="film-link">音のない短い映像</a>でも街を巡れます。</p>
+ </section>
+</main>
+<footer id="credits"><div class="wrap">
+ <div class="heading"><a class="mark" href="#top"><img width="36" height="36" src="./crystal.svg" alt="">雪降る秋葉原</a><a class="textlink" href="#top">ページ上部へ <svg class="icon up"><use href="#next"/></svg></a></div>
+ <p>「雪降る秋葉原　電気街口から」r8 のブラウザ版。街の造形、看板の図案、音楽とプログラムをAIと制作しました。店舗や駅構内、運行には創作を含みます。現地の案内には使えません。</p>
+ <h3>地理データと制作資料</h3>
+ <p>2026年12月16日取得。3D散策、静止画、動画、街区図に使用しています。</p>
+ <p>道路・歩道・線路を抽出し、形状、経路、案内図に加工。<br><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>　<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>　<a href="./sources/osm.zip" download>派生データと加工手順（ZIP）</a></p>
+ <p>東京都・国土交通省都市局「<a href="https://www.geospatial.jp/ckan/dataset/plateau-13101-chiyoda-ku-2025">3D都市モデル（Project PLATEAU）千代田区（2025年度）</a>」の建築物から外形・高さ・屋根を抽出し、座標変換・簡略化。壁面と内装を追加。<br><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>　<a href="./sources/plateau.zip" download>建物データと加工手順（ZIP）</a></p>
+ <p class="refs"><a href="https://github.com/Xenoah/world_yukihuru-akiba/blob/c427ba21f28d46b77abde3bc6479f0bc75e7c32e/vrchat/snow-r6/ATTRIBUTION.md">出典一覧 ↗</a><a href="https://github.com/Xenoah/world_yukihuru-akiba/blob/c427ba21f28d46b77abde3bc6479f0bc75e7c32e/vrchat/snow-r6/LICENSE.md">素材の利用条件 ↗</a><a href="./sources/three.txt">Three.js · MIT</a><a href="./sources/font.txt">Noto CJK · OFL</a><a href="https://github.com/Xenoah/world_yukihuru-akiba/blob/c427ba21f28d46b77abde3bc6479f0bc75e7c32e/vrchat/snow-r6/docs/R8.md">r8 制作記録 ↗</a></p>
+</div></footer>
+<dialog id="cinema" aria-label="風景の拡大と映像">
+ <div class="tools"><span></span><button aria-label="閉じる" id="dismiss"><svg class="icon"><use href="#close"/></svg></button></div>
+ <div id="screen"></div><div class="steps"><button class="arrow" data-step="-1" aria-label="前の視点"><svg class="icon prev"><use href="#next"/></svg></button><button class="arrow" data-step="1" aria-label="次の視点"><svg class="icon"><use href="#next"/></svg></button></div>
+</dialog>
+</body></html>

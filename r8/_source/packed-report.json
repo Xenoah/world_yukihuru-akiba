@@ -1,0 +1,219 @@
+{
+  "files": {
+    "city.json": {
+      "bytes": 327085,
+      "sha256": "e6de111596fc64fda6099cc462fbf211a1482483d62dd1edfe407ce1575a03e5"
+    },
+    "city.dat": {
+      "bytes": 6917224,
+      "sha256": "a95df6b8b8527883cbcdf9e69e77d1167e4f7f6508051bf9684c0e94b7a79d02",
+      "raw_sha256": "b48cdb3bed6a24f0e83f1802551fc83c4774c4b0305c45b4b10cf88d88f2bf16",
+      "raw_bytes": 121263408
+    },
+    "front8.json": {
+      "bytes": 116673,
+      "sha256": "733a24dca8894c12df165a1cad03f00a80323bb3fa7502f18776e3dd5b553a55"
+    },
+    "front8.dat": {
+      "bytes": 961131,
+      "sha256": "f5f89c9895e91cdaf6982e4cc460654a7ced20e837c6a2e221e2cfcb6e02fa8b",
+      "raw_sha256": "96f6585000fccc19314c5f15f916d76f4f6e4fc54e44bb675782de9670c239f0",
+      "raw_bytes": 14804784
+    },
+    "district7.json": {
+      "bytes": 36917,
+      "sha256": "1c174e112bfdcfe4a41f6978d2a58460cb4ff6a1be6c7142aeef3fbc588a8dfa"
+    },
+    "district7.dat": {
+      "bytes": 527270,
+      "sha256": "7fa93d1a763dc4f87e00025e26e6478948e51c7251d7ba0e426e41018d408728",
+      "raw_sha256": "c8062f6263b675391900ab5ed5b043d0de6e053da38ac0e2cd3fd78c81059304",
+      "raw_bytes": 9201312
+    },
+    "Chime.flac": {
+      "bytes": 32900,
+      "sha256": "20006ca52cac73287ede1c43d6834acd5083ca601592130a441a0e87a8ff00c4",
+      "samples": 54400,
+      "rate": 32000,
+      "channels": 1,
+      "pcm_sha256": "cccb89138a6c85d4ff7bdb384286edbb436f14779f9dda26047bbf45cc6e1bce"
+    },
+    "Discount.flac": {
+      "bytes": 987427,
+      "sha256": "1aa6a408883e14bc86be697cc6d1967af32eac25a706bc2d75ed0b64e2b6c3f2",
+      "samples": 960000,
+      "rate": 32000,
+      "channels": 1,
+      "pcm_sha256": "60a6855f6fb78d802f099eab87afca9956602ccb327320deb03516f4a56c1251"
+    },
+    "Hall.flac": {
+      "bytes": 1145288,
+      "sha256": "b330406e7cc29750b7482c868aeb574c058c717578a03d717209a6092d0000fc",
+      "samples": 992000,
+      "rate": 32000,
+      "channels": 1,
+      "pcm_sha256": "9ffacfa90e0d00595e012e2efeba7f9300bc67467ce03508fab049a2b2172db6"
+    },
+    "Hum.flac": {
+      "bytes": 407623,
+      "sha256": "f01d7e262ac0e843de84ecaf87516c505f4ff2c46964eb16149090f287b42eae",
+      "samples": 352000,
+      "rate": 32000,
+      "channels": 1,
+      "pcm_sha256": "cc86a092897d27825c5b518b515c63125aad02149b5865bc075fa84fa94612aa"
+    },
+    "Maid.flac": {
+      "bytes": 1058357,
+      "sha256": "90e145e9b58c53d167c0af8d1a1fa37e3938ee51636b3df6d8e54a08b3b2b24d",
+      "samples": 1382400,
+      "rate": 32000,
+      "channels": 1,
+      "pcm_sha256": "b9f12061e544f2a7550837a3f5dcbd31da50658da0beb41014c1d1c80f351601"
+    },
+    "Night.flac": {
+      "bytes": 2887003,
+      "sha256": "164f090ce59dd0a01bf748fd35bb81df7bfd0353e91e36e4f322016b1473e041",
+      "samples": 2560000,
+      "rate": 32000,
+      "channels": 2,
+      "pcm_sha256": "d4c8fc2ea66de3419e95e35a3d6c9102d4a60d1114ec24b48948df0c8af6f7ff"
+    },
+    "PC.flac": {
+      "bytes": 1059262,
+      "sha256": "253ae730163f3ff44b924ebc7d47330ec43f2c474931d287726576413ac0b236",
+      "samples": 1024000,
+      "rate": 32000,
+      "channels": 1,
+      "pcm_sha256": "c305377645153fa41fa639e89947d0658a98aff0e7f9b9400bd22b4cf44da794"
+    },
+    "Parts.flac": {
+      "bytes": 1344330,
+      "sha256": "beb1b94191bb372205990bae277d8f22373ce2d6226f5ffb1d1df959e9aa03d2",
+      "samples": 1280000,
+      "rate": 32000,
+      "channels": 1,
+      "pcm_sha256": "88aa038fc71ec304a40e030a421181ef713d174ddff5c960d1ce3b14b6118849"
+    },
+    "Platform.flac": {
+      "bytes": 1716214,
+      "sha256": "46a641552d66b495834eaf0c628ff58b570aebe09d2ab3bf18fc15308bce4498",
+      "samples": 1920000,
+      "rate": 32000,
+      "channels": 1,
+      "pcm_sha256": "d57550cc47b7faa45bc6056722e1186a7e1baf1161f133e955e284dac6415717"
+    },
+    "Rail.flac": {
+      "bytes": 2091708,
+      "sha256": "0c8359af3ce8b0e50edd3d03e2fdcd559f0129c1afd47b1cc89795b7dd563ede",
+      "samples": 1920000,
+      "rate": 32000,
+      "channels": 1,
+      "pcm_sha256": "1013478991a0648a8cb6e95dc980d0b25346cd996ce5c8524ac7348a4f0fc923"
+    },
+    "Street.flac": {
+      "bytes": 1441469,
+      "sha256": "e601d6a733791f747d6e25de6c00a78963652f03ab78c19b9c7d3e2fb259324c",
+      "samples": 1184000,
+      "rate": 32000,
+      "channels": 1,
+      "pcm_sha256": "521003e279fb00a6b4019f01a24e3074e27dd53fed391a597edf0836be32b02f"
+    },
+    "Print-s.webp": {
+      "bytes": 1042790,
+      "sha256": "b6a5f2a71e9b6ae867f82d396ab6859d99b403c2e77bd039af3417398703ae6f",
+      "size": [
+        2048,
+        2048
+      ],
+      "lossless": false,
+      "mode": "RGB"
+    },
+    "Print.webp": {
+      "bytes": 7121618,
+      "sha256": "edb9e79cb602723ed42e534b4f474b0e23ebeb75087c549e2d8ac66e013f6fa8",
+      "size": [
+        4096,
+        4096
+      ],
+      "lossless": true,
+      "mode": "RGB"
+    },
+    "Guide-s.webp": {
+      "bytes": 384896,
+      "sha256": "ac9a8e4cb19b953aebe34a9c89c208ce254a10efff1113349b2556c75d40002d",
+      "size": [
+        1536,
+        1024
+      ],
+      "lossless": true,
+      "mode": "RGB"
+    },
+    "Guide.webp": {
+      "bytes": 683308,
+      "sha256": "88ed166c310b8d0f3132441c21ed88e90981be7f21e6bb4e12832605ef9c5e93",
+      "size": [
+        3072,
+        2048
+      ],
+      "lossless": true,
+      "mode": "RGB"
+    },
+    "Asphalt-s.webp": {
+      "bytes": 1645828,
+      "sha256": "91ba20d4c2407a2719f7fb4a9c1a2dadcc2357d81e58034a72af7d3d86909801",
+      "size": [
+        1024,
+        1024
+      ],
+      "lossless": true,
+      "mode": "RGBA"
+    },
+    "Asphalt.webp": {
+      "bytes": 4754514,
+      "sha256": "e034f26e6afe671c0aae39aabf7e1316a21490e7fb9683cc97e2a20679eb29b9",
+      "size": [
+        2048,
+        2048
+      ],
+      "lossless": true,
+      "mode": "RGBA"
+    },
+    "Front-s.webp": {
+      "bytes": 1421934,
+      "sha256": "b8603cc231c65a30e5b8f9f59f259fb4ecb2ad4ecd395c7657e0ac04afc51dcf",
+      "size": [
+        2048,
+        2048
+      ],
+      "lossless": false,
+      "mode": "RGB"
+    },
+    "Front.webp": {
+      "bytes": 3463348,
+      "sha256": "9034bace1883fbcaa097db545de66f6a6144b5dbb36a37fbe4864a0c1b56c398",
+      "size": [
+        4096,
+        4096
+      ],
+      "lossless": true,
+      "mode": "RGB"
+    },
+    "packed.js": {
+      "bytes": 3975,
+      "sha256": "d94aef11cbc8ee40aeb37ed233f287ddb6ccd0078393ff77daa9533fddce72d8"
+    }
+  },
+  "totals": {
+    "shared": 8890275,
+    "desktop": 16022788,
+    "touch": 4495448,
+    "audio": 14171581,
+    "total": 43580092
+  },
+  "versions": {
+    "pillow": "13.0.0",
+    "numpy": "2.3.5",
+    "webp": "1.6.0",
+    "ffmpeg": "ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
+  }
+}

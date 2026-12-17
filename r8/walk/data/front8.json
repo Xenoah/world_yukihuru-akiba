@@ -1,0 +1,7931 @@
+{
+ "base": "b48cdb3bed6a24f0e83f1802551fc83c4774c4b0305c45b4b10cf88d88f2bf16",
+ "version": 8,
+ "cuts": {
+  "103": [
+   [
+    60,
+    168
+   ]
+  ],
+  "104": [
+   [
+    4794,
+    4800
+   ],
+   [
+    4818,
+    7716
+   ]
+  ],
+  "105": [
+   [
+    90,
+    252
+   ]
+  ],
+  "108": [
+   [
+    18,
+    90
+   ],
+   [
+    96,
+    168
+   ],
+   [
+    216,
+    288
+   ]
+  ],
+  "109": [
+   [
+    6,
+    12
+   ],
+   [
+    54,
+    2040
+   ],
+   [
+    2304,
+    2310
+   ],
+   [
+    2328,
+    4146
+   ],
+   [
+    4182,
+    4188
+   ],
+   [
+    8178,
+    9744
+   ]
+  ],
+  "110": [
+   [
+    0,
+    192
+   ],
+   [
+    252,
+    354
+   ]
+  ],
+  "111": [
+   [
+    0,
+    48
+   ]
+  ],
+  "112": [
+   [
+    0,
+    30
+   ]
+  ],
+  "139": [
+   [
+    6,
+    114
+   ],
+   [
+    126,
+    198
+   ],
+   [
+    246,
+    354
+   ],
+   [
+    366,
+    402
+   ]
+  ],
+  "140": [
+   [
+    12,
+    18
+   ],
+   [
+    36,
+    4386
+   ],
+   [
+    4404,
+    4410
+   ],
+   [
+    4440,
+    5694
+   ],
+   [
+    6102,
+    6108
+   ],
+   [
+    6738,
+    8556
+   ],
+   [
+    8568,
+    8574
+   ],
+   [
+    9558,
+    11310
+   ]
+  ],
+  "141": [
+   [
+    0,
+    120
+   ],
+   [
+    150,
+    228
+   ],
+   [
+    258,
+    408
+   ]
+  ],
+  "142": [
+   [
+    0,
+    84
+   ]
+  ],
+  "143": [
+   [
+    0,
+    30
+   ]
+  ],
+  "146": [
+   [
+    12,
+    48
+   ],
+   [
+    54,
+    126
+   ]
+  ],
+  "147": [
+   [
+    6,
+    12
+   ],
+   [
+    42,
+    3564
+   ],
+   [
+    3588,
+    3600
+   ],
+   [
+    3612,
+    5256
+   ]
+  ],
+  "148": [
+   [
+    0,
+    180
+   ]
+  ],
+  "157": [
+   [
+    87,
+    231
+   ]
+  ],
+  "158": [
+   [
+    3120,
+    3132
+   ],
+   [
+    3174,
+    6258
+   ]
+  ],
+  "166": [
+   [
+    33,
+    69
+   ]
+  ],
+  "167": [
+   [
+    0,
+    6
+   ],
+   [
+    24,
+    30
+   ],
+   [
+    102,
+    4836
+   ]
+  ],
+  "170": [
+   [
+    0,
+    132
+   ]
+  ],
+  "173": [
+   [
+    15,
+    195
+   ],
+   [
+    237,
+    309
+   ],
+   [
+    477,
+    513
+   ]
+  ],
+  "174": [
+   [
+    0,
+    6
+   ],
+   [
+    24,
+    30
+   ],
+   [
+    54,
+    66
+   ],
+   [
+    72,
+    7698
+   ],
+   [
+    9924,
+    9930
+   ],
+   [
+    9948,
+    11460
+   ],
+   [
+    11484,
+    11490
+   ],
+   [
+    12348,
+    12714
+   ],
+   [
+    13674,
+    13680
+   ],
+   [
+    13698,
+    13704
+   ],
+   [
+    15288,
+    17418
+   ]
+  ],
+  "175": [
+   [
+    0,
+    474
+   ],
+   [
+    624,
+    684
+   ],
+   [
+    750,
+    762
+   ],
+   [
+    876,
+    936
+   ]
+  ],
+  "176": [
+   [
+    0,
+    66
+   ]
+  ],
+  "177": [
+   [
+    0,
+    36
+   ]
+  ],
+  "180": [
+   [
+    42,
+    114
+   ],
+   [
+    186,
+    474
+   ],
+   [
+    480,
+    552
+   ]
+  ],
+  "181": [
+   [
+    12,
+    18
+   ],
+   [
+    3918,
+    5868
+   ],
+   [
+    6018,
+    6024
+   ],
+   [
+    6042,
+    6048
+   ],
+   [
+    6078,
+    6084
+   ],
+   [
+    6090,
+    6096
+   ],
+   [
+    6102,
+    6108
+   ],
+   [
+    6132,
+    6138
+   ],
+   [
+    6228,
+    10746
+   ],
+   [
+    10776,
+    12312
+   ],
+   [
+    12318,
+    13854
+   ],
+   [
+    13860,
+    15858
+   ],
+   [
+    15882,
+    15888
+   ],
+   [
+    15906,
+    17928
+   ]
+  ],
+  "182": [
+   [
+    330,
+    432
+   ],
+   [
+    444,
+    984
+   ]
+  ],
+  "183": [
+   [
+    0,
+    90
+   ]
+  ],
+  "184": [
+   [
+    0,
+    60
+   ]
+  ],
+  "199": [
+   [
+    60,
+    96
+   ]
+  ],
+  "200": [
+   [
+    534,
+    540
+   ],
+   [
+    570,
+    1518
+   ],
+   [
+    1560,
+    1566
+   ],
+   [
+    1584,
+    2406
+   ]
+  ],
+  "203": [
+   [
+    438,
+    510
+   ],
+   [
+    561,
+    777
+   ]
+  ],
+  "204": [
+   [
+    18,
+    24
+   ],
+   [
+    14094,
+    15168
+   ],
+   [
+    15186,
+    15204
+   ],
+   [
+    19860,
+    26346
+   ]
+  ],
+  "205": [
+   [
+    600,
+    642
+   ],
+   [
+    702,
+    1026
+   ]
+  ],
+  "206": [
+   [
+    204,
+    276
+   ]
+  ],
+  "207": [
+   [
+    60,
+    96
+   ]
+  ],
+  "216": [
+   [
+    258,
+    294
+   ]
+  ],
+  "217": [
+   [
+    7086,
+    7092
+   ],
+   [
+    7098,
+    7104
+   ],
+   [
+    7146,
+    11160
+   ],
+   [
+    11166,
+    12162
+   ]
+  ],
+  "218": [
+   [
+    336,
+    426
+   ]
+  ],
+  "246": [
+   [
+    6,
+    114
+   ]
+  ],
+  "247": [
+   [
+    12,
+    18
+   ],
+   [
+    36,
+    2034
+   ]
+  ],
+  "248": [
+   [
+    0,
+    108
+   ]
+  ],
+  "249": [
+   [
+    0,
+    36
+   ]
+  ],
+  "250": [
+   [
+    0,
+    18
+   ]
+  ],
+  "251": [
+   [
+    60,
+    204
+   ]
+  ],
+  "252": [
+   [
+    42,
+    54
+   ],
+   [
+    7890,
+    13470
+   ]
+  ],
+  "253": [
+   [
+    360,
+    696
+   ]
+  ],
+  "254": [
+   [
+    0,
+    60
+   ]
+  ],
+  "255": [
+   [
+    0,
+    24
+   ]
+  ],
+  "264": [
+   [
+    78,
+    366
+   ]
+  ],
+  "265": [
+   [
+    0,
+    6
+   ],
+   [
+    24,
+    36
+   ],
+   [
+    2688,
+    13878
+   ]
+  ],
+  "266": [
+   [
+    162,
+    936
+   ]
+  ],
+  "267": [
+   [
+    30,
+    144
+   ]
+  ],
+  "268": [
+   [
+    12,
+    60
+   ]
+  ],
+  "273": [
+   [
+    0,
+    48
+   ]
+  ],
+  "274": [
+   [
+    0,
+    18
+   ]
+  ],
+  "277": [
+   [
+    195,
+    231
+   ]
+  ],
+  "278": [
+   [
+    0,
+    6
+   ],
+   [
+    24,
+    30
+   ],
+   [
+    11862,
+    14700
+   ]
+  ],
+  "279": [
+   [
+    690,
+    888
+   ]
+  ],
+  "281": [
+   [
+    12,
+    18
+   ]
+  ],
+  "291": [
+   [
+    210,
+    246
+   ],
+   [
+    360,
+    432
+   ]
+  ],
+  "292": [
+   [
+    12,
+    18
+   ],
+   [
+    2616,
+    2622
+   ],
+   [
+    4686,
+    4692
+   ],
+   [
+    4710,
+    4716
+   ],
+   [
+    6300,
+    8946
+   ],
+   [
+    13986,
+    13992
+   ],
+   [
+    14046,
+    15192
+   ]
+  ],
+  "293": [
+   [
+    312,
+    432
+   ],
+   [
+    762,
+    810
+   ]
+  ],
+  "294": [
+   [
+    72,
+    96
+   ]
+  ],
+  "295": [
+   [
+    12,
+    18
+   ],
+   [
+    36,
+    42
+   ]
+  ],
+  "300": [
+   [
+    0,
+    90
+   ]
+  ],
+  "331": [
+   [
+    12,
+    174
+   ]
+  ],
+  "342": [
+   [
+    15,
+    87
+   ],
+   [
+    165,
+    237
+   ]
+  ],
+  "343": [
+   [
+    24,
+    30
+   ],
+   [
+    210,
+    2148
+   ],
+   [
+    10338,
+    10344
+   ],
+   [
+    10362,
+    12228
+   ]
+  ],
+  "344": [
+   [
+    0,
+    96
+   ],
+   [
+    246,
+    348
+   ]
+  ],
+  "345": [
+   [
+    0,
+    36
+   ]
+  ],
+  "346": [
+   [
+    0,
+    18
+   ]
+  ],
+  "354": [
+   [
+    84,
+    120
+   ]
+  ],
+  "355": [
+   [
+    12,
+    18
+   ],
+   [
+    36,
+    1098
+   ],
+   [
+    3612,
+    3618
+   ],
+   [
+    3636,
+    3642
+   ],
+   [
+    3678,
+    6426
+   ]
+  ],
+  "356": [
+   [
+    0,
+    48
+   ],
+   [
+    204,
+    402
+   ]
+  ],
+  "358": [
+   [
+    12,
+    18
+   ]
+  ],
+  "359": [
+   [
+    0,
+    30
+   ]
+  ],
+  "360": [
+   [
+    0,
+    18
+   ]
+  ],
+  "366": [
+   [
+    6,
+    114
+   ]
+  ],
+  "367": [
+   [
+    0,
+    6
+   ],
+   [
+    24,
+    30
+   ],
+   [
+    42,
+    3006
+   ],
+   [
+    3018,
+    4860
+   ]
+  ],
+  "370": [
+   [
+    0,
+    246
+   ]
+  ],
+  "371": [
+   [
+    0,
+    12
+   ]
+  ],
+  "372": [
+   [
+    0,
+    12
+   ]
+  ],
+  "385": [
+   [
+    6,
+    150
+   ]
+  ],
+  "386": [
+   [
+    0,
+    6
+   ],
+   [
+    24,
+    30
+   ],
+   [
+    42,
+    48
+   ],
+   [
+    60,
+    7284
+   ]
+  ],
+  "387": [
+   [
+    0,
+    336
+   ]
+  ],
+  "388": [
+   [
+    0,
+    36
+   ]
+  ],
+  "389": [
+   [
+    0,
+    18
+   ]
+  ],
+  "425": [
+   [
+    48,
+    192
+   ]
+  ],
+  "426": [
+   [
+    6,
+    18
+   ],
+   [
+    5076,
+    10146
+   ]
+  ],
+  "427": [
+   [
+    150,
+    468
+   ]
+  ],
+  "428": [
+   [
+    0,
+    54
+   ]
+  ],
+  "429": [
+   [
+    0,
+    24
+   ]
+  ],
+  "458": [
+   [
+    18,
+    30
+   ],
+   [
+    48,
+    54
+   ]
+  ],
+  "460": [
+   [
+    84,
+    1380
+   ],
+   [
+    1524,
+    4164
+   ],
+   [
+    4494,
+    7572
+   ]
+  ],
+  "461": [
+   [
+    0,
+    30
+   ]
+  ],
+  "462": [
+   [
+    0,
+    114
+   ],
+   [
+    144,
+    240
+   ]
+  ],
+  "463": [
+   [
+    0,
+    6
+   ],
+   [
+    132,
+    138
+   ]
+  ],
+  "465": [
+   [
+    60,
+    1752
+   ],
+   [
+    3654,
+    6732
+   ]
+  ],
+  "468": [
+   [
+    0,
+    24
+   ]
+  ],
+  "469": [
+   [
+    0,
+    42
+   ],
+   [
+    144,
+    258
+   ]
+  ],
+  "470": [
+   [
+    54,
+    60
+   ],
+   [
+    90,
+    96
+   ]
+  ],
+  "472": [
+   [
+    1026,
+    1416
+   ],
+   [
+    2376,
+    2766
+   ]
+  ],
+  "477": [
+   [
+    0,
+    18
+   ]
+  ],
+  "478": [
+   [
+    0,
+    6
+   ]
+  ],
+  "479": [
+   [
+    12,
+    24
+   ],
+   [
+    42,
+    48
+   ]
+  ],
+  "483": [
+   [
+    324,
+    8406
+   ],
+   [
+    8502,
+    10278
+   ]
+  ],
+  "484": [
+   [
+    0,
+    372
+   ]
+  ],
+  "485": [
+   [
+    0,
+    24
+   ]
+  ],
+  "486": [
+   [
+    0,
+    36
+   ]
+  ],
+  "487": [
+   [
+    0,
+    6
+   ]
+  ],
+  "488": [
+   [
+    12,
+    30
+   ]
+  ],
+  "492": [
+   [
+    1158,
+    3906
+   ]
+  ],
+  "493": [
+   [
+    30,
+    204
+   ]
+  ],
+  "494": [
+   [
+    0,
+    12
+   ]
+  ],
+  "495": [
+   [
+    0,
+    48
+   ],
+   [
+    78,
+    126
+   ]
+  ],
+  "508": [
+   [
+    204,
+    210
+   ],
+   [
+    252,
+    258
+   ]
+  ],
+  "510": [
+   [
+    2436,
+    7170
+   ],
+   [
+    9384,
+    11736
+   ]
+  ],
+  "513": [
+   [
+    132,
+    342
+   ],
+   [
+    468,
+    522
+   ]
+  ],
+  "530": [
+   [
+    18,
+    24
+   ]
+  ],
+  "534": [
+   [
+    96,
+    2376
+   ]
+  ],
+  "535": [
+   [
+    0,
+    66
+   ]
+  ],
+  "536": [
+   [
+    0,
+    6
+   ]
+  ],
+  "537": [
+   [
+    0,
+    12
+   ]
+  ],
+  "593": [
+   [
+    0,
+    18
+   ],
+   [
+    24,
+    30
+   ]
+  ],
+  "594": [
+   [
+    0,
+    18
+   ]
+  ],
+  "603": [
+   [
+    0,
+    12
+   ],
+   [
+    18,
+    24
+   ],
+   [
+    60,
+    66
+   ]
+  ],
+  "605": [
+   [
+    1488,
+    3390
+   ],
+   [
+    3546,
+    4566
+   ],
+   [
+    8238,
+    8550
+   ]
+  ],
+  "606": [
+   [
+    0,
+    516
+   ]
+  ]
+ },
+ "meshes": [
+  {
+   "name": "Apron8Avenue_solid",
+   "material": "solid",
+   "offset": 0,
+   "count": 6402
+  },
+  {
+   "name": "Apron8Lane_solid",
+   "material": "solid",
+   "offset": 307296,
+   "count": 963
+  },
+  {
+   "name": "Apron8Link_solid",
+   "material": "solid",
+   "offset": 353520,
+   "count": 4335
+  },
+  {
+   "name": "Street8EastCross_front",
+   "material": "front",
+   "offset": 561600,
+   "count": 2196
+  },
+  {
+   "name": "Street8EastN_front",
+   "material": "front",
+   "offset": 667008,
+   "count": 1542
+  },
+  {
+   "name": "Street8EastS_front",
+   "material": "front",
+   "offset": 741024,
+   "count": 750
+  },
+  {
+   "name": "Street8FacadeNorth+01+03_glass",
+   "material": "glass",
+   "offset": 777024,
+   "count": 42
+  },
+  {
+   "name": "Street8FacadeNorth+01+03_snowbank",
+   "material": "snowbank",
+   "offset": 779040,
+   "count": 12
+  },
+  {
+   "name": "Street8FacadeNorth+01+03_solid",
+   "material": "solid",
+   "offset": 779616,
+   "count": 5073
+  },
+  {
+   "name": "Street8FacadeNorth+01+04_glass",
+   "material": "glass",
+   "offset": 1023120,
+   "count": 288
+  },
+  {
+   "name": "Street8FacadeNorth+01+04_print",
+   "material": "print",
+   "offset": 1036944,
+   "count": 6
+  },
+  {
+   "name": "Street8FacadeNorth+01+04_snowbank",
+   "material": "snowbank",
+   "offset": 1037232,
+   "count": 18
+  },
+  {
+   "name": "Street8FacadeNorth+01+04_solid",
+   "material": "solid",
+   "offset": 1038096,
+   "count": 21804
+  },
+  {
+   "name": "Street8FacadeNorth-01+03_glass",
+   "material": "glass",
+   "offset": 2084688,
+   "count": 54
+  },
+  {
+   "name": "Street8FacadeNorth-01+03_halo",
+   "material": "halo",
+   "offset": 2087280,
+   "count": 12
+  },
+  {
+   "name": "Street8FacadeNorth-01+03_snowbank",
+   "material": "snowbank",
+   "offset": 2087856,
+   "count": 18
+  },
+  {
+   "name": "Street8FacadeNorth-01+03_solid",
+   "material": "solid",
+   "offset": 2088720,
+   "count": 6132
+  },
+  {
+   "name": "Street8FacadeNorth-01+04_glass",
+   "material": "glass",
+   "offset": 2383056,
+   "count": 282
+  },
+  {
+   "name": "Street8FacadeNorth-01+04_print",
+   "material": "print",
+   "offset": 2396592,
+   "count": 156
+  },
+  {
+   "name": "Street8FacadeNorth-01+04_snowbank",
+   "material": "snowbank",
+   "offset": 2404080,
+   "count": 18
+  },
+  {
+   "name": "Street8FacadeNorth-01+04_solid",
+   "material": "solid",
+   "offset": 2404944,
+   "count": 12960
+  },
+  {
+   "name": "Street8FacadeNorth-02+04_glass",
+   "material": "glass",
+   "offset": 3027024,
+   "count": 78
+  },
+  {
+   "name": "Street8FacadeNorth-02+04_snowbank",
+   "material": "snowbank",
+   "offset": 3030768,
+   "count": 18
+  },
+  {
+   "name": "Street8FacadeNorth-02+04_solid",
+   "material": "solid",
+   "offset": 3031632,
+   "count": 7590
+  },
+  {
+   "name": "Street8FacadeNorth-02+05_glass",
+   "material": "glass",
+   "offset": 3395952,
+   "count": 24
+  },
+  {
+   "name": "Street8FacadeNorth-02+05_snowbank",
+   "material": "snowbank",
+   "offset": 3397104,
+   "count": 6
+  },
+  {
+   "name": "Street8FacadeNorth-02+05_solid",
+   "material": "solid",
+   "offset": 3397392,
+   "count": 1980
+  },
+  {
+   "name": "Street8FacadeNorth-03+04_glass",
+   "material": "glass",
+   "offset": 3492432,
+   "count": 42
+  },
+  {
+   "name": "Street8FacadeNorth-03+04_snowbank",
+   "material": "snowbank",
+   "offset": 3494448,
+   "count": 12
+  },
+  {
+   "name": "Street8FacadeNorth-03+04_solid",
+   "material": "solid",
+   "offset": 3495024,
+   "count": 6819
+  },
+  {
+   "name": "Street8FacadeNorth-03+05_glass",
+   "material": "glass",
+   "offset": 3822336,
+   "count": 84
+  },
+  {
+   "name": "Street8FacadeNorth-03+05_snowbank",
+   "material": "snowbank",
+   "offset": 3826368,
+   "count": 12
+  },
+  {
+   "name": "Street8FacadeNorth-03+05_solid",
+   "material": "solid",
+   "offset": 3826944,
+   "count": 8742
+  },
+  {
+   "name": "Street8Gate_front",
+   "material": "front",
+   "offset": 4246560,
+   "count": 3612
+  },
+  {
+   "name": "Street8GateN_front",
+   "material": "front",
+   "offset": 4419936,
+   "count": 336
+  },
+  {
+   "name": "Street8Junk_front",
+   "material": "front",
+   "offset": 4436064,
+   "count": 3300
+  },
+  {
+   "name": "Street8WestCross_front",
+   "material": "front",
+   "offset": 4594464,
+   "count": 774
+  },
+  {
+   "name": "Street8WestN_front",
+   "material": "front",
+   "offset": 4631616,
+   "count": 1830
+  },
+  {
+   "name": "Street8WestS_front",
+   "material": "front",
+   "offset": 4719456,
+   "count": 1398
+  },
+  {
+   "name": "Street8Zone+01+00_glass",
+   "material": "glass",
+   "offset": 4786560,
+   "count": 126
+  },
+  {
+   "name": "Street8Zone+01+00_halo",
+   "material": "halo",
+   "offset": 4792608,
+   "count": 18
+  },
+  {
+   "name": "Street8Zone+01+00_snowbank",
+   "material": "snowbank",
+   "offset": 4793472,
+   "count": 36
+  },
+  {
+   "name": "Street8Zone+01+00_solid",
+   "material": "solid",
+   "offset": 4795200,
+   "count": 15354
+  },
+  {
+   "name": "Street8Zone+01+01_glass",
+   "material": "glass",
+   "offset": 5532192,
+   "count": 66
+  },
+  {
+   "name": "Street8Zone+01+01_halo",
+   "material": "halo",
+   "offset": 5535360,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone+01+01_snowbank",
+   "material": "snowbank",
+   "offset": 5535648,
+   "count": 24
+  },
+  {
+   "name": "Street8Zone+01+01_solid",
+   "material": "solid",
+   "offset": 5536800,
+   "count": 10314
+  },
+  {
+   "name": "Street8Zone+01+02_glass",
+   "material": "glass",
+   "offset": 6031872,
+   "count": 96
+  },
+  {
+   "name": "Street8Zone+01+02_halo",
+   "material": "halo",
+   "offset": 6036480,
+   "count": 18
+  },
+  {
+   "name": "Street8Zone+01+02_snowbank",
+   "material": "snowbank",
+   "offset": 6037344,
+   "count": 24
+  },
+  {
+   "name": "Street8Zone+01+02_solid",
+   "material": "solid",
+   "offset": 6038496,
+   "count": 10278
+  },
+  {
+   "name": "Street8Zone+01+03_glass",
+   "material": "glass",
+   "offset": 6531840,
+   "count": 102
+  },
+  {
+   "name": "Street8Zone+01+03_halo",
+   "material": "halo",
+   "offset": 6536736,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone+01+03_snowbank",
+   "material": "snowbank",
+   "offset": 6537024,
+   "count": 24
+  },
+  {
+   "name": "Street8Zone+01+03_solid",
+   "material": "solid",
+   "offset": 6538176,
+   "count": 10242
+  },
+  {
+   "name": "Street8Zone+01+04_glass",
+   "material": "glass",
+   "offset": 7029792,
+   "count": 78
+  },
+  {
+   "name": "Street8Zone+01+04_halo",
+   "material": "halo",
+   "offset": 7033536,
+   "count": 12
+  },
+  {
+   "name": "Street8Zone+01+04_snowbank",
+   "material": "snowbank",
+   "offset": 7034112,
+   "count": 12
+  },
+  {
+   "name": "Street8Zone+01+04_solid",
+   "material": "solid",
+   "offset": 7034688,
+   "count": 7278
+  },
+  {
+   "name": "Street8Zone+01-02_glass",
+   "material": "glass",
+   "offset": 7384032,
+   "count": 132
+  },
+  {
+   "name": "Street8Zone+01-02_halo",
+   "material": "halo",
+   "offset": 7390368,
+   "count": 12
+  },
+  {
+   "name": "Street8Zone+01-02_print",
+   "material": "print",
+   "offset": 7390944,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone+01-02_snowbank",
+   "material": "snowbank",
+   "offset": 7391232,
+   "count": 60
+  },
+  {
+   "name": "Street8Zone+01-02_solid",
+   "material": "solid",
+   "offset": 7394112,
+   "count": 19380
+  },
+  {
+   "name": "Street8Zone+02+01_glass",
+   "material": "glass",
+   "offset": 8324352,
+   "count": 24
+  },
+  {
+   "name": "Street8Zone+02+01_halo",
+   "material": "halo",
+   "offset": 8325504,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone+02+01_snowbank",
+   "material": "snowbank",
+   "offset": 8325792,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone+02+01_solid",
+   "material": "solid",
+   "offset": 8326080,
+   "count": 4134
+  },
+  {
+   "name": "Street8Zone+02-02_glass",
+   "material": "glass",
+   "offset": 8524512,
+   "count": 228
+  },
+  {
+   "name": "Street8Zone+02-02_halo",
+   "material": "halo",
+   "offset": 8535456,
+   "count": 24
+  },
+  {
+   "name": "Street8Zone+02-02_snowbank",
+   "material": "snowbank",
+   "offset": 8536608,
+   "count": 12
+  },
+  {
+   "name": "Street8Zone+02-02_solid",
+   "material": "solid",
+   "offset": 8537184,
+   "count": 18996
+  },
+  {
+   "name": "Street8Zone+03+00_glass",
+   "material": "glass",
+   "offset": 9448992,
+   "count": 156
+  },
+  {
+   "name": "Street8Zone+03+00_halo",
+   "material": "halo",
+   "offset": 9456480,
+   "count": 24
+  },
+  {
+   "name": "Street8Zone+03+00_print",
+   "material": "print",
+   "offset": 9457632,
+   "count": 12
+  },
+  {
+   "name": "Street8Zone+03+00_snowbank",
+   "material": "snowbank",
+   "offset": 9458208,
+   "count": 36
+  },
+  {
+   "name": "Street8Zone+03+00_solid",
+   "material": "solid",
+   "offset": 9459936,
+   "count": 18888
+  },
+  {
+   "name": "Street8Zone+03+01_glass",
+   "material": "glass",
+   "offset": 10366560,
+   "count": 48
+  },
+  {
+   "name": "Street8Zone+03+01_halo",
+   "material": "halo",
+   "offset": 10368864,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone+03+01_snowbank",
+   "material": "snowbank",
+   "offset": 10369152,
+   "count": 18
+  },
+  {
+   "name": "Street8Zone+03+01_solid",
+   "material": "solid",
+   "offset": 10370016,
+   "count": 6726
+  },
+  {
+   "name": "Street8Zone+03-01_glass",
+   "material": "glass",
+   "offset": 10692864,
+   "count": 36
+  },
+  {
+   "name": "Street8Zone+03-01_halo",
+   "material": "halo",
+   "offset": 10694592,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone+03-01_snowbank",
+   "material": "snowbank",
+   "offset": 10694880,
+   "count": 12
+  },
+  {
+   "name": "Street8Zone+03-01_solid",
+   "material": "solid",
+   "offset": 10695456,
+   "count": 5778
+  },
+  {
+   "name": "Street8Zone+03-02_glass",
+   "material": "glass",
+   "offset": 10972800,
+   "count": 42
+  },
+  {
+   "name": "Street8Zone+03-02_snowbank",
+   "material": "snowbank",
+   "offset": 10974816,
+   "count": 12
+  },
+  {
+   "name": "Street8Zone+03-02_solid",
+   "material": "solid",
+   "offset": 10975392,
+   "count": 4482
+  },
+  {
+   "name": "Street8Zone-01+00_glass",
+   "material": "glass",
+   "offset": 11190528,
+   "count": 30
+  },
+  {
+   "name": "Street8Zone-01+00_halo",
+   "material": "halo",
+   "offset": 11191968,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone-01+00_snowbank",
+   "material": "snowbank",
+   "offset": 11192256,
+   "count": 12
+  },
+  {
+   "name": "Street8Zone-01+00_solid",
+   "material": "solid",
+   "offset": 11192832,
+   "count": 3888
+  },
+  {
+   "name": "Street8Zone-01+01_glass",
+   "material": "glass",
+   "offset": 11379456,
+   "count": 78
+  },
+  {
+   "name": "Street8Zone-01+01_halo",
+   "material": "halo",
+   "offset": 11383200,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone-01+01_print",
+   "material": "print",
+   "offset": 11383488,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone-01+01_snowbank",
+   "material": "snowbank",
+   "offset": 11383776,
+   "count": 12
+  },
+  {
+   "name": "Street8Zone-01+01_solid",
+   "material": "solid",
+   "offset": 11384352,
+   "count": 9795
+  },
+  {
+   "name": "Street8Zone-01+02_glass",
+   "material": "glass",
+   "offset": 11854512,
+   "count": 162
+  },
+  {
+   "name": "Street8Zone-01+02_halo",
+   "material": "halo",
+   "offset": 11862288,
+   "count": 18
+  },
+  {
+   "name": "Street8Zone-01+02_snowbank",
+   "material": "snowbank",
+   "offset": 11863152,
+   "count": 30
+  },
+  {
+   "name": "Street8Zone-01+02_solid",
+   "material": "solid",
+   "offset": 11864592,
+   "count": 17550
+  },
+  {
+   "name": "Street8Zone-01+03_glass",
+   "material": "glass",
+   "offset": 12706992,
+   "count": 96
+  },
+  {
+   "name": "Street8Zone-01+03_snowbank",
+   "material": "snowbank",
+   "offset": 12711600,
+   "count": 18
+  },
+  {
+   "name": "Street8Zone-01+03_solid",
+   "material": "solid",
+   "offset": 12712464,
+   "count": 12483
+  },
+  {
+   "name": "Street8Zone-01+04_glass",
+   "material": "glass",
+   "offset": 13311648,
+   "count": 72
+  },
+  {
+   "name": "Street8Zone-01+04_halo",
+   "material": "halo",
+   "offset": 13315104,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone-01+04_snowbank",
+   "material": "snowbank",
+   "offset": 13315392,
+   "count": 12
+  },
+  {
+   "name": "Street8Zone-01+04_solid",
+   "material": "solid",
+   "offset": 13315968,
+   "count": 5874
+  },
+  {
+   "name": "Street8Zone-01-01_glass",
+   "material": "glass",
+   "offset": 13597920,
+   "count": 60
+  },
+  {
+   "name": "Street8Zone-01-01_snowbank",
+   "material": "snowbank",
+   "offset": 13600800,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone-01-01_solid",
+   "material": "solid",
+   "offset": 13601088,
+   "count": 7950
+  },
+  {
+   "name": "Street8Zone-01-02_glass",
+   "material": "glass",
+   "offset": 13982688,
+   "count": 78
+  },
+  {
+   "name": "Street8Zone-01-02_halo",
+   "material": "halo",
+   "offset": 13986432,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone-01-02_snowbank",
+   "material": "snowbank",
+   "offset": 13986720,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone-01-02_solid",
+   "material": "solid",
+   "offset": 13987008,
+   "count": 6921
+  },
+  {
+   "name": "Street8Zone-02+01_glass",
+   "material": "glass",
+   "offset": 14319216,
+   "count": 18
+  },
+  {
+   "name": "Street8Zone-02+01_halo",
+   "material": "halo",
+   "offset": 14320080,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone-02+01_snowbank",
+   "material": "snowbank",
+   "offset": 14320368,
+   "count": 6
+  },
+  {
+   "name": "Street8Zone-02+01_solid",
+   "material": "solid",
+   "offset": 14320656,
+   "count": 3636
+  },
+  {
+   "name": "Street8Zone-02-01_glass",
+   "material": "glass",
+   "offset": 14495184,
+   "count": 54
+  },
+  {
+   "name": "Street8Zone-02-01_snowbank",
+   "material": "snowbank",
+   "offset": 14497776,
+   "count": 12
+  },
+  {
+   "name": "Street8Zone-02-01_solid",
+   "material": "solid",
+   "offset": 14498352,
+   "count": 6384
+  }
+ ],
+ "relocated": {
+  "District_0026_snowbank": [
+   "Street8Zone-02-01_snowbank"
+  ],
+  "District_0028_snowbank": [
+   "Street8Zone+01-02_snowbank",
+   "Street8Zone-01+00_snowbank",
+   "Street8Zone-01-01_snowbank",
+   "Street8Zone-01-02_snowbank"
+  ],
+  "District_0032_snowbank": [
+   "Street8Zone+01+00_snowbank",
+   "Street8Zone+03+00_snowbank",
+   "Street8Zone+03-01_snowbank"
+  ],
+  "District_0050_solid": [
+   "Street8Zone-01-01_solid"
+  ],
+  "District_0051_print": [
+   "Street8Zone+01-02_print"
+  ],
+  "District_0057_print": [
+   "Street8Zone+03+00_print"
+  ],
+  "District_0066_halo": [
+   "Street8Zone+01+00_halo",
+   "Street8Zone+02-02_halo",
+   "Street8Zone+03+00_halo",
+   "Street8Zone+03-01_halo"
+  ],
+  "District_0075_halo": [
+   "Street8Zone+01-02_halo",
+   "Street8Zone-01+00_halo",
+   "Street8Zone-01-02_halo",
+   "Street8Zone-02+01_halo"
+  ],
+  "District_0104_solid": [
+   "Street8Zone-01-02_solid"
+  ],
+  "District_0108_snowbank": [
+   "Street8Zone+01+02_snowbank",
+   "Street8Zone+01+03_snowbank",
+   "Street8Zone-01+01_snowbank",
+   "Street8Zone-01+02_snowbank",
+   "Street8Zone-01+03_snowbank"
+  ],
+  "District_0109_solid": [
+   "Street8Zone+01+02_solid"
+  ],
+  "District_0110_print": [
+   "Street8Zone-01+01_print"
+  ],
+  "District_0111_glass": [
+   "Street8Zone+01+02_glass"
+  ],
+  "District_0112_halo": [
+   "Street8Zone+01+02_halo",
+   "Street8Zone+01+03_halo",
+   "Street8Zone-01+01_halo",
+   "Street8Zone-01+02_halo"
+  ],
+  "District_0115_snowbank": [
+   "Street8Zone-02+01_snowbank"
+  ],
+  "District_0132_snowbank": [
+   "Street8FacadeNorth-02+04_snowbank",
+   "Street8FacadeNorth-03+04_snowbank"
+  ],
+  "District_0140_solid": [
+   "Street8Zone-01+02_solid"
+  ],
+  "District_0142_glass": [
+   "Street8Zone-01+02_glass"
+  ],
+  "District_0147_solid": [
+   "Street8Zone-01+03_solid"
+  ],
+  "District_0155_snowbank": [
+   "Street8Zone+02-02_snowbank",
+   "Street8Zone+03-02_snowbank"
+  ],
+  "District_0158_solid": [
+   "Street8Zone+03-02_solid"
+  ],
+  "District_0167_solid": [
+   "Street8Zone-02+01_solid"
+  ],
+  "District_0174_solid": [
+   "Street8Zone+01+00_solid"
+  ],
+  "District_0176_glass": [
+   "Street8Zone+01+00_glass"
+  ],
+  "District_0181_solid": [
+   "Street8Zone+01-02_solid"
+  ],
+  "District_0183_glass": [
+   "Street8Zone+01-02_glass"
+  ],
+  "District_0199_snowbank": [
+   "Street8FacadeNorth-01+03_snowbank",
+   "Street8Zone-01+04_snowbank",
+   "Street8FacadeNorth-01+04_snowbank"
+  ],
+  "District_0200_solid": [
+   "Street8Zone-01+04_solid"
+  ],
+  "District_0203_snowbank": [
+   "Street8Zone+01+01_snowbank",
+   "Street8Zone+02+01_snowbank",
+   "Street8Zone+03+01_snowbank"
+  ],
+  "District_0204_solid": [
+   "Street8Zone+01+01_solid"
+  ],
+  "District_0206_glass": [
+   "Street8Zone+01+01_glass",
+   "Street8Zone+02+01_glass"
+  ],
+  "District_0207_halo": [
+   "Street8Zone+01+01_halo",
+   "Street8Zone+02+01_halo",
+   "Street8Zone+03+01_halo"
+  ],
+  "District_0217_solid": [
+   "Street8Zone-02-01_solid"
+  ],
+  "District_0249_glass": [
+   "Street8Zone-01-01_glass"
+  ],
+  "District_0252_solid": [
+   "Street8Zone+02-02_solid"
+  ],
+  "District_0254_glass": [
+   "Street8Zone+02-02_glass"
+  ],
+  "District_0265_solid": [
+   "Street8Zone+03+00_solid"
+  ],
+  "District_0267_glass": [
+   "Street8Zone+03+00_glass"
+  ],
+  "District_0273_glass": [
+   "Street8Zone-01-02_glass",
+   "Street8Zone-02-01_glass"
+  ],
+  "District_0278_solid": [
+   "Street8Zone+02+01_solid"
+  ],
+  "District_0292_solid": [
+   "Street8Zone+03+01_solid"
+  ],
+  "District_0294_glass": [
+   "Street8Zone+03+01_glass"
+  ],
+  "District_0300_print": [
+   "Street8FacadeNorth+01+04_print",
+   "Street8FacadeNorth-01+04_print"
+  ],
+  "District_0342_snowbank": [
+   "Street8Zone+01+04_snowbank",
+   "Street8FacadeNorth+01+03_snowbank",
+   "Street8FacadeNorth+01+04_snowbank"
+  ],
+  "District_0343_solid": [
+   "Street8Zone+01+04_solid"
+  ],
+  "District_0345_glass": [
+   "Street8Zone+01+04_glass",
+   "Street8FacadeNorth+01+03_glass",
+   "Street8FacadeNorth+01+04_glass"
+  ],
+  "District_0346_halo": [
+   "Street8FacadeNorth-01+03_halo",
+   "Street8Zone+01+04_halo",
+   "Street8Zone-01+04_halo"
+  ],
+  "District_0355_solid": [
+   "Street8Zone+03-01_solid"
+  ],
+  "District_0359_glass": [
+   "Street8Zone+03-02_glass",
+   "Street8Zone+03-01_glass"
+  ],
+  "District_0367_solid": [
+   "Street8Zone-01+00_solid"
+  ],
+  "District_0372_glass": [
+   "Street8Zone-01+00_glass"
+  ],
+  "District_0386_solid": [
+   "Street8Zone-01+01_solid"
+  ],
+  "District_0388_glass": [
+   "Street8Zone-01+01_glass",
+   "Street8Zone-02+01_glass"
+  ],
+  "District_0426_solid": [
+   "Street8Zone+01+03_solid"
+  ],
+  "District_0428_glass": [
+   "Street8Zone+01+03_glass"
+  ],
+  "District_0460_solid": [
+   "Street8FacadeNorth-01+03_solid"
+  ],
+  "District_0465_solid": [
+   "Street8FacadeNorth-03+04_solid"
+  ],
+  "District_0472_solid": [
+   "Street8FacadeNorth+01+03_solid"
+  ],
+  "District_0477_glass": [
+   "Street8FacadeNorth-01+03_glass",
+   "Street8Zone-01+03_glass",
+   "Street8Zone-01+04_glass"
+  ],
+  "District_0483_solid": [
+   "Street8FacadeNorth-02+04_solid"
+  ],
+  "District_0485_glass": [
+   "Street8FacadeNorth-02+04_glass",
+   "Street8FacadeNorth-01+04_glass"
+  ],
+  "District_0492_solid": [
+   "Street8FacadeNorth+01+04_solid"
+  ],
+  "District_0494_glass": [
+   "Street8FacadeNorth-03+04_glass"
+  ],
+  "District_0509_snowbank": [
+   "Street8FacadeNorth-02+05_snowbank",
+   "Street8FacadeNorth-03+05_snowbank"
+  ],
+  "District_0510_solid": [
+   "Street8FacadeNorth-03+05_solid"
+  ],
+  "District_0534_solid": [
+   "Street8FacadeNorth-02+05_solid"
+  ],
+  "District_0536_glass": [
+   "Street8FacadeNorth-02+05_glass"
+  ],
+  "District_0594_glass": [
+   "Street8FacadeNorth-03+05_glass"
+  ],
+  "District_0605_solid": [
+   "Street8FacadeNorth-01+04_solid"
+  ]
+ },
+ "streets": [
+  {
+   "spans": {
+    "Street8Zone-01-02_solid": [
+     0,
+     6921
+    ],
+    "Street8Zone-01-02_glass": [
+     0,
+     78
+    ],
+    "Street8Zone-01-02_halo": [
+     0,
+     6
+    ],
+    "Street8Zone-01-02_snowbank": [
+     0,
+     6
+    ],
+    "Street8WestS_front": [
+     0,
+     492
+    ]
+   },
+   "building": 104,
+   "edge": 2,
+   "district": "west",
+   "style": "plinth",
+   "group": "WestS",
+   "center": [
+    -14.4365,
+    -33.547
+   ],
+   "angle": 1.5011973858896368,
+   "a": [
+    -15.06,
+    -42.491
+   ],
+   "b": [
+    -13.813,
+    -24.602999999999998
+   ],
+   "height": 10.6,
+   "width": 17.931412465280026,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -4.52705,
+     "width": 8.87731,
+     "status": "display",
+     "use": "hobby",
+     "depth": 0.86,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 4.43866,
+     "width": 9.0541,
+     "status": "display",
+     "use": "other",
+     "depth": 0.86,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestS_front": [
+     492,
+     696
+    ],
+    "Street8Zone-02-01_solid": [
+     0,
+     5514
+    ],
+    "Street8Zone-02-01_glass": [
+     0,
+     54
+    ],
+    "Street8Zone-02-01_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 113,
+   "edge": 2,
+   "district": "west",
+   "style": "arcade",
+   "group": "WestS",
+   "center": [
+    -15.328,
+    -19.0295
+   ],
+   "angle": 1.472585399218719,
+   "a": [
+    -15.665999999999999,
+    -22.46
+   ],
+   "b": [
+    -14.99,
+    -15.598999999999998
+   ],
+   "height": 48.7,
+   "width": 6.894222001067271,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 6.89422,
+     "status": "display",
+     "use": "game",
+     "depth": 1.92,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "upper",
+     "floor": 6,
+     "use": "food",
+     "x": 0.0,
+     "width": 6.89422,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestS_front": [
+     696,
+     708
+    ],
+    "Street8Zone-02-01_solid": [
+     5514,
+     6384
+    ],
+    "Street8Zone-02-01_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 113,
+   "edge": 4,
+   "district": "west",
+   "style": "return",
+   "group": "WestS",
+   "center": [
+    -15.986,
+    -14.129999999999999
+   ],
+   "angle": 1.4725839132627012,
+   "a": [
+    -16.12,
+    -15.49
+   ],
+   "b": [
+    -15.852,
+    -12.769999999999998
+   ],
+   "height": 48.7,
+   "width": 2.733171052093155,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 2.73317,
+     "status": "return",
+     "use": "game"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestS_front": [
+     708,
+     954
+    ],
+    "Street8Zone-01-01_solid": [
+     0,
+     7950
+    ],
+    "Street8Zone-01-01_glass": [
+     0,
+     60
+    ],
+    "Street8Zone-01-01_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 92,
+   "edge": 2,
+   "district": "west",
+   "style": "arcade",
+   "group": "WestS",
+   "center": [
+    -11.623,
+    -0.9939999999999998
+   ],
+   "angle": 1.4932102392580686,
+   "a": [
+    -12.229,
+    -8.789
+   ],
+   "b": [
+    -11.017,
+    6.801
+   ],
+   "height": 9.4,
+   "width": 15.637040768636501,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 15.63704,
+     "status": "display",
+     "use": "game",
+     "depth": 1.68,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestS_front": [
+     954,
+     1134
+    ],
+    "Street8Zone-01+00_solid": [
+     0,
+     2892
+    ],
+    "Street8Zone-01+00_glass": [
+     0,
+     30
+    ],
+    "Street8Zone-01+00_halo": [
+     0,
+     6
+    ],
+    "Street8Zone-01+00_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 173,
+   "edge": 3,
+   "district": "west",
+   "style": "slim",
+   "group": "WestS",
+   "center": [
+    -13.122,
+    10.5985
+   ],
+   "angle": 1.4615739318049075,
+   "a": [
+    -13.445,
+    7.652999999999999
+   ],
+   "b": [
+    -12.799,
+    13.544
+   ],
+   "height": 34.2,
+   "width": 5.9263139471344255,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 5.92631,
+     "status": "display",
+     "use": "hobby",
+     "depth": 0.79,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "electronics",
+     "x": 0.0,
+     "width": 5.92631,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestS_front": [
+     1134,
+     1158
+    ],
+    "Street8Zone-01+00_solid": [
+     2892,
+     3888
+    ],
+    "Street8Zone-01+00_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 173,
+   "edge": 0,
+   "district": "west",
+   "style": "corner",
+   "group": "WestS",
+   "center": [
+    -18.589,
+    14.1765
+   ],
+   "angle": 3.0327840343770633,
+   "a": [
+    -12.798999999999998,
+    13.544000000000002
+   ],
+   "b": [
+    -24.378999999999998,
+    14.809
+   ],
+   "height": 34.2,
+   "width": 11.648889432044585,
+   "portal": [
+    -4.9,
+    4.9
+   ],
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -5.36222,
+     "width": 0.92444,
+     "status": "service",
+     "use": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 9.8,
+     "status": "preserved",
+     "use": "other"
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 5.36222,
+     "width": 0.92444,
+     "status": "service",
+     "use": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone-01+01_solid": [
+     0,
+     6915
+    ],
+    "Street8Zone-01+01_glass": [
+     0,
+     54
+    ],
+    "Street8Zone-01+01_halo": [
+     0,
+     6
+    ],
+    "Street8Zone-01+01_snowbank": [
+     0,
+     6
+    ],
+    "Street8WestN_front": [
+     0,
+     270
+    ]
+   },
+   "building": 183,
+   "edge": 2,
+   "district": "west",
+   "style": "arcade",
+   "group": "WestN",
+   "center": [
+    -18.439500000000002,
+    39.8795
+   ],
+   "angle": -0.0719926026648766,
+   "a": [
+    -24.922000000000004,
+    40.347
+   ],
+   "b": [
+    -11.957000000000003,
+    39.412
+   ],
+   "height": 27.0,
+   "width": 12.998671085922592,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 12.99867,
+     "status": "display",
+     "use": "game",
+     "depth": 1.61,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone-01+01_solid": [
+     6915,
+     9795
+    ],
+    "Street8Zone-01+01_glass": [
+     54,
+     78
+    ],
+    "Street8Zone-01+01_snowbank": [
+     6,
+     12
+    ],
+    "Street8WestN_front": [
+     270,
+     414
+    ],
+    "Street8Zone-01+01_print": [
+     0,
+     6
+    ]
+   },
+   "building": 183,
+   "edge": 3,
+   "district": "west",
+   "style": "junction",
+   "group": "WestN",
+   "center": [
+    -11.3955,
+    46.42
+   ],
+   "angle": 1.4908444057713643,
+   "a": [
+    -11.957,
+    39.412000000000006
+   ],
+   "b": [
+    -10.834,
+    53.428
+   ],
+   "height": 27.0,
+   "width": 14.060916933116415,
+   "portal": [
+    -4.9,
+    4.9
+   ],
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -5.96523,
+     "width": 2.13046,
+     "status": "service",
+     "use": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 9.8,
+     "status": "preserved",
+     "use": "electronics"
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 5.96523,
+     "width": 2.13046,
+     "status": "shutter",
+     "use": null,
+     "depth": 1.17,
+     "piers": [
+      0,
+      0
+     ]
+    },
+    {
+     "level": "upper",
+     "floor": 5,
+     "use": "hobby",
+     "x": 0.0,
+     "width": 14.06092,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestN_front": [
+     414,
+     588
+    ],
+    "Street8Zone-01+02_solid": [
+     0,
+     2640
+    ],
+    "Street8Zone-01+02_glass": [
+     0,
+     30
+    ],
+    "Street8Zone-01+02_halo": [
+     0,
+     6
+    ],
+    "Street8Zone-01+02_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 45,
+   "edge": 2,
+   "district": "west",
+   "style": "upper",
+   "group": "WestN",
+   "center": [
+    -10.605,
+    55.9305
+   ],
+   "angle": 1.519045299492089,
+   "a": [
+    -10.721,
+    53.691
+   ],
+   "b": [
+    -10.489,
+    58.17
+   ],
+   "height": 14.3,
+   "width": 4.485004459306589,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 4.485,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "upper",
+     "floor": 3,
+     "use": "food",
+     "x": 0.0,
+     "width": 4.485,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestN_front": [
+     588,
+     894
+    ],
+    "Street8Zone-01+02_solid": [
+     2640,
+     9720
+    ],
+    "Street8Zone-01+02_glass": [
+     30,
+     90
+    ],
+    "Street8Zone-01+02_halo": [
+     6,
+     12
+    ],
+    "Street8Zone-01+02_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 214,
+   "edge": 3,
+   "district": "west",
+   "style": "plinth",
+   "group": "WestN",
+   "center": [
+    -7.0415,
+    67.283
+   ],
+   "angle": 1.5184985901742085,
+   "a": [
+    -7.469999999999999,
+    59.09700000000001
+   ],
+   "b": [
+    -6.613000000000001,
+    75.469
+   ],
+   "height": 8.2,
+   "width": 16.394414689155564,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -3.90058,
+     "width": 8.59325,
+     "status": "display",
+     "use": "hobby",
+     "depth": 1.18,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 4.29662,
+     "width": 7.80117,
+     "status": "display",
+     "use": "food",
+     "depth": 1.18,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestN_front": [
+     894,
+     1062
+    ],
+    "Street8Zone-01+02_solid": [
+     9720,
+     12972
+    ],
+    "Street8Zone-01+02_glass": [
+     90,
+     114
+    ],
+    "Street8Zone-01+02_snowbank": [
+     12,
+     24
+    ]
+   },
+   "building": 234,
+   "edge": 2,
+   "district": "west",
+   "style": "rear",
+   "group": "WestN",
+   "center": [
+    -10.6235,
+    67.584
+   ],
+   "angle": 1.4919096968807304,
+   "a": [
+    -11.288,
+    59.178000000000004
+   ],
+   "b": [
+    -9.959,
+    75.99000000000001
+   ],
+   "height": 31.1,
+   "width": 16.8644473671686,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 16.86445,
+     "status": "service",
+     "use": null
+    },
+    {
+     "level": "upper",
+     "floor": 4,
+     "use": "hobby",
+     "x": 0.0,
+     "width": 16.86445,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 7,
+     "use": "food",
+     "x": 0.0,
+     "width": 16.86445,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestN_front": [
+     1062,
+     1284
+    ],
+    "Street8Zone-01+02_solid": [
+     12972,
+     17550
+    ],
+    "Street8Zone-01+02_glass": [
+     114,
+     162
+    ],
+    "Street8Zone-01+02_halo": [
+     12,
+     18
+    ],
+    "Street8Zone-01+02_snowbank": [
+     24,
+     30
+    ]
+   },
+   "building": 19,
+   "edge": 2,
+   "district": "west",
+   "style": "plinth",
+   "group": "WestN",
+   "center": [
+    -6.054,
+    82.819
+   ],
+   "angle": 1.5095757056282235,
+   "a": [
+    -6.484,
+    75.804
+   ],
+   "b": [
+    -5.6240000000000006,
+    89.834
+   ],
+   "height": 6.2,
+   "width": 14.056333092239955,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -3.48998,
+     "width": 7.07638,
+     "status": "display",
+     "use": "hobby",
+     "depth": 0.84,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 3.53819,
+     "width": 6.97996,
+     "status": "display",
+     "use": "food",
+     "depth": 0.84,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestN_front": [
+     1284,
+     1566
+    ],
+    "Street8Zone-01+03_solid": [
+     0,
+     7866
+    ],
+    "Street8Zone-01+03_glass": [
+     0,
+     60
+    ],
+    "Street8Zone-01+03_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 186,
+   "edge": 1,
+   "district": "west",
+   "style": "arcade",
+   "group": "WestN",
+   "center": [
+    -7.4544999999999995,
+    100.7735
+   ],
+   "angle": 1.5264559545853646,
+   "a": [
+    -7.632,
+    96.773
+   ],
+   "b": [
+    -7.276999999999999,
+    104.774
+   ],
+   "height": 28.4,
+   "width": 8.008871705802264,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 8.00887,
+     "status": "display",
+     "use": "game",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestN_front": [
+     1566,
+     1578
+    ],
+    "Street8Zone-01+03_solid": [
+     7866,
+     9060
+    ],
+    "Street8Zone-01+03_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 186,
+   "edge": 0,
+   "district": "west",
+   "style": "return",
+   "group": "WestN",
+   "center": [
+    -11.692,
+    96.9505
+   ],
+   "angle": -0.0436913892008595,
+   "a": [
+    -15.752,
+    97.128
+   ],
+   "b": [
+    -7.632,
+    96.77300000000001
+   ],
+   "height": 28.4,
+   "width": 8.127756455504803,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 8.12776,
+     "status": "return",
+     "use": "game"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestN_front": [
+     1578,
+     1710
+    ],
+    "Street8Zone-02+01_solid": [
+     0,
+     3636
+    ],
+    "Street8Zone-02+01_glass": [
+     0,
+     18
+    ],
+    "Street8Zone-02+01_halo": [
+     0,
+     6
+    ],
+    "Street8Zone-02+01_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 43,
+   "edge": 0,
+   "district": "west",
+   "style": "passage",
+   "group": "WestN",
+   "center": [
+    -33.325,
+    41.397999999999996
+   ],
+   "angle": -0.09502544177987424,
+   "a": [
+    -40.365,
+    42.069
+   ],
+   "b": [
+    -26.285000000000004,
+    40.72699999999999
+   ],
+   "height": 21.1,
+   "width": 14.143810094878964,
+   "portal": [
+    -4.9,
+    4.9
+   ],
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -5.98595,
+     "width": 2.17191,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 9.8,
+     "status": "preserved",
+     "use": "maid"
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 5.98595,
+     "width": 2.17191,
+     "status": "display",
+     "use": "electronics",
+     "depth": 1.68,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "upper",
+     "floor": 4,
+     "use": "electronics",
+     "x": 0.0,
+     "width": 14.14381,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone-01+03_solid": [
+     9060,
+     12483
+    ],
+    "Street8Zone-01+03_glass": [
+     60,
+     96
+    ],
+    "Street8Zone-01+03_snowbank": [
+     12,
+     18
+    ],
+    "Street8WestCross_front": [
+     0,
+     156
+    ]
+   },
+   "building": 21,
+   "edge": 1,
+   "district": "west",
+   "style": "slim",
+   "group": "WestCross",
+   "center": [
+    -6.855,
+    109.23349999999999
+   ],
+   "angle": 1.5028992423682834,
+   "a": [
+    -7.108,
+    105.513
+   ],
+   "b": [
+    -6.602000000000001,
+    112.95399999999998
+   ],
+   "height": 33.2,
+   "width": 7.458184564624277,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 7.45818,
+     "status": "display",
+     "use": "other",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": true,
+     "to": "other"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestCross_front": [
+     156,
+     168
+    ],
+    "Street8Zone-01+04_solid": [
+     0,
+     852
+    ],
+    "Street8Zone-01+04_glass": [
+     0,
+     6
+    ],
+    "Street8Zone-01+04_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 120,
+   "edge": 1,
+   "district": "west",
+   "style": "lobby",
+   "group": "WestCross",
+   "center": [
+    -6.121499999999999,
+    114.46600000000001
+   ],
+   "angle": 1.4883161425708673,
+   "a": [
+    -6.224999999999999,
+    113.214
+   ],
+   "b": [
+    -6.018,
+    115.71800000000002
+   ],
+   "height": 24.8,
+   "width": 2.5125415419451325,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 2.51254,
+     "status": "stairs",
+     "use": "hobby",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestCross_front": [
+     168,
+     504
+    ],
+    "Street8Zone-01+04_solid": [
+     852,
+     5874
+    ],
+    "Street8Zone-01+04_glass": [
+     6,
+     72
+    ],
+    "Street8Zone-01+04_snowbank": [
+     6,
+     12
+    ],
+    "Street8Zone-01+04_halo": [
+     0,
+     6
+    ]
+   },
+   "building": 240,
+   "edge": 3,
+   "district": "west",
+   "style": "upper",
+   "group": "WestCross",
+   "center": [
+    -5.649,
+    120.137
+   ],
+   "angle": 1.5244541335006145,
+   "a": [
+    -5.839,
+    116.04
+   ],
+   "b": [
+    -5.459,
+    124.234
+   ],
+   "height": 26.8,
+   "width": 8.202806592868066,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 8.20281,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": true,
+     "to": "food"
+    },
+    {
+     "level": "upper",
+     "floor": 7,
+     "use": "food",
+     "x": 0.0,
+     "width": 8.20281,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestCross_front": [
+     504,
+     528
+    ],
+    "Street8FacadeNorth-01+03_solid": [
+     0,
+     1884
+    ],
+    "Street8FacadeNorth-01+03_glass": [
+     0,
+     12
+    ],
+    "Street8FacadeNorth-01+03_halo": [
+     0,
+     6
+    ],
+    "Street8FacadeNorth-01+03_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 26,
+   "edge": 3,
+   "district": "west",
+   "style": "lane",
+   "group": "WestCross",
+   "center": [
+    -5.241,
+    126.892
+   ],
+   "angle": 1.5065779667931936,
+   "a": [
+    -5.35,
+    125.197
+   ],
+   "b": [
+    -5.132,
+    128.587
+   ],
+   "height": 6.6,
+   "width": 3.3970022078297077,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 3.397,
+     "status": "display",
+     "use": "food",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestCross_front": [
+     528,
+     762
+    ],
+    "Street8FacadeNorth-01+03_solid": [
+     1884,
+     5586
+    ],
+    "Street8FacadeNorth-01+03_glass": [
+     12,
+     54
+    ],
+    "Street8FacadeNorth-01+03_halo": [
+     6,
+     12
+    ],
+    "Street8FacadeNorth-01+03_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 136,
+   "edge": 4,
+   "district": "west",
+   "style": "corner",
+   "group": "WestCross",
+   "center": [
+    -4.7455,
+    133.0075
+   ],
+   "angle": 1.501367939672224,
+   "a": [
+    -5.023,
+    129.017
+   ],
+   "b": [
+    -4.468,
+    136.998
+   ],
+   "height": 10.232,
+   "width": 8.000274120303624,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 8.00027,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8WestCross_front": [
+     762,
+     774
+    ],
+    "Street8FacadeNorth-01+03_solid": [
+     5586,
+     6132
+    ],
+    "Street8FacadeNorth-01+03_snowbank": [
+     12,
+     18
+    ]
+   },
+   "building": 136,
+   "edge": 0,
+   "district": "west",
+   "style": "return",
+   "group": "WestCross",
+   "center": [
+    -6.7345,
+    139.732
+   ],
+   "angle": 2.2629748047141476,
+   "a": [
+    -4.468,
+    136.998
+   ],
+   "b": [
+    -9.001,
+    142.466
+   ],
+   "height": 10.232,
+   "width": 7.102613110679772,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 7.10261,
+     "status": "return",
+     "use": "hobby"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01-02_solid": [
+     0,
+     4026
+    ],
+    "Street8Zone+01-02_glass": [
+     0,
+     30
+    ],
+    "Street8Zone+01-02_snowbank": [
+     0,
+     6
+    ],
+    "Street8EastS_front": [
+     0,
+     174
+    ]
+   },
+   "building": 208,
+   "edge": 3,
+   "district": "east",
+   "style": "upper",
+   "group": "EastS",
+   "center": [
+    20.538,
+    -40.653499999999994
+   ],
+   "angle": -1.582788500458714,
+   "a": [
+    20.581,
+    -37.068
+   ],
+   "b": [
+    20.495,
+    -44.23899999999999
+   ],
+   "height": 41.6,
+   "width": 7.171515669647525,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -0.0,
+     "width": 7.17152,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": true,
+     "to": "food"
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "food",
+     "x": 0.0,
+     "width": 7.17152,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01-02_solid": [
+     4026,
+     5232
+    ],
+    "Street8Zone+01-02_snowbank": [
+     6,
+     24
+    ],
+    "Street8EastS_front": [
+     174,
+     204
+    ],
+    "Street8Zone+01-02_print": [
+     0,
+     6
+    ]
+   },
+   "building": 191,
+   "edge": 4,
+   "district": "east",
+   "style": "slim",
+   "group": "EastS",
+   "center": [
+    20.9645,
+    -29.387999999999998
+   ],
+   "angle": -1.6263036624915401,
+   "a": [
+    21.313,
+    -23.116
+   ],
+   "b": [
+    20.616000000000003,
+    -35.66
+   ],
+   "height": 37.4,
+   "width": 12.563349274775414,
+   "portal": [
+    -4.9,
+    4.9
+   ],
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -5.59084,
+     "width": 1.38167,
+     "status": "service",
+     "use": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 9.8,
+     "status": "preserved",
+     "use": "maid"
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 5.59084,
+     "width": 1.38167,
+     "status": "service",
+     "use": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01-02_solid": [
+     5232,
+     5952
+    ],
+    "Street8Zone+01-02_snowbank": [
+     24,
+     36
+    ],
+    "Street8EastS_front": [
+     204,
+     222
+    ]
+   },
+   "building": 191,
+   "edge": 3,
+   "district": "east",
+   "style": "return",
+   "group": "EastS",
+   "center": [
+    22.924,
+    -21.847
+   ],
+   "angle": -2.4743909790727745,
+   "a": [
+    24.535,
+    -20.578000000000003
+   ],
+   "b": [
+    21.313,
+    -23.116
+   ],
+   "height": 37.4,
+   "width": 4.101551901414879,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 4.10155,
+     "status": "return",
+     "use": "maid"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastS_front": [
+     222,
+     426
+    ],
+    "Street8Zone+01+00_solid": [
+     0,
+     4302
+    ],
+    "Street8Zone+01+00_glass": [
+     0,
+     42
+    ],
+    "Street8Zone+01+00_halo": [
+     0,
+     6
+    ],
+    "Street8Zone+01+00_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 46,
+   "edge": 1,
+   "district": "east",
+   "style": "phone",
+   "group": "EastS",
+   "center": [
+    23.759500000000003,
+    3.7615000000000003
+   ],
+   "angle": -1.5792475623281201,
+   "a": [
+    23.792000000000005,
+    7.607
+   ],
+   "b": [
+    23.727,
+    -0.08399999999999963
+   ],
+   "height": 34.1,
+   "width": 7.691274666789634,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 7.69127,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.17,
+     "piers": [
+      0.35,
+      0
+     ],
+     "stair": true,
+     "to": "maid"
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "maid",
+     "x": 0.0,
+     "width": 7.69127,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 3,
+     "use": "maid",
+     "x": 0.0,
+     "width": 7.69127,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastS_front": [
+     426,
+     438
+    ],
+    "Street8Zone+01+00_solid": [
+     4302,
+     5028
+    ],
+    "Street8Zone+01+00_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 46,
+   "edge": 2,
+   "district": "east",
+   "style": "return",
+   "group": "EastS",
+   "center": [
+    24.603,
+    -1.5185
+   ],
+   "angle": -1.0225712608532882,
+   "a": [
+    23.727,
+    -0.08400000000000007
+   ],
+   "b": [
+    25.479000000000003,
+    -2.953
+   ],
+   "height": 34.1,
+   "width": 3.3616461741236234,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 3.36165,
+     "status": "return",
+     "use": "electronics"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastS_front": [
+     438,
+     552
+    ],
+    "Street8Zone+01+00_solid": [
+     5028,
+     7704
+    ],
+    "Street8Zone+01+00_glass": [
+     42,
+     66
+    ],
+    "Street8Zone+01+00_halo": [
+     6,
+     12
+    ],
+    "Street8Zone+01+00_snowbank": [
+     12,
+     18
+    ]
+   },
+   "building": 96,
+   "edge": 0,
+   "district": "east",
+   "style": "phone",
+   "group": "EastS",
+   "center": [
+    24.124499999999998,
+    11.283
+   ],
+   "angle": -1.666896856722062,
+   "a": [
+    24.367999999999995,
+    13.809
+   ],
+   "b": [
+    23.881,
+    8.757
+   ],
+   "height": 23.0,
+   "width": 5.0754185049116884,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 5.07542,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastS_front": [
+     552,
+     600
+    ],
+    "Street8Zone+01+00_solid": [
+     7704,
+     9306
+    ],
+    "Street8Zone+01+00_glass": [
+     66,
+     78
+    ],
+    "Street8Zone+01+00_snowbank": [
+     18,
+     24
+    ]
+   },
+   "building": 222,
+   "edge": 1,
+   "district": "east",
+   "style": "under",
+   "group": "EastS",
+   "center": [
+    24.522,
+    15.843
+   ],
+   "angle": -1.5606379460741644,
+   "a": [
+    24.505999999999997,
+    17.418
+   ],
+   "b": [
+    24.538,
+    14.268
+   ],
+   "height": 7.4,
+   "width": 3.150162535489239,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 3.15016,
+     "status": "display",
+     "use": "electronics",
+     "depth": 1.15,
+     "piers": [
+      0.35,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01+01_solid": [
+     0,
+     2088
+    ],
+    "Street8Zone+01+01_glass": [
+     0,
+     18
+    ],
+    "Street8Zone+01+01_halo": [
+     0,
+     6
+    ],
+    "Street8Zone+01+01_snowbank": [
+     0,
+     6
+    ],
+    "Street8EastN_front": [
+     0,
+     90
+    ]
+   },
+   "building": 65,
+   "edge": 3,
+   "district": "east",
+   "style": "under",
+   "group": "EastN",
+   "center": [
+    25.5975,
+    30.4045
+   ],
+   "angle": -1.6672312146729111,
+   "a": [
+    25.836,
+    32.87
+   ],
+   "b": [
+    25.359,
+    27.939
+   ],
+   "height": 12.3,
+   "width": 4.954017561535281,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 4.95402,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01+01_solid": [
+     2088,
+     2838
+    ],
+    "Street8Zone+01+01_snowbank": [
+     6,
+     12
+    ],
+    "Street8EastN_front": [
+     90,
+     102
+    ]
+   },
+   "building": 169,
+   "edge": 4,
+   "district": "east",
+   "style": "return",
+   "group": "EastN",
+   "center": [
+    28.345,
+    50.3985
+   ],
+   "angle": -0.8158021951358131,
+   "a": [
+    27.014,
+    51.813
+   ],
+   "b": [
+    29.676,
+    48.983999999999995
+   ],
+   "height": 41.5,
+   "width": 3.884518631696854,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 3.88452,
+     "status": "return",
+     "use": "game"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01+01_solid": [
+     2838,
+     6912
+    ],
+    "Street8Zone+01+01_glass": [
+     18,
+     42
+    ],
+    "Street8Zone+01+01_snowbank": [
+     12,
+     18
+    ],
+    "Street8EastN_front": [
+     102,
+     210
+    ]
+   },
+   "building": 169,
+   "edge": 3,
+   "district": "east",
+   "style": "arcade",
+   "group": "EastN",
+   "center": [
+    27.1925,
+    54.227500000000006
+   ],
+   "angle": -1.6445904336011241,
+   "a": [
+    27.371,
+    56.64200000000001
+   ],
+   "b": [
+    27.014,
+    51.813
+   ],
+   "height": 41.5,
+   "width": 4.842178228855275,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 4.84218,
+     "status": "display",
+     "use": "game",
+     "depth": 1.96,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01+01_solid": [
+     6912,
+     10314
+    ],
+    "Street8Zone+01+01_glass": [
+     42,
+     66
+    ],
+    "Street8Zone+01+01_snowbank": [
+     18,
+     24
+    ],
+    "Street8EastN_front": [
+     210,
+     378
+    ]
+   },
+   "building": 169,
+   "edge": 5,
+   "district": "east",
+   "style": "junction",
+   "group": "EastN",
+   "center": [
+    36.390499999999996,
+    48.4885
+   ],
+   "angle": -0.07366199516231953,
+   "a": [
+    29.675999999999995,
+    48.984
+   ],
+   "b": [
+    43.105,
+    47.993
+   ],
+   "height": 41.5,
+   "width": 13.465516031701123,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -3.5234,
+     "width": 6.41872,
+     "status": "return",
+     "use": "game"
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 3.20936,
+     "width": 7.04679,
+     "status": "display",
+     "use": "other",
+     "depth": 1.96,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastN_front": [
+     378,
+     552
+    ],
+    "Street8Zone+01+02_solid": [
+     0,
+     3693
+    ],
+    "Street8Zone+01+02_glass": [
+     0,
+     36
+    ],
+    "Street8Zone+01+02_halo": [
+     0,
+     6
+    ],
+    "Street8Zone+01+02_snowbank": [
+     0,
+     12
+    ]
+   },
+   "building": 99,
+   "edge": 5,
+   "district": "east",
+   "style": "slim",
+   "group": "EastN",
+   "center": [
+    27.2125,
+    61.7125
+   ],
+   "angle": -1.645077417790448,
+   "a": [
+    27.505,
+    65.643
+   ],
+   "b": [
+    26.919999999999998,
+    57.782
+   ],
+   "height": 37.2,
+   "width": 7.882737214952688,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 7.88274,
+     "status": "display",
+     "use": "other",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": true,
+     "to": "food"
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "food",
+     "x": 0.0,
+     "width": 7.88274,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastN_front": [
+     552,
+     624
+    ],
+    "Street8Zone+01+02_solid": [
+     3693,
+     7164
+    ],
+    "Street8Zone+01+02_glass": [
+     36,
+     66
+    ],
+    "Street8Zone+01+02_halo": [
+     6,
+     12
+    ],
+    "Street8Zone+01+02_snowbank": [
+     12,
+     18
+    ]
+   },
+   "building": 60,
+   "edge": 2,
+   "district": "east",
+   "style": "stairs",
+   "group": "EastN",
+   "center": [
+    27.823,
+    69.0385
+   ],
+   "angle": -1.6490417871941996,
+   "a": [
+    28.061,
+    72.074
+   ],
+   "b": [
+    27.585,
+    66.003
+   ],
+   "height": 26.1,
+   "width": 6.089631926479627,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 6.08963,
+     "status": "display",
+     "use": "food",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": true,
+     "to": "food"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastN_front": [
+     624,
+     780
+    ],
+    "Street8Zone+01+02_solid": [
+     7164,
+     10278
+    ],
+    "Street8Zone+01+02_glass": [
+     66,
+     96
+    ],
+    "Street8Zone+01+02_halo": [
+     12,
+     18
+    ],
+    "Street8Zone+01+02_snowbank": [
+     18,
+     24
+    ]
+   },
+   "building": 8,
+   "edge": 1,
+   "district": "east",
+   "style": "upper",
+   "group": "EastN",
+   "center": [
+    28.058500000000002,
+    76.0245
+   ],
+   "angle": -1.644750667686409,
+   "a": [
+    28.326,
+    79.635
+   ],
+   "b": [
+    27.791000000000004,
+    72.414
+   ],
+   "height": 34.4,
+   "width": 7.240791807530448,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -0.0,
+     "width": 7.24079,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastN_front": [
+     780,
+     1380
+    ],
+    "Street8Zone+01+03_solid": [
+     0,
+     8634
+    ],
+    "Street8Zone+01+03_glass": [
+     0,
+     102
+    ],
+    "Street8Zone+01+03_halo": [
+     0,
+     6
+    ],
+    "Street8Zone+01+03_snowbank": [
+     0,
+     18
+    ]
+   },
+   "building": 229,
+   "edge": 1,
+   "district": "east",
+   "style": "electrical",
+   "group": "EastN",
+   "center": [
+    29.764,
+    91.09649999999999
+   ],
+   "angle": -1.633701086348674,
+   "a": [
+    30.462,
+    102.178
+   ],
+   "b": [
+    29.066,
+    80.01499999999999
+   ],
+   "height": 49.0,
+   "width": 22.20692200643754,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 22.20692,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01+04_solid": [
+     0,
+     3408
+    ],
+    "Street8Zone+01+04_glass": [
+     0,
+     36
+    ],
+    "Street8Zone+01+04_halo": [
+     0,
+     6
+    ],
+    "Street8Zone+01+04_snowbank": [
+     0,
+     6
+    ],
+    "Street8EastCross_front": [
+     0,
+     180
+    ]
+   },
+   "building": 157,
+   "edge": 4,
+   "district": "east",
+   "style": "upper",
+   "group": "EastCross",
+   "center": [
+    31.141,
+    112.4085
+   ],
+   "angle": -1.649682430325645,
+   "a": [
+    31.394,
+    115.609
+   ],
+   "b": [
+    30.887999999999998,
+    109.20800000000001
+   ],
+   "height": 29.6,
+   "width": 6.420968540648673,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 6.42097,
+     "status": "display",
+     "use": "other",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": true,
+     "to": "other"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01+04_solid": [
+     3408,
+     7278
+    ],
+    "Street8Zone+01+04_glass": [
+     36,
+     78
+    ],
+    "Street8Zone+01+04_halo": [
+     6,
+     12
+    ],
+    "Street8Zone+01+04_snowbank": [
+     6,
+     12
+    ],
+    "Street8EastCross_front": [
+     180,
+     354
+    ]
+   },
+   "building": 161,
+   "edge": 0,
+   "district": "east",
+   "style": "under",
+   "group": "EastCross",
+   "center": [
+    31.8555,
+    120.28450000000001
+   ],
+   "angle": -1.6501509738028266,
+   "a": [
+    32.178,
+    124.34
+   ],
+   "b": [
+    31.533,
+    116.22900000000001
+   ],
+   "height": 18.7,
+   "width": 8.136605311799268,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 8.13661,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastCross_front": [
+     354,
+     456
+    ],
+    "Street8FacadeNorth+01+03_solid": [
+     0,
+     2580
+    ],
+    "Street8FacadeNorth+01+03_glass": [
+     0,
+     18
+    ],
+    "Street8FacadeNorth+01+03_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 184,
+   "edge": 3,
+   "district": "east",
+   "style": "slim",
+   "group": "EastCross",
+   "center": [
+    32.6815,
+    127.416
+   ],
+   "angle": -1.6593010045287406,
+   "a": [
+    32.895,
+    129.822
+   ],
+   "b": [
+    32.467999999999996,
+    125.00999999999999
+   ],
+   "height": 30.5,
+   "width": 4.830908092688162,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 4.83091,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastCross_front": [
+     456,
+     558
+    ],
+    "Street8FacadeNorth+01+03_solid": [
+     2580,
+     5073
+    ],
+    "Street8FacadeNorth+01+03_glass": [
+     18,
+     42
+    ],
+    "Street8FacadeNorth+01+03_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 193,
+   "edge": 3,
+   "district": "east",
+   "style": "slim",
+   "group": "EastCross",
+   "center": [
+    33.057500000000005,
+    133.1515
+   ],
+   "angle": -1.661750558885775,
+   "a": [
+    33.281000000000006,
+    135.602
+   ],
+   "b": [
+    32.834,
+    130.701
+   ],
+   "height": 30.8,
+   "width": 4.921342296569108,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 4.92134,
+     "status": "display",
+     "use": "other",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastCross_front": [
+     558,
+     1272
+    ],
+    "Street8FacadeNorth+01+04_solid": [
+     0,
+     10326
+    ],
+    "Street8FacadeNorth+01+04_glass": [
+     0,
+     108
+    ],
+    "Street8FacadeNorth+01+04_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 164,
+   "edge": 2,
+   "district": "east",
+   "style": "depot",
+   "group": "EastCross",
+   "center": [
+    36.307,
+    174.40050000000002
+   ],
+   "angle": -1.6766968737816872,
+   "a": [
+    37.361000000000004,
+    184.31600000000003
+   ],
+   "b": [
+    35.253,
+    164.485
+   ],
+   "height": 38.3,
+   "width": 19.94272361037979,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 19.94272,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastCross_front": [
+     1272,
+     1470
+    ],
+    "Street8FacadeNorth+01+04_solid": [
+     10326,
+     14022
+    ],
+    "Street8FacadeNorth+01+04_glass": [
+     108,
+     168
+    ]
+   },
+   "building": 164,
+   "edge": 3,
+   "district": "east",
+   "style": "showroom",
+   "group": "EastCross",
+   "center": [
+    38.3,
+    160.82150000000001
+   ],
+   "angle": -0.8770119411085339,
+   "a": [
+    35.253,
+    164.485
+   ],
+   "b": [
+    41.346999999999994,
+    157.15800000000002
+   ],
+   "height": 38.3,
+   "width": 9.530045382893011,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 9.53005,
+     "status": "return",
+     "use": "electronics"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastCross_front": [
+     1470,
+     2196
+    ],
+    "Street8FacadeNorth+01+04_solid": [
+     14022,
+     21804
+    ],
+    "Street8FacadeNorth+01+04_glass": [
+     168,
+     288
+    ],
+    "Street8FacadeNorth+01+04_snowbank": [
+     6,
+     18
+    ],
+    "Street8FacadeNorth+01+04_print": [
+     0,
+     6
+    ]
+   },
+   "building": 164,
+   "edge": 4,
+   "district": "east",
+   "style": "showroom",
+   "group": "EastCross",
+   "center": [
+    54.172,
+    155.961
+   ],
+   "angle": -0.09306372872441707,
+   "a": [
+    41.346999999999994,
+    157.15800000000002
+   ],
+   "b": [
+    66.997,
+    154.764
+   ],
+   "height": 38.3,
+   "width": 25.761477752644545,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 25.76148,
+     "status": "return",
+     "use": "electronics"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8FacadeNorth-01+04_solid": [
+     0,
+     1056
+    ],
+    "Street8FacadeNorth-01+04_glass": [
+     0,
+     18
+    ],
+    "Street8FacadeNorth-01+04_print": [
+     0,
+     6
+    ]
+   },
+   "building": 418,
+   "edge": 0,
+   "district": "west",
+   "style": "atrium",
+   "group": "WestCross",
+   "center": [
+    -12.3445,
+    170.8715
+   ],
+   "angle": 0.5046441398516064,
+   "a": [
+    -14.804,
+    169.513
+   ],
+   "b": [
+    -9.885,
+    172.23
+   ],
+   "height": 92.357,
+   "width": 5.6194884108786916,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 5.61949,
+     "status": "service",
+     "use": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8FacadeNorth-01+04_solid": [
+     1056,
+     4326
+    ],
+    "Street8FacadeNorth-01+04_glass": [
+     18,
+     90
+    ],
+    "Street8FacadeNorth-01+04_print": [
+     6,
+     48
+    ],
+    "Street8FacadeNorth-01+04_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 418,
+   "edge": 1,
+   "district": "west",
+   "style": "atrium",
+   "group": "WestCross",
+   "center": [
+    -9.118500000000001,
+    181.91
+   ],
+   "angle": 1.4917773192938355,
+   "a": [
+    -9.885000000000002,
+    172.23
+   ],
+   "b": [
+    -8.352,
+    191.59
+   ],
+   "height": 92.357,
+   "width": 19.42059960454364,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 19.4206,
+     "status": "service",
+     "use": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8FacadeNorth-01+04_solid": [
+     4326,
+     6522
+    ],
+    "Street8FacadeNorth-01+04_glass": [
+     90,
+     138
+    ],
+    "Street8FacadeNorth-01+04_print": [
+     48,
+     78
+    ],
+    "Street8FacadeNorth-01+04_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 418,
+   "edge": 3,
+   "district": "west",
+   "style": "atrium",
+   "group": "WestCross",
+   "center": [
+    -5.7875,
+    197.5455
+   ],
+   "angle": 1.49180085672363,
+   "a": [
+    -6.272,
+    191.425
+   ],
+   "b": [
+    -5.302999999999999,
+    203.666
+   ],
+   "height": 92.357,
+   "width": 12.279293220702877,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 12.27929,
+     "status": "service",
+     "use": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8FacadeNorth-01+04_solid": [
+     6522,
+     12960
+    ],
+    "Street8FacadeNorth-01+04_glass": [
+     138,
+     282
+    ],
+    "Street8FacadeNorth-01+04_print": [
+     78,
+     156
+    ],
+    "Street8FacadeNorth-01+04_snowbank": [
+     12,
+     18
+    ]
+   },
+   "building": 418,
+   "edge": 10,
+   "district": "west",
+   "style": "atrium",
+   "group": "WestCross",
+   "center": [
+    -35.149499999999996,
+    171.1235
+   ],
+   "angle": -0.07899284048577217,
+   "a": [
+    -55.495,
+    172.734
+   ],
+   "b": [
+    -14.803999999999995,
+    169.513
+   ],
+   "height": 92.357,
+   "width": 40.81828416286015,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 40.81828,
+     "status": "service",
+     "use": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8EastN_front": [
+     1380,
+     1392
+    ],
+    "Street8Zone+01+03_solid": [
+     8634,
+     10242
+    ],
+    "Street8Zone+01+03_snowbank": [
+     18,
+     24
+    ]
+   },
+   "building": 229,
+   "edge": 2,
+   "district": "east",
+   "style": "return",
+   "group": "EastN",
+   "center": [
+    33.246,
+    79.753
+   ],
+   "angle": -0.06259753567991425,
+   "a": [
+    29.066000000000003,
+    80.015
+   ],
+   "b": [
+    37.426,
+    79.491
+   ],
+   "height": 49.0,
+   "width": 8.376405911845488,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 8.37641,
+     "status": "return",
+     "use": "electronics"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01+00_solid": [
+     9306,
+     14490
+    ],
+    "Street8Zone+01+00_glass": [
+     78,
+     126
+    ],
+    "Street8Zone+01+00_halo": [
+     12,
+     18
+    ],
+    "Street8Zone+01+00_snowbank": [
+     24,
+     30
+    ],
+    "Street8Gate_front": [
+     0,
+     342
+    ]
+   },
+   "building": 46,
+   "edge": 3,
+   "district": "gate",
+   "style": "canopy",
+   "group": "Gate",
+   "center": [
+    37.101,
+    -3.0605
+   ],
+   "angle": -0.009249435068613235,
+   "a": [
+    25.479,
+    -2.9530000000000003
+   ],
+   "b": [
+    48.723,
+    -3.168
+   ],
+   "height": 34.1,
+   "width": 23.24499432135874,
+   "portal": [
+    -4.9,
+    4.9
+   ],
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -8.26125,
+     "width": 6.7225,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.17,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 9.8,
+     "status": "preserved",
+     "use": "discount"
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 8.26125,
+     "width": 6.7225,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.17,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+02+01_solid": [
+     0,
+     4134
+    ],
+    "Street8Zone+02+01_glass": [
+     0,
+     24
+    ],
+    "Street8Zone+02+01_halo": [
+     0,
+     6
+    ],
+    "Street8Zone+02+01_snowbank": [
+     0,
+     6
+    ],
+    "Street8GateN_front": [
+     0,
+     78
+    ]
+   },
+   "building": 106,
+   "edge": 6,
+   "district": "gate",
+   "style": "passage",
+   "group": "GateN",
+   "center": [
+    65.001,
+    42.370999999999995
+   ],
+   "angle": -0.10055890270437244,
+   "a": [
+    57.43900000000001,
+    43.134
+   ],
+   "b": [
+    72.563,
+    41.60799999999999
+   ],
+   "height": 46.2,
+   "width": 15.200791163620401,
+   "portal": [
+    -4.9,
+    4.9
+   ],
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -6.2502,
+     "width": 2.7004,
+     "status": "stairs",
+     "use": "other",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ]
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 9.8,
+     "status": "preserved",
+     "use": "discount"
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 6.2502,
+     "width": 2.7004,
+     "status": "display",
+     "use": "food",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "other",
+     "x": 0.0,
+     "width": 15.20079,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8GateN_front": [
+     78,
+     120
+    ],
+    "Street8Zone+03+01_solid": [
+     0,
+     1296
+    ],
+    "Street8Zone+03+01_glass": [
+     0,
+     6
+    ],
+    "Street8Zone+03+01_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 158,
+   "edge": 1,
+   "district": "gate",
+   "style": "upper",
+   "group": "GateN",
+   "center": [
+    97.656,
+    38.597
+   ],
+   "angle": -0.11512904224125661,
+   "a": [
+    92.995,
+    39.136
+   ],
+   "b": [
+    102.31700000000001,
+    38.058
+   ],
+   "height": 39.7,
+   "width": 9.384123187597218,
+   "portal": [
+    -4.142061593798609,
+    4.142061593798609
+   ],
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -4.41706,
+     "width": 0.55,
+     "status": "service",
+     "use": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 8.28412,
+     "status": "preserved",
+     "use": "other"
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 4.41706,
+     "width": 0.55,
+     "status": "service",
+     "use": null
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "food",
+     "x": 0.0,
+     "width": 9.38412,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8GateN_front": [
+     120,
+     300
+    ],
+    "Street8Zone+03+01_solid": [
+     1296,
+     5340
+    ],
+    "Street8Zone+03+01_glass": [
+     6,
+     42
+    ],
+    "Street8Zone+03+01_snowbank": [
+     6,
+     12
+    ],
+    "Street8Zone+03+01_halo": [
+     0,
+     6
+    ]
+   },
+   "building": 172,
+   "edge": 2,
+   "district": "gate",
+   "style": "under",
+   "group": "GateN",
+   "center": [
+    84.35849999999999,
+    41.2315
+   ],
+   "angle": -0.11226108618588049,
+   "a": [
+    79.227,
+    41.81
+   ],
+   "b": [
+    89.48999999999998,
+    40.65299999999999
+   ],
+   "height": 6.4,
+   "width": 10.328011328421354,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 10.32801,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8GateN_front": [
+     300,
+     336
+    ],
+    "Street8Zone+03+01_solid": [
+     5340,
+     6726
+    ],
+    "Street8Zone+03+01_glass": [
+     42,
+     48
+    ],
+    "Street8Zone+03+01_snowbank": [
+     12,
+     18
+    ]
+   },
+   "building": 114,
+   "edge": 2,
+   "district": "gate",
+   "style": "rear",
+   "group": "GateN",
+   "center": [
+    84.6335,
+    43.138999999999996
+   ],
+   "angle": -0.11218942264830374,
+   "a": [
+    79.441,
+    43.72399999999999
+   ],
+   "b": [
+    89.826,
+    42.554
+   ],
+   "height": 35.8,
+   "width": 10.450699737338155,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 10.4507,
+     "status": "service",
+     "use": null
+    },
+    {
+     "level": "upper",
+     "floor": 4,
+     "use": "electronics",
+     "x": 0.0,
+     "width": 10.4507,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01+00_solid": [
+     14490,
+     15354
+    ],
+    "Street8Zone+01+00_snowbank": [
+     30,
+     36
+    ],
+    "Street8Gate_front": [
+     342,
+     354
+    ]
+   },
+   "building": 224,
+   "edge": 4,
+   "district": "gate",
+   "style": "slim",
+   "group": "Gate",
+   "center": [
+    53.986999999999995,
+    -3.33
+   ],
+   "angle": -0.028298708052945248,
+   "a": [
+    49.677,
+    -3.208
+   ],
+   "b": [
+    58.29699999999999,
+    -3.452
+   ],
+   "height": 36.2,
+   "width": 8.623452672798752,
+   "portal": [
+    -3.7617263363993763,
+    3.7617263363993763
+   ],
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -4.03673,
+     "width": 0.55,
+     "status": "service",
+     "use": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 7.52345,
+     "status": "preserved",
+     "use": "electronics"
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 4.03673,
+     "width": 0.55,
+     "status": "service",
+     "use": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Gate_front": [
+     354,
+     1470
+    ],
+    "Street8Zone+03+00_solid": [
+     0,
+     17916
+    ],
+    "Street8Zone+03+00_glass": [
+     0,
+     156
+    ],
+    "Street8Zone+03+00_halo": [
+     0,
+     24
+    ],
+    "Street8Zone+03+00_snowbank": [
+     0,
+     30
+    ],
+    "Street8Zone+03+00_print": [
+     0,
+     12
+    ]
+   },
+   "building": 98,
+   "edge": 1,
+   "district": "gate",
+   "style": "market",
+   "group": "Gate",
+   "center": [
+    87.65299999999999,
+    -3.3220302113367763
+   ],
+   "angle": -0.020671305059468098,
+   "a": [
+    62.30599999999999,
+    -2.798
+   ],
+   "b": [
+    113.0,
+    -3.8460604226735526
+   ],
+   "height": 31.2,
+   "width": 50.70483277410128,
+   "portal": [
+    5.599889163868353,
+    15.399889163868353
+   ],
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -21.571,
+     "width": 7.56282,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.09,
+     "piers": [
+      0.35,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -15.3009,
+     "width": 4.9774,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.09,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -10.17911,
+     "width": 5.26618,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.09,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -4.62431,
+     "width": 5.84341,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.09,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 1.94864,
+     "width": 7.3025,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.09,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 10.49989,
+     "width": 9.8,
+     "status": "preserved",
+     "use": "electronics"
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 20.37615,
+     "width": 9.95253,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.09,
+     "piers": [
+      0,
+      0.35
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Gate_front": [
+     1470,
+     1482
+    ],
+    "Street8Zone+03+00_solid": [
+     17916,
+     18888
+    ],
+    "Street8Zone+03+00_snowbank": [
+     30,
+     36
+    ]
+   },
+   "building": 98,
+   "edge": 2,
+   "district": "gate",
+   "style": "return",
+   "group": "Gate",
+   "center": [
+    113.0,
+    -0.2537174405770104
+   ],
+   "angle": 1.5707963267948966,
+   "a": [
+    113.0,
+    -3.8460604226735526
+   ],
+   "b": [
+    113.0,
+    3.338625541519532
+   ],
+   "height": 31.2,
+   "width": 7.1846859641930845,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 7.18469,
+     "status": "return",
+     "use": "hobby"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01-02_solid": [
+     5952,
+     10374
+    ],
+    "Street8Zone+01-02_glass": [
+     30,
+     66
+    ],
+    "Street8Zone+01-02_snowbank": [
+     36,
+     42
+    ],
+    "Street8Gate_front": [
+     1482,
+     1620
+    ]
+   },
+   "building": 191,
+   "edge": 14,
+   "district": "gate",
+   "style": "upper",
+   "group": "Gate",
+   "center": [
+    31.253,
+    -20.624499999999998
+   ],
+   "angle": 3.08606433164226,
+   "a": [
+    34.968,
+    -20.830999999999996
+   ],
+   "b": [
+    27.537999999999997,
+    -20.418
+   ],
+   "height": 37.4,
+   "width": 7.441469545728186,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 7.44147,
+     "status": "display",
+     "use": "game",
+     "depth": 1.77,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": true,
+     "to": "game"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01-02_solid": [
+     10374,
+     12534
+    ],
+    "Street8Zone+01-02_glass": [
+     66,
+     78
+    ],
+    "Street8Zone+01-02_snowbank": [
+     42,
+     48
+    ],
+    "Street8Gate_front": [
+     1620,
+     1740
+    ],
+    "Street8Zone+01-02_halo": [
+     0,
+     6
+    ]
+   },
+   "building": 191,
+   "edge": 12,
+   "district": "gate",
+   "style": "slim",
+   "group": "Gate",
+   "center": [
+    36.8095,
+    -20.432000000000002
+   ],
+   "angle": 3.0859260862543545,
+   "a": [
+    38.622,
+    -20.533000000000005
+   ],
+   "b": [
+    34.997,
+    -20.331
+   ],
+   "height": 37.4,
+   "width": 3.6306237756066104,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 3.63062,
+     "status": "display",
+     "use": "hobby",
+     "depth": 1.77,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01-02_solid": [
+     12534,
+     15906
+    ],
+    "Street8Zone+01-02_glass": [
+     78,
+     102
+    ],
+    "Street8Zone+01-02_snowbank": [
+     48,
+     54
+    ],
+    "Street8Gate_front": [
+     1740,
+     1800
+    ],
+    "Street8Zone+01-02_halo": [
+     6,
+     12
+    ]
+   },
+   "building": 191,
+   "edge": 10,
+   "district": "gate",
+   "style": "stairs",
+   "group": "Gate",
+   "center": [
+    41.122,
+    -20.862499999999997
+   ],
+   "angle": 3.0860941483440767,
+   "a": [
+    43.633,
+    -21.001999999999995
+   ],
+   "b": [
+    38.611,
+    -20.723
+   ],
+   "height": 37.4,
+   "width": 5.029744029272271,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 5.02974,
+     "status": "display",
+     "use": "food",
+     "depth": 1.77,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": true,
+     "to": "other"
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "other",
+     "x": 0.0,
+     "width": 5.02974,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Zone+01-02_solid": [
+     15906,
+     19380
+    ],
+    "Street8Zone+01-02_glass": [
+     102,
+     132
+    ],
+    "Street8Zone+01-02_snowbank": [
+     54,
+     60
+    ],
+    "Street8Gate_front": [
+     1800,
+     1944
+    ]
+   },
+   "building": 56,
+   "edge": 2,
+   "district": "gate",
+   "style": "upper",
+   "group": "Gate",
+   "center": [
+    47.528999999999996,
+    -21.695500000000003
+   ],
+   "angle": 3.122352603789734,
+   "a": [
+    50.82899999999999,
+    -21.759
+   ],
+   "b": [
+    44.229,
+    -21.632000000000005
+   ],
+   "height": 23.0,
+   "width": 6.601221780852391,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -0.0,
+     "width": 6.60122,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": true,
+     "to": "food"
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "food",
+     "x": 0.0,
+     "width": 6.60122,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Gate_front": [
+     1944,
+     2940
+    ],
+    "Street8Zone+02-02_solid": [
+     0,
+     17850
+    ],
+    "Street8Zone+02-02_glass": [
+     0,
+     222
+    ],
+    "Street8Zone+02-02_halo": [
+     0,
+     24
+    ],
+    "Street8Zone+02-02_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 93,
+   "edge": 7,
+   "district": "hall",
+   "style": "hall",
+   "group": "Gate",
+   "center": [
+    69.7565,
+    -24.188499999999998
+   ],
+   "angle": 3.117525139516874,
+   "a": [
+    78.958,
+    -24.41
+   ],
+   "b": [
+    60.55500000000001,
+    -23.966999999999995
+   ],
+   "height": 52.9,
+   "width": 18.408331211709548,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -7.88216,
+     "width": 2.64402,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.31,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -5.21566,
+     "width": 2.68898,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.31,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -2.53192,
+     "width": 2.6785,
+     "status": "display",
+     "use": "other",
+     "depth": 2.31,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.13865,
+     "width": 2.66265,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.31,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 2.79141,
+     "width": 2.64287,
+     "status": "display",
+     "use": "other",
+     "depth": 2.31,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 5.42895,
+     "width": 2.6322,
+     "status": "display",
+     "use": "other",
+     "depth": 2.31,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 7.97461,
+     "width": 2.45911,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.31,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "hobby",
+     "x": -7.3633,
+     "width": 3.68167,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "electronics",
+     "x": -3.6817,
+     "width": 3.68167,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "hobby",
+     "x": 0.0,
+     "width": 3.68167,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "hobby",
+     "x": 3.6817,
+     "width": 3.68167,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "hobby",
+     "x": 7.3633,
+     "width": 3.68167,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 3,
+     "use": "hobby",
+     "x": 0.0,
+     "width": 18.40833,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 4,
+     "use": "hobby",
+     "x": 0.0,
+     "width": 18.40833,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 5,
+     "use": "hobby",
+     "x": -7.8893,
+     "width": 2.62976,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 5,
+     "use": "hobby",
+     "x": -5.2595,
+     "width": 2.62976,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 5,
+     "use": "hobby",
+     "x": -2.6298,
+     "width": 2.62976,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 5,
+     "use": "electronics",
+     "x": 0.0,
+     "width": 2.62976,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 5,
+     "use": "hobby",
+     "x": 2.6298,
+     "width": 2.62976,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 5,
+     "use": "hobby",
+     "x": 5.2595,
+     "width": 2.62976,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 5,
+     "use": "hobby",
+     "x": 7.8893,
+     "width": 2.62976,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 6,
+     "use": "hobby",
+     "x": 0.0,
+     "width": 18.40833,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 7,
+     "use": "hobby",
+     "x": -6.9031,
+     "width": 4.60208,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 7,
+     "use": "hobby",
+     "x": -2.301,
+     "width": 4.60208,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 7,
+     "use": "hobby",
+     "x": 2.301,
+     "width": 4.60208,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 7,
+     "use": "hobby",
+     "x": 6.9031,
+     "width": 4.60208,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 8,
+     "use": "hobby",
+     "x": -4.6021,
+     "width": 9.20417,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 8,
+     "use": "hobby",
+     "x": 4.6021,
+     "width": 9.20417,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 9,
+     "use": "hobby",
+     "x": -6.1361,
+     "width": 6.13611,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 9,
+     "use": "hobby",
+     "x": 0.0,
+     "width": 6.13611,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 9,
+     "use": "hobby",
+     "x": 6.1361,
+     "width": 6.13611,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Gate_front": [
+     2940,
+     2952
+    ],
+    "Street8Zone+02-02_solid": [
+     17850,
+     18996
+    ],
+    "Street8Zone+02-02_glass": [
+     222,
+     228
+    ],
+    "Street8Zone+02-02_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 93,
+   "edge": 8,
+   "district": "hall",
+   "style": "lobby",
+   "group": "Gate",
+   "center": [
+    58.622,
+    -23.921
+   ],
+   "angle": 3.117799937824262,
+   "a": [
+    60.555,
+    -23.967
+   ],
+   "b": [
+    56.689,
+    -23.875
+   ],
+   "height": 52.9,
+   "width": 3.867094516558911,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 3.86709,
+     "status": "stairs",
+     "use": "hobby",
+     "depth": 2.31,
+     "piers": [
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Gate_front": [
+     2952,
+     3048
+    ],
+    "Street8Zone+03-01_solid": [
+     0,
+     2070
+    ],
+    "Street8Zone+03-01_glass": [
+     0,
+     12
+    ],
+    "Street8Zone+03-01_halo": [
+     0,
+     6
+    ],
+    "Street8Zone+03-01_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 160,
+   "edge": 2,
+   "district": "gate",
+   "style": "slim",
+   "group": "Gate",
+   "center": [
+    86.811,
+    -22.166
+   ],
+   "angle": 3.123965300230254,
+   "a": [
+    88.45600000000002,
+    -22.195
+   ],
+   "b": [
+    85.166,
+    -22.137
+   ],
+   "height": 27.3,
+   "width": 3.290511206484494,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 3.29051,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Gate_front": [
+     3048,
+     3198
+    ],
+    "Street8Zone+03-01_solid": [
+     2070,
+     5778
+    ],
+    "Street8Zone+03-01_glass": [
+     12,
+     36
+    ],
+    "Street8Zone+03-01_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 200,
+   "edge": 3,
+   "district": "gate",
+   "style": "gallery",
+   "group": "Gate",
+   "center": [
+    96.5755,
+    -21.825
+   ],
+   "angle": 3.121081394994786,
+   "a": [
+    104.375,
+    -21.985
+   ],
+   "b": [
+    88.77600000000001,
+    -21.665
+   ],
+   "height": 35.8,
+   "width": 15.60228191643774,
+   "portal": [
+    -4.9,
+    4.9
+   ],
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -6.35057,
+     "width": 2.90114,
+     "status": "stairs",
+     "use": "maid",
+     "depth": 1.77,
+     "piers": [
+      0,
+      0
+     ]
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 9.8,
+     "status": "preserved",
+     "use": "maid"
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 6.35057,
+     "width": 2.90114,
+     "status": "display",
+     "use": "hobby",
+     "depth": 1.77,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "upper",
+     "floor": 6,
+     "use": "maid",
+     "x": 0.0,
+     "width": 15.60228,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Gate_front": [
+     3198,
+     3420
+    ],
+    "Street8Zone+03-02_solid": [
+     0,
+     3762
+    ],
+    "Street8Zone+03-02_glass": [
+     0,
+     42
+    ],
+    "Street8Zone+03-02_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 162,
+   "edge": 1,
+   "district": "gate",
+   "style": "upper",
+   "group": "Gate",
+   "center": [
+    108.41499999999999,
+    -22.937
+   ],
+   "angle": 3.133149582450413,
+   "a": [
+    112.20499999999998,
+    -22.969
+   ],
+   "b": [
+    104.625,
+    -22.905
+   ],
+   "height": 33.5,
+   "width": 7.580270179881452,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 7.58027,
+     "status": "display",
+     "use": "hobby",
+     "depth": 1.75,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": true,
+     "to": "electronics"
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "electronics",
+     "x": 0.0,
+     "width": 7.58027,
+     "status": "display"
+    },
+    {
+     "level": "upper",
+     "floor": 10,
+     "use": "maid",
+     "x": 0.0,
+     "width": 7.58027,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Gate_front": [
+     3420,
+     3432
+    ],
+    "Street8Zone+03-02_solid": [
+     3762,
+     4482
+    ],
+    "Street8Zone+03-02_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 162,
+   "edge": 0,
+   "district": "gate",
+   "style": "return",
+   "group": "Gate",
+   "center": [
+    113.5555,
+    -24.474
+   ],
+   "angle": 2.3021410846612995,
+   "a": [
+    114.906,
+    -25.979
+   ],
+   "b": [
+    112.20499999999998,
+    -22.969
+   ],
+   "height": 33.5,
+   "width": 4.044193491909113,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 4.04419,
+     "status": "return",
+     "use": "hobby"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8FacadeNorth-02+04_solid": [
+     0,
+     792
+    ],
+    "Street8FacadeNorth-02+04_snowbank": [
+     0,
+     6
+    ],
+    "Street8Junk_front": [
+     0,
+     12
+    ]
+   },
+   "building": 156,
+   "edge": 3,
+   "district": "junk",
+   "style": "return",
+   "group": "Junk",
+   "center": [
+    -66.45,
+    170.576
+   ],
+   "angle": -0.06445748262632937,
+   "a": [
+    -69.595,
+    170.779
+   ],
+   "b": [
+    -63.30500000000001,
+    170.373
+   ],
+   "height": 18.6,
+   "width": 6.303089401238094,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 6.30309,
+     "status": "return",
+     "use": "hobby"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8FacadeNorth-02+04_solid": [
+     792,
+     5676
+    ],
+    "Street8FacadeNorth-02+04_snowbank": [
+     6,
+     12
+    ],
+    "Street8Junk_front": [
+     12,
+     426
+    ],
+    "Street8FacadeNorth-02+04_glass": [
+     0,
+     54
+    ]
+   },
+   "building": 156,
+   "edge": 2,
+   "district": "junk",
+   "style": "lane",
+   "group": "Junk",
+   "center": [
+    -69.1545,
+    177.5845
+   ],
+   "angle": -1.6354332190137773,
+   "a": [
+    -68.714,
+    184.39
+   ],
+   "b": [
+    -69.595,
+    170.779
+   ],
+   "height": 18.6,
+   "width": 13.639482468187703,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 13.63948,
+     "status": "display",
+     "use": "hobby",
+     "depth": 1.27,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "upper",
+     "floor": 2,
+     "use": "hobby",
+     "x": 0.0,
+     "width": 13.63948,
+     "status": "display"
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Junk_front": [
+     426,
+     468
+    ],
+    "Street8FacadeNorth-03+04_solid": [
+     0,
+     2535
+    ],
+    "Street8FacadeNorth-03+04_glass": [
+     0,
+     12
+    ],
+    "Street8FacadeNorth-03+04_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 49,
+   "edge": 0,
+   "district": "junk",
+   "style": "lane",
+   "group": "Junk",
+   "center": [
+    -78.1805,
+    177.738
+   ],
+   "angle": 1.5114730281811297,
+   "a": [
+    -78.294,
+    175.827
+   ],
+   "b": [
+    -78.067,
+    179.649
+   ],
+   "height": 11.64,
+   "width": 3.8287351697394825,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -0.0,
+     "width": 3.82874,
+     "status": "display",
+     "use": "food",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Junk_front": [
+     468,
+     588
+    ],
+    "Street8FacadeNorth-03+04_solid": [
+     2535,
+     6819
+    ],
+    "Street8FacadeNorth-03+04_glass": [
+     12,
+     42
+    ],
+    "Street8FacadeNorth-03+04_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 178,
+   "edge": 4,
+   "district": "junk",
+   "style": "lane",
+   "group": "Junk",
+   "center": [
+    -77.9085,
+    184.18900000000002
+   ],
+   "angle": 1.5122400473441568,
+   "a": [
+    -78.141,
+    180.223
+   ],
+   "b": [
+    -77.676,
+    188.15500000000003
+   ],
+   "height": 13.1,
+   "width": 7.945618226418874,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -1.87571,
+     "width": 4.19419,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 2.0971,
+     "width": 3.75143,
+     "status": "display",
+     "use": "food",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8FacadeNorth-02+04_solid": [
+     5676,
+     7590
+    ],
+    "Street8FacadeNorth-02+04_snowbank": [
+     12,
+     18
+    ],
+    "Street8Junk_front": [
+     588,
+     738
+    ],
+    "Street8FacadeNorth-02+04_glass": [
+     54,
+     78
+    ]
+   },
+   "building": 248,
+   "edge": 3,
+   "district": "junk",
+   "style": "lane",
+   "group": "Junk",
+   "center": [
+    -68.722,
+    188.4555
+   ],
+   "angle": -1.6503988248984691,
+   "a": [
+    -68.499,
+    191.251
+   ],
+   "b": [
+    -68.945,
+    185.66
+   ],
+   "height": 6.4,
+   "width": 5.6087607365620515,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 5.60876,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Junk_front": [
+     738,
+     930
+    ],
+    "Street8FacadeNorth-03+05_solid": [
+     0,
+     3390
+    ],
+    "Street8FacadeNorth-03+05_glass": [
+     0,
+     30
+    ],
+    "Street8FacadeNorth-03+05_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 383,
+   "edge": 2,
+   "district": "junk",
+   "style": "lane",
+   "group": "Junk",
+   "center": [
+    -77.3595,
+    193.0455
+   ],
+   "angle": 1.5148272590229606,
+   "a": [
+    -77.58699999999999,
+    188.985
+   ],
+   "b": [
+    -77.132,
+    197.106
+   ],
+   "height": 6.5,
+   "width": 8.133736287832283,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -2.2146,
+     "width": 3.70454,
+     "status": "display",
+     "use": "other",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 1.85227,
+     "width": 4.4292,
+     "status": "display",
+     "use": "electronics",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Junk_front": [
+     930,
+     1122
+    ],
+    "Street8FacadeNorth-02+05_solid": [
+     0,
+     1980
+    ],
+    "Street8FacadeNorth-02+05_glass": [
+     0,
+     24
+    ],
+    "Street8FacadeNorth-02+05_snowbank": [
+     0,
+     6
+    ]
+   },
+   "building": 274,
+   "edge": 3,
+   "district": "junk",
+   "style": "lane",
+   "group": "Junk",
+   "center": [
+    -67.89099999999999,
+    194.9265
+   ],
+   "angle": -1.6252516992880421,
+   "a": [
+    -67.713,
+    198.192
+   ],
+   "b": [
+    -68.06899999999999,
+    191.661
+   ],
+   "height": 8.0,
+   "width": 6.540695452320042,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 0.0,
+     "width": 6.5407,
+     "status": "display",
+     "use": "hobby",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  },
+  {
+   "spans": {
+    "Street8Junk_front": [
+     1122,
+     1344
+    ],
+    "Street8FacadeNorth-03+05_solid": [
+     3390,
+     8742
+    ],
+    "Street8FacadeNorth-03+05_glass": [
+     30,
+     84
+    ],
+    "Street8FacadeNorth-03+05_snowbank": [
+     6,
+     12
+    ]
+   },
+   "building": 369,
+   "edge": 3,
+   "district": "junk",
+   "style": "lane",
+   "group": "Junk",
+   "center": [
+    -76.489,
+    207.897
+   ],
+   "angle": 1.5243314349970578,
+   "a": [
+    -76.81500000000001,
+    200.886
+   ],
+   "b": [
+    -76.163,
+    214.908
+   ],
+   "height": 18.1,
+   "width": 14.037150280594696,
+   "portal": null,
+   "rows": [
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": -3.33015,
+     "width": 7.37685,
+     "status": "display",
+     "use": "hobby",
+     "depth": 1.4,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    },
+    {
+     "level": "ground",
+     "floor": 1,
+     "x": 3.68842,
+     "width": 6.6603,
+     "status": "display",
+     "use": "food",
+     "depth": 2.48,
+     "piers": [
+      0,
+      0
+     ],
+     "stair": false,
+     "to": null
+    }
+   ]
+  }
+ ],
+ "sha": "96f6585000fccc19314c5f15f916d76f4f6e4fc54e44bb675782de9670c239f0",
+ "stats": {
+  "fittings": {
+   "blade": 40,
+   "stock": 28,
+   "cart": 15,
+   "menu": 1,
+   "rack": 4,
+   "marquee": 5
+  },
+  "faces": 74,
+  "removed": 56972,
+  "added": 102811,
+  "delta": 45839,
+  "oldTris": 842107,
+  "changedStreams": 131,
+  "additionalStreams": 122
+ },
+ "coveredWet": {
+  "810": [
+   [
+    144,
+    150
+   ]
+  ],
+  "883": [
+   [
+    0,
+    6
+   ],
+   [
+    12,
+    24
+   ]
+  ],
+  "886": [
+   [
+    48,
+    54
+   ]
+  ],
+  "892": [
+   [
+    0,
+    6
+   ]
+  ]
+ },
+ "unity": {
+  "assets": [
+   {
+    "name": "Keep8_District_0026_snowbank",
+    "vertices": 1813,
+    "triangles": 807,
+    "bytes": 91866
+   },
+   {
+    "name": "Keep8_District_0028_snowbank",
+    "vertices": 1180,
+    "triangles": 535,
+    "bytes": 59850
+   },
+   {
+    "name": "Keep8_District_0032_snowbank",
+    "vertices": 988,
+    "triangles": 455,
+    "bytes": 50154
+   },
+   {
+    "name": "Keep8_District_0045_print",
+    "vertices": 3576,
+    "triangles": 1788,
+    "bytes": 182376
+   },
+   {
+    "name": "Keep8_District_0050_solid",
+    "vertices": 8976,
+    "triangles": 4230,
+    "bytes": 456228
+   },
+   {
+    "name": "Keep8_District_0051_print",
+    "vertices": 832,
+    "triangles": 416,
+    "bytes": 42432
+   },
+   {
+    "name": "Keep8_District_0057_print",
+    "vertices": 1732,
+    "triangles": 866,
+    "bytes": 88332
+   },
+   {
+    "name": "Keep8_District_0066_halo",
+    "vertices": 140,
+    "triangles": 70,
+    "bytes": 7140
+   },
+   {
+    "name": "Keep8_District_0075_halo",
+    "vertices": 100,
+    "triangles": 50,
+    "bytes": 5100
+   },
+   {
+    "name": "Keep8_District_0080_print",
+    "vertices": 3476,
+    "triangles": 1738,
+    "bytes": 177276
+   },
+   {
+    "name": "Keep8_District_0104_solid",
+    "vertices": 8004,
+    "triangles": 3913,
+    "bytes": 407670
+   },
+   {
+    "name": "Keep8_District_0108_snowbank",
+    "vertices": 565,
+    "triangles": 262,
+    "bytes": 28692
+   },
+   {
+    "name": "Keep8_District_0109_solid",
+    "vertices": 10403,
+    "triangles": 5122,
+    "bytes": 530076
+   },
+   {
+    "name": "Keep8_District_0110_print",
+    "vertices": 220,
+    "triangles": 110,
+    "bytes": 11220
+   },
+   {
+    "name": "Keep8_District_0111_glass",
+    "vertices": 64,
+    "triangles": 32,
+    "bytes": 3264
+   },
+   {
+    "name": "Keep8_District_0112_halo",
+    "vertices": 72,
+    "triangles": 36,
+    "bytes": 3672
+   },
+   {
+    "name": "Keep8_District_0115_snowbank",
+    "vertices": 2607,
+    "triangles": 1190,
+    "bytes": 132276
+   },
+   {
+    "name": "Keep8_District_0132_snowbank",
+    "vertices": 1079,
+    "triangles": 490,
+    "bytes": 54732
+   },
+   {
+    "name": "Keep8_District_0134_print",
+    "vertices": 1172,
+    "triangles": 586,
+    "bytes": 59772
+   },
+   {
+    "name": "Keep8_District_0140_solid",
+    "vertices": 13172,
+    "triangles": 6560,
+    "bytes": 671616
+   },
+   {
+    "name": "Keep8_District_0142_glass",
+    "vertices": 108,
+    "triangles": 54,
+    "bytes": 5508
+   },
+   {
+    "name": "Keep8_District_0147_solid",
+    "vertices": 9045,
+    "triangles": 4301,
+    "bytes": 459966
+   },
+   {
+    "name": "Keep8_District_0150_solid",
+    "vertices": 764,
+    "triangles": 382,
+    "bytes": 38964
+   },
+   {
+    "name": "Keep8_District_0155_snowbank",
+    "vertices": 470,
+    "triangles": 183,
+    "bytes": 23658
+   },
+   {
+    "name": "Keep8_District_0158_solid",
+    "vertices": 6328,
+    "triangles": 3122,
+    "bytes": 322476
+   },
+   {
+    "name": "Keep8_District_0167_solid",
+    "vertices": 9404,
+    "triangles": 4678,
+    "bytes": 479460
+   },
+   {
+    "name": "Keep8_District_0174_solid",
+    "vertices": 16320,
+    "triangles": 8144,
+    "bytes": 832224
+   },
+   {
+    "name": "Keep8_District_0176_glass",
+    "vertices": 116,
+    "triangles": 58,
+    "bytes": 5916
+   },
+   {
+    "name": "Keep8_District_0181_solid",
+    "vertices": 15982,
+    "triangles": 7900,
+    "bytes": 814536
+   },
+   {
+    "name": "Keep8_District_0183_glass",
+    "vertices": 88,
+    "triangles": 44,
+    "bytes": 4488
+   },
+   {
+    "name": "Keep8_District_0199_snowbank",
+    "vertices": 436,
+    "triangles": 201,
+    "bytes": 22134
+   },
+   {
+    "name": "Keep8_District_0200_solid",
+    "vertices": 4332,
+    "triangles": 2166,
+    "bytes": 220932
+   },
+   {
+    "name": "Keep8_District_0203_snowbank",
+    "vertices": 1064,
+    "triangles": 480,
+    "bytes": 53952
+   },
+   {
+    "name": "Keep8_District_0204_solid",
+    "vertices": 20314,
+    "triangles": 10020,
+    "bytes": 1035192
+   },
+   {
+    "name": "Keep8_District_0205_print",
+    "vertices": 1688,
+    "triangles": 844,
+    "bytes": 86088
+   },
+   {
+    "name": "Keep8_District_0206_glass",
+    "vertices": 196,
+    "triangles": 98,
+    "bytes": 9996
+   },
+   {
+    "name": "Keep8_District_0207_halo",
+    "vertices": 88,
+    "triangles": 44,
+    "bytes": 4488
+   },
+   {
+    "name": "Keep8_District_0217_solid",
+    "vertices": 15138,
+    "triangles": 7454,
+    "bytes": 771348
+   },
+   {
+    "name": "Keep8_District_0249_glass",
+    "vertices": 40,
+    "triangles": 20,
+    "bytes": 2040
+   },
+   {
+    "name": "Keep8_District_0252_solid",
+    "vertices": 19247,
+    "triangles": 9500,
+    "bytes": 980856
+   },
+   {
+    "name": "Keep8_District_0253_print",
+    "vertices": 308,
+    "triangles": 154,
+    "bytes": 15708
+   },
+   {
+    "name": "Keep8_District_0254_glass",
+    "vertices": 164,
+    "triangles": 82,
+    "bytes": 8364
+   },
+   {
+    "name": "Keep8_District_0265_solid",
+    "vertices": 20884,
+    "triangles": 10410,
+    "bytes": 1064892
+   },
+   {
+    "name": "Keep8_District_0267_glass",
+    "vertices": 196,
+    "triangles": 98,
+    "bytes": 9996
+   },
+   {
+    "name": "Keep8_District_0273_glass",
+    "vertices": 88,
+    "triangles": 44,
+    "bytes": 4488
+   },
+   {
+    "name": "Keep8_District_0278_solid",
+    "vertices": 10660,
+    "triangles": 5328,
+    "bytes": 543648
+   },
+   {
+    "name": "Keep8_District_0292_solid",
+    "vertices": 12092,
+    "triangles": 6046,
+    "bytes": 616692
+   },
+   {
+    "name": "Keep8_District_0294_glass",
+    "vertices": 80,
+    "triangles": 40,
+    "bytes": 4080
+   },
+   {
+    "name": "Keep8_District_0300_print",
+    "vertices": 644,
+    "triangles": 322,
+    "bytes": 32844
+   },
+   {
+    "name": "Keep8_District_0342_snowbank",
+    "vertices": 304,
+    "triangles": 125,
+    "bytes": 15342
+   },
+   {
+    "name": "Keep8_District_0343_solid",
+    "vertices": 10556,
+    "triangles": 5236,
+    "bytes": 538104
+   },
+   {
+    "name": "Keep8_District_0344_print",
+    "vertices": 100,
+    "triangles": 50,
+    "bytes": 5100
+   },
+   {
+    "name": "Keep8_District_0345_glass",
+    "vertices": 272,
+    "triangles": 136,
+    "bytes": 13872
+   },
+   {
+    "name": "Keep8_District_0346_halo",
+    "vertices": 68,
+    "triangles": 34,
+    "bytes": 3468
+   },
+   {
+    "name": "Keep8_District_0355_solid",
+    "vertices": 5616,
+    "triangles": 2792,
+    "bytes": 286320
+   },
+   {
+    "name": "Keep8_District_0359_glass",
+    "vertices": 52,
+    "triangles": 26,
+    "bytes": 2652
+   },
+   {
+    "name": "Keep8_District_0367_solid",
+    "vertices": 2620,
+    "triangles": 1310,
+    "bytes": 133620
+   },
+   {
+    "name": "Keep8_District_0372_glass",
+    "vertices": 20,
+    "triangles": 10,
+    "bytes": 1020
+   },
+   {
+    "name": "Keep8_District_0386_solid",
+    "vertices": 6825,
+    "triangles": 3279,
+    "bytes": 347274
+   },
+   {
+    "name": "Keep8_District_0388_glass",
+    "vertices": 64,
+    "triangles": 32,
+    "bytes": 3264
+   },
+   {
+    "name": "Keep8_District_0426_solid",
+    "vertices": 10642,
+    "triangles": 5304,
+    "bytes": 542640
+   },
+   {
+    "name": "Keep8_District_0428_glass",
+    "vertices": 68,
+    "triangles": 34,
+    "bytes": 3468
+   },
+   {
+    "name": "Keep8_District_0447_solid",
+    "vertices": 2832,
+    "triangles": 1416,
+    "bytes": 144432
+   },
+   {
+    "name": "Keep8_District_0458_solid",
+    "vertices": 40,
+    "triangles": 20,
+    "bytes": 2040
+   },
+   {
+    "name": "Keep8_District_0460_solid",
+    "vertices": 4464,
+    "triangles": 2230,
+    "bytes": 227652
+   },
+   {
+    "name": "Keep8_District_0465_solid",
+    "vertices": 5960,
+    "triangles": 2975,
+    "bytes": 303930
+   },
+   {
+    "name": "Keep8_District_0470_solid",
+    "vertices": 440,
+    "triangles": 220,
+    "bytes": 22440
+   },
+   {
+    "name": "Keep8_District_0472_solid",
+    "vertices": 5044,
+    "triangles": 2479,
+    "bytes": 256986
+   },
+   {
+    "name": "Keep8_District_0477_glass",
+    "vertices": 148,
+    "triangles": 74,
+    "bytes": 7548
+   },
+   {
+    "name": "Keep8_District_0479_solid",
+    "vertices": 1948,
+    "triangles": 974,
+    "bytes": 99348
+   },
+   {
+    "name": "Keep8_District_0483_solid",
+    "vertices": 5340,
+    "triangles": 2670,
+    "bytes": 272340
+   },
+   {
+    "name": "Keep8_District_0485_glass",
+    "vertices": 240,
+    "triangles": 120,
+    "bytes": 12240
+   },
+   {
+    "name": "Keep8_District_0487_halo",
+    "vertices": 48,
+    "triangles": 24,
+    "bytes": 2448
+   },
+   {
+    "name": "Keep8_District_0488_solid",
+    "vertices": 164,
+    "triangles": 82,
+    "bytes": 8364
+   },
+   {
+    "name": "Keep8_District_0492_solid",
+    "vertices": 16076,
+    "triangles": 8038,
+    "bytes": 819876
+   },
+   {
+    "name": "Keep8_District_0494_glass",
+    "vertices": 28,
+    "triangles": 14,
+    "bytes": 1428
+   },
+   {
+    "name": "Keep8_District_0509_snowbank",
+    "vertices": 1448,
+    "triangles": 631,
+    "bytes": 73290
+   },
+   {
+    "name": "Keep8_District_0510_solid",
+    "vertices": 8960,
+    "triangles": 4476,
+    "bytes": 456936
+   },
+   {
+    "name": "Keep8_District_0513_print",
+    "vertices": 2256,
+    "triangles": 1128,
+    "bytes": 115056
+   },
+   {
+    "name": "Keep8_District_0534_solid",
+    "vertices": 1416,
+    "triangles": 692,
+    "bytes": 72120
+   },
+   {
+    "name": "Keep8_District_0536_glass",
+    "vertices": 16,
+    "triangles": 8,
+    "bytes": 816
+   },
+   {
+    "name": "Keep8_District_0594_glass",
+    "vertices": 56,
+    "triangles": 28,
+    "bytes": 2856
+   },
+   {
+    "name": "Keep8_District_0605_solid",
+    "vertices": 12184,
+    "triangles": 6092,
+    "bytes": 621384
+   },
+   {
+    "name": "Apron8Avenue_solid",
+    "vertices": 5803,
+    "triangles": 2134,
+    "bytes": 291348
+   },
+   {
+    "name": "Apron8Lane_solid",
+    "vertices": 908,
+    "triangles": 321,
+    "bytes": 45510
+   },
+   {
+    "name": "Apron8Link_solid",
+    "vertices": 3998,
+    "triangles": 1445,
+    "bytes": 200574
+   },
+   {
+    "name": "Street8EastCross_front",
+    "vertices": 1464,
+    "triangles": 732,
+    "bytes": 74664
+   },
+   {
+    "name": "Street8EastN_front",
+    "vertices": 1028,
+    "triangles": 514,
+    "bytes": 52428
+   },
+   {
+    "name": "Street8EastS_front",
+    "vertices": 500,
+    "triangles": 250,
+    "bytes": 25500
+   },
+   {
+    "name": "Street8Gate_front",
+    "vertices": 2408,
+    "triangles": 1204,
+    "bytes": 122808
+   },
+   {
+    "name": "Street8GateN_front",
+    "vertices": 224,
+    "triangles": 112,
+    "bytes": 11424
+   },
+   {
+    "name": "Street8Junk_front",
+    "vertices": 2200,
+    "triangles": 1100,
+    "bytes": 112200
+   },
+   {
+    "name": "Street8WestCross_front",
+    "vertices": 516,
+    "triangles": 258,
+    "bytes": 26316
+   },
+   {
+    "name": "Street8WestN_front",
+    "vertices": 1220,
+    "triangles": 610,
+    "bytes": 62220
+   },
+   {
+    "name": "Street8WestS_front",
+    "vertices": 932,
+    "triangles": 466,
+    "bytes": 47532
+   },
+   {
+    "name": "ReflectedPrint",
+    "vertices": 9908,
+    "triangles": 4954,
+    "bytes": 663836,
+    "material": "reflection"
+   },
+   {
+    "name": "FrontWet8",
+    "vertices": 1668,
+    "triangles": 834,
+    "bytes": 111756,
+    "material": "reflection"
+   }
+  ],
+  "add": 13,
+  "replace": 84,
+  "oldReflectionTriangles": 6214,
+  "wetDelta": -426
+ }
+}
