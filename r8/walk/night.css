@@ -1,6 +1,6 @@
 *{box-sizing:border-box}
 :root{color-scheme:dark;--ice:#a9f5ff;--line:#c4eeff49;--glass:#06111ed9;--safe:max(22px,env(safe-area-inset-bottom));font:14px system-ui,"Yu Gothic UI",sans-serif;color:#f3faff}
-body{margin:0;background:#081420;-webkit-tap-highlight-color:transparent;user-select:none}body,canvas,#hud{position:fixed;inset:0;height:100%;width:100%;overflow:hidden}canvas{outline:none;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}#hud{pointer-events:none;background:linear-gradient(#0106128a,transparent 16%,transparent 70%,#000914be)}
+body{margin:0;background:#081420;-webkit-tap-highlight-color:transparent;user-select:none}body,canvas,#hud{position:fixed;inset:0;height:100%;width:100%;overflow:hidden}canvas{outline:none;touch-action:none;cursor:crosshair}canvas[data-look=drag]{cursor:grab}canvas[data-look=drag]:active{cursor:grabbing}#hud{pointer-events:none;background:linear-gradient(#0106128a,transparent 16%,transparent 70%,#000914be)}
 [hidden]{display:none!important}button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;color:inherit;font:inherit;font-size:12px;letter-spacing:.025em;border:1px solid var(--line);border-radius:30px;padding:9px 14px;background:var(--glass);pointer-events:auto;white-space:nowrap;transition:color .15s,background .15s}button:hover,button:focus-visible{border-color:var(--ice);color:var(--ice)}button[aria-pressed=true],button[aria-current=true]{background:var(--ice);border-color:transparent;color:#03171d}button svg{display:block}
 h1,h2,h3,p{margin:0}h1{font-size:clamp(17px,2.1vw,23px);letter-spacing:.13em;font-weight:600;line-height:1.4}h1 span{font-size:60%;font-weight:450;letter-spacing:.17em;border-left:1px solid #ddf3ff77;margin-left:12px;padding-left:12px}#identity{display:flex;align-items:center;gap:12px;text-shadow:0 1px 6px #000}#identity svg{color:var(--ice);filter:drop-shadow(0 1px 4px #000)}.small{font-size:9px;color:var(--ice);letter-spacing:.21em}
 header,#lower,.roadline{display:flex;justify-content:space-between;align-items:center;gap:12px}header{padding:max(22px,env(safe-area-inset-top)) 3vw 0}#controls{display:flex;gap:6px;align-items:center}#hide{width:38px;height:38px;padding:0}#bars{display:flex;align-items:center;gap:2px;height:12px}#bars b{width:2px;height:6px;background:currentColor;border-radius:2px}#bars b:nth-child(2){height:13px}#bars b:nth-child(3){height:9px}#bars b:last-child{height:4px}
@@ -11,7 +11,7 @@ footer{position:absolute;bottom:var(--safe);left:3vw;right:3vw;max-width:1000px;
 #corners8 button:hover,#corners8 button:focus-visible{background:#654122;border-color:#ffdb9a}
 #loading{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(ellipse at 50% 32%,#1b3751,#081527 55%,#02101d);text-align:center}#loading strong{font-size:24px;letter-spacing:.35em;text-indent:.35em}#loading .flake{color:var(--ice);font-size:33px}#loading span{font-size:12px;color:#cde3f2;white-space:pre-line;max-width:90vw}progress{width:min(240px,72vw);height:3px;border:none;margin:10px 0;accent-color:var(--ice)}progress::-webkit-progress-bar{background:#d7e4ff33}progress::-webkit-progress-value{background:var(--ice)}
 #pad{display:none;position:fixed;left:22px;bottom:calc(var(--safe) + 105px);background:#00132042;width:96px;height:96px;border-radius:50%;border:1px solid #f4ffff70;touch-action:none;place-items:center}#cursor{width:36px;height:36px;border-radius:50%;background:#dcffff88;border:1px solid #e3ffff9a}
-@media(pointer:coarse){body.ready:not(.clean) #pad{display:grid}#tip{font-size:0}#tip:after{font-size:10px;content:"左の丸で移動 ／ ドラッグで見回す"}}
+body.ready.touch-input:not(.clean) #pad{display:grid}.touch-input #key-note{display:none}
 @media(max-width:680px){header{gap:5px;padding-inline:14px}#identity svg,#identity .small,h1 span,#hide{display:none}#audio span{display:none}#audio{height:37px}#lower{gap:4px;flex-wrap:wrap}#tip{display:none}footer{max-width:none;left:14px;right:14px}#stops button{height:38px;min-width:86px;padding:8px;gap:6px}#stops{mask-image:linear-gradient(90deg,#000 95%,transparent)}.roadline{font-size:9px}#about{padding:22px}}@media(max-height:480px){header{padding-top:8px}.small,.roadline,#tip{display:none}footer{bottom:8px}#pad{width:74px;height:74px;bottom:88px}#stops button{height:32px}}
 /* Keep every label readable over the densest signs. */
 #data-badge{font-size:clamp(12px,1.5vw,14px);color:#e0ecfa;line-height:1.7;max-width:90vw;margin-top:14px;padding:17px 22px;border:1px solid #88b2cc61;border-radius:12px;background:#061322ab}
@@ -128,7 +128,7 @@ body:has(#journey:not([hidden])) #station-hint{display:none}
 }
 @media(max-width:351px){#areas button{font-size:10.5px;padding-inline:4px}}
 #jump{display:none;position:fixed;right:22px;bottom:calc(var(--safe) + 158px);color:#e6fbff;background:#041c33c9;border:1px solid #dff7ffc9;font-size:12px;gap:3px;flex-direction:column;width:64px;height:64px;border-radius:50%;touch-action:manipulation}
-@media(pointer:coarse){body.ready:not(.clean) #jump{display:flex}}
+body.ready.touch-input:not(.clean) #jump{display:flex}
 @media(max-height:480px){
  #jump{width:54px;height:54px;bottom:114px;right:19px;font-size:11px}
  body:has(#journey:not([hidden])) #jump{right:calc(42px + 158px)}
@@ -201,4 +201,12 @@ body:has(#journey:not([hidden])) #station-hint{display:none}
  #cursor{width:28px;height:28px}
  #journey svg{display:none}
  #journey>div{display:flex;align-items:center;gap:6px}
+}
+
+/* The hint never intercepts a click or a two-finger gesture. */
+#look-note{color:var(--ice)}
+#street[data-look=drag]~#hud #look-note{color:#ffdbab}
+@media(max-width:1000px),(max-height:480px){
+ body:not(.touch-input) #tip{display:block;position:absolute;bottom:calc(100% + 9px);left:50%;transform:translateX(-50%);width:max-content;max-width:95%;padding:5px 12px;background:#03111fdb;border:1px solid var(--line);border-radius:16px;font-size:12px;text-align:center}
+ #key-note{display:none}
 }

@@ -5,10 +5,10 @@
 <meta name="theme-color" content="#06111e">
 <title>雪降る秋葉原 ／ 電気街口から　r8 ｜ AIとつくった冬の夜</title>
 <link rel="icon" href="../crystal.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./night.css">
+<link rel="stylesheet" href="./night.css?fps=1">
 </head>
 <body>
-<canvas id="street" aria-label="街を歩く。画面のドラッグで見回す。" tabindex="0"></canvas>
+<canvas id="street" aria-label="街を歩く。PCは景色をクリックしてマウスで見回す。Escで解除。タッチはドラッグ。" tabindex="0"></canvas>
 <div id="loading" role="status"><div class="flake">✳</div><strong>雪降る秋葉原</strong><progress max="100" value="5" aria-label="読み込み"></progress><span>街区を読み込んでいます</span>
 <aside id="data-badge">
 <b>AIとつくった冬の街　／　秋葉原駅西側</b>
@@ -44,23 +44,23 @@
 <div id="station-hint" hidden>改札を抜けて右へ。点字ブロックに沿って左へ曲がり、階段を上るとホームです。</div>
 <div class="roadline"><div id="areas" aria-label="見どころの切り替え"><button id="city-tab" aria-pressed="true" aria-controls="stops">街を歩く</button><button id="terminal-tab" aria-pressed="false" aria-controls="stops">駅と店内</button><button id="junk-tab" hidden aria-pressed="false" aria-controls="stops">ジャンク通り</button><button id="shops-tab" hidden aria-pressed="false" aria-controls="stops">お店巡り</button></div><div></div><span id="location"></span></div>
 <nav id="stops" aria-label="見どころ"></nav>
-<div id="lower"><span id="tip">W A S D　移動　／　Space　ジャンプ　／　ドラッグ　見回す</span><button id="credits" title="データの出典を表示">© OpenStreetMap contributors　／　3D都市モデル 千代田区 加工</button></div>
+<div id="lower"><span id="tip"><span id="key-note">W A S D　移動　／　Space　ジャンプ　／　</span><span id="look-note" role="status" aria-live="polite">景色をクリックしてマウスで見回す</span></span><button id="credits" title="データの出典を表示">© OpenStreetMap contributors　／　3D都市モデル 千代田区 加工</button></div>
 </footer>
 </section>
 <button id="jump" type="button" aria-label="ジャンプ"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17h14M10 13V3M5 8l5-5 5 5"/></svg>跳ぶ</button>
 <div id="pad" aria-label="移動スティック"><div id="cursor"></div></div><button id="show" hidden aria-label="案内を表示">表示</button>
 <dialog id="about"><form method="dialog"><button aria-label="閉じる">×</button></form>
 <div class="small">街区案内</div><h2>冬の秋葉原を歩く</h2>
-<p>左右にドラッグして周囲を見回せます。画面下の地名で別の場所へ移動できます。移動の途中で音を聴きたいときは、音量メーターのボタンを押します。C キーまたは「群衆」で人混みの量を変えられます。</p>
+<p>PCでは景色を一度クリックし、ボタンを離したままマウスで見回します。Escで解除するとメニューが使えます。再開は景色をもう一度クリック。マウスの固定が許可されない環境ではドラッグで見回せます。画面下の地名で別の場所へ移動できます。移動の途中で音を聴きたいときは、音量メーターのボタンを押します。C キーまたは「群衆」で人混みの量を変えられます。</p>
 <section id="street8" hidden>
 <h3>AIとつくった電気街　／　r8</h3>
 <p>街角を選ぶか、B キーで次の場所へ。Shift と B で一つ戻ります。ガラス越しの飾り窓や階段は展示です。これまでの17店に入れます。</p>
 <div id="corners8"></div></section>
-<p id="loop-help" hidden>「ジャンク通り」で北の街区を選びます。J で入口に移動。「入口から一周」で入口から自動で歩き、ドラッグで見回せます。「一時停止」で止まり、移動キーやスティックで自由に歩けます。</p>
+<p id="loop-help" hidden>「ジャンク通り」で北の街区を選びます。J で入口に移動。「入口から一周」で入口から自動で歩きながら周囲を見回せます。「一時停止」で止まり、移動キーやスティックで自由に歩けます。</p>
 <p>「駅と店内」から改札やホームへ。駅の出現地点では振り返って改札を通り、右に進みます。点字ブロックに沿って左へ曲がり、階段を上ってください。列車は約1分に1本。ホームで8秒間停車して発車します。乗車はできません。</p>
 <p>「お店巡り」では、メイドカフェ、中古パソコン、ディスカウント店へ移動できます。右上で音を入れ、店内ごとの音楽やホームを離れる車輪の音に耳を傾けてください。</p>
 <p>数字の 1〜9 は街の見どころ、0 は改札前です。角括弧のキーで前後の視点を選べます。</p>
-<p>キーボードでは W A S D または矢印で移動、Space でジャンプ。ダブルクリックで視点を固定し、Esc で解除。H で案内を隠し、R で最初の場所に戻れます。タッチ操作では左の丸で移動、右の「跳ぶ」でジャンプします。</p>
+<p>キーボードでは W A S D または矢印で移動、Space でジャンプ。H で案内を隠し、R で最初の場所に戻れます。タッチ操作では左の丸で移動、景色をドラッグして見回し、右の「跳ぶ」でジャンプします。</p>
 <p>街並みを実際の地理データに重ねた創作風景です。現地の道案内にはご利用いただけません。</p>
 <h3>地理データと加工</h3><div id="sources"></div>
 <p id="osm"><a href="https://www.openstreetmap.org/copyright" rel="noreferrer noopener" target="_blank">© OpenStreetMap contributors<br>openstreetmap.org/copyright</a><br><a href="../sources/osm.zip" download>ODbL 1.0　派生データと加工手順（ZIP）</a></p>
@@ -94,7 +94,7 @@
  canvas.addEventListener('webglcontextlost',() => {
   failed('3Dの描画が止まりました。\nほかのタブを閉じてから再試行してください。');
  });
- import('./walk.js').then(module => module.main()).catch(error => {
+ import('./walk.js?fps=1').then(module => module.main()).catch(error => {
   console.error(error);
   failed('街区を読み込めませんでした。\n通信を確認して再試行するか、入口の画像や動画をご覧ください。');
  });

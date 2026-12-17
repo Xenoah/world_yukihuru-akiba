@@ -64,43 +64,110 @@ export function hop(p,ground,dt,start){
  p.lift=y;p.velocity=v;
 }
 export function controls(canvas,world,player,ground,go,buttons){
- let drag=false,lastX=0,lastY=0,keys=new Set(),padX=0,padY=0;
  const q=id=>document.querySelector(id),stick=q('#pad'),cursor=q('#cursor'),dialog=q('#about');
- let jump=false;
- const clear=()=>{jump=false;keys.clear();padX=padY=0;cursor.style.transform='';drag=false};
+ const keys=new Set(),note=q('#look-note');
+ let drag=null,pad=null,padX=0,padY=0,jump=false;
+ let touchMode=matchMedia('(pointer:coarse)').matches;
+ let pending=false,locked=false,denied=typeof canvas.requestPointerLock!=='function';
+ function feedback(){
+  document.body.classList.toggle('touch-input',touchMode);
+  const mode=touchMode?'touch':locked?'locked':pending?'waiting':denied?'drag':'ready';
+  canvas.dataset.look=mode;
+  note.textContent={
+   touch:'左の丸で移動 ／ ドラッグで見回す',
+   ready:'景色をクリックしてマウスで見回す',
+   waiting:'マウス操作を開始中…',
+   locked:'マウスで見回す ／ Esc で解除',
+   drag:'マウスを固定できません。ドラッグで見回せます'
+  }[mode];
+ }
+ feedback();
+ function resetStick(){pad=null;padX=padY=0;cursor.style.transform=''}
+ function clear(){
+  jump=false;keys.clear();
+  if(drag&&canvas.hasPointerCapture(drag.id))canvas.releasePointerCapture(drag.id);
+  if(pad!==null&&stick.hasPointerCapture(pad))stick.releasePointerCapture(pad);
+  drag=null;resetStick();
+ }
+ // Never auto-recapture on focus. A request that resolves after blur is stale.
+ function release(){
+  clear();pending=locked=false;
+  if(document.pointerLockElement===canvas)document.exitPointerLock();
+  feedback();
+ }
  const ui=hidden=>{q('#hud').hidden=hidden;document.body.classList.toggle('clean',hidden);q('#show').hidden=!hidden};
  q('#hide').onclick=()=>ui(true);q('#show').onclick=()=>ui(false);
- function showHelp(){clear();document.exitPointerLock?.();dialog.showModal()}
+ function showHelp(){release();dialog.showModal()}
  q('#help').onclick=showHelp;q('#credits').onclick=showHelp;
  dialog.addEventListener('click',e=>{if(e.target===dialog&&e.offsetX<0)dialog.close()});
  const orient=(dx,dy,s)=>{player.yaw+=dx*s;player.pitch=Math.max(-1.46,Math.min(1.46,player.pitch-dy*s))};
- canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=e.pointerId;lastX=e.clientX;lastY=e.clientY};
- canvas.onpointermove=e=>{
-  if(document.pointerLockElement===canvas)return;
-  if(drag!==e.pointerId)return;
-  orient(e.clientX-lastX,e.clientY-lastY,e.pointerType==='touch'?.0052:.0037);
-  lastX=e.clientX;lastY=e.clientY;
+ function rejected(){
+  if(!pending)return;
+  pending=false;denied=true;feedback();
+ }
+ function captureMouse(){
+  if(pending||locked||dialog.open||!canvas.requestPointerLock)return;
+  canvas.focus({preventScroll:true});
+  pending=true;feedback();
+  // Older engines return void and only dispatch pointerlockerror.
+  try{canvas.requestPointerLock()?.catch(rejected)}catch{rejected()}
+ }
+ document.addEventListener('pointerlockerror',rejected);
+ document.addEventListener('pointerlockchange',()=>{
+  if(document.pointerLockElement!==canvas){release();return}
+  if(!pending||document.hidden||!document.hasFocus()||dialog.open){release();return}
+  pending=denied=false;locked=true;drag=null;feedback();
+ });
+ document.addEventListener('mousemove',e=>{
+  if(locked&&document.pointerLockElement===canvas)orient(e.movementX,e.movementY,.0018);
+ });
+ // Use the current physical input, even on laptops with touch screens.
+ document.addEventListener('pointerdown',e=>{
+  const touch=e.pointerType!=='mouse';
+  if(touch===touchMode)return;
+  touchMode=touch;release();
+ },true);
+ canvas.onpointerdown=e=>{
+  if(locked||pending||e.button!==0||drag)return;
+  if(!touchMode&&!denied){captureMouse();return}
+  canvas.setPointerCapture(e.pointerId);
+  drag={id:e.pointerId,x:e.clientX,y:e.clientY,distance:0};
  };
- canvas.onpointerup=canvas.onpointercancel=()=>drag=false;
- document.addEventListener('mousemove',e=>{if(document.pointerLockElement===canvas)orient(e.movementX,e.movementY,.0018)});
- canvas.ondblclick=e=>{try{canvas.requestPointerLock?.()?.catch(()=>{})}catch{}};
+ canvas.onpointermove=e=>{
+  if(drag?.id!==e.pointerId||locked)return;
+  const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+  drag.distance+=Math.abs(dx)+Math.abs(dy);
+  orient(dx,dy,e.pointerType==='touch'?.0052:.0037);
+  drag.x=e.clientX;drag.y=e.clientY;
+ };
+ canvas.onpointerup=e=>{
+  if(drag?.id!==e.pointerId)return;
+  // A deliberate click retries after a denial or the browser's Esc cooldown.
+  const retry=e.pointerType==='mouse'&&drag.distance<4;
+  drag=null;
+  if(retry)captureMouse();
+ };
+ canvas.onpointercancel=canvas.onlostpointercapture=e=>{if(drag?.id===e.pointerId)drag=null};
  function touch(e){
   let b=stick.getBoundingClientRect(),dx=(e.clientX-b.left-b.width/2)*2/b.width,dy=(e.clientY-b.top-b.height/2)*2/b.height;
   const fac=Math.max(1,Math.hypot(dx,dy));padX=dx/fac;padY=dy/fac;
   cursor.style.transform='translate('+padX*b.width*.32+'px,'+padY*b.height*.32+'px)';
  }
- stick.onpointerdown=e=>{stick.setPointerCapture(e.pointerId);touch(e)};
- stick.onpointermove=e=>{if(stick.hasPointerCapture(e.pointerId))touch(e)};
- stick.onpointerup=stick.onpointercancel=()=>{padX=padY=0;cursor.style.transform=''};
+ stick.onpointerdown=e=>{if(pad!==null)return;pad=e.pointerId;stick.setPointerCapture(pad);touch(e)};
+ stick.onpointermove=e=>{if(pad===e.pointerId)touch(e)};
+ stick.onpointerup=stick.onpointercancel=stick.onlostpointercapture=e=>{if(pad===e.pointerId)resetStick()};
  q('#jump').onclick=()=>{jump=true};
  window.addEventListener('keydown',e=>{
-  if(dialog.open||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(dialog.open)return;
+  if(e.code==='Escape'||e.code==='Tab'){release();return}
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
   if(e.code==='Space'){
    // Preserve space-to-activate for keyboard users tabbing through controls.
    if(e.target instanceof HTMLButtonElement&&e.target.matches(':focus-visible')&&e.target.dataset.keyboard==='1')return;
    e.preventDefault();if(!e.repeat)jump=true;return;
   }
-  keys.add(e.code);if(e.repeat)return;
+  if(e.repeat)return;
+  keys.add(e.code);
   if(e.code==='KeyR')go(0);
   if(e.code==='KeyJ'&&buttons[15])go(15);
   if(e.code==='KeyH')ui(!q('#hud').hidden);
@@ -116,8 +183,10 @@ export function controls(canvas,world,player,ground,go,buttons){
  });
  window.addEventListener('keyup',e=>{keys.delete(e.code);if(e.code==='Tab'&&e.target instanceof HTMLButtonElement)e.target.dataset.keyboard='1'});
  document.addEventListener('pointerdown',()=>{for(const el of document.querySelectorAll('[data-keyboard]'))delete el.dataset.keyboard},true);
- window.addEventListener('blur',clear);
- document.addEventListener('visibilitychange',clear);
+ window.addEventListener('blur',release);
+ window.addEventListener('pagehide',release);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)release()});
+ canvas.addEventListener('webglcontextlost',release);
  const held=(...names)=>Number(names.some(name=>keys.has(name)));
  return dt=>{
   const X=held('KeyD','ArrowRight')-held('KeyA','ArrowLeft')+padX,Y=held('KeyW','ArrowUp')-held('KeyS','ArrowDown')-padY;

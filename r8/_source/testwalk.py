@@ -2,11 +2,11 @@
 from playwright.sync_api import sync_playwright
 from pathlib import Path
 import json,os,time,math,sys,traceback
-from urllib.parse import urlparse
+from urllib.parse import urlparse,urljoin
 from PIL import Image,ImageStat
 base=os.environ.get('SITE','http://127.0.0.1:8581/world_yukihuru-akiba/r8/walk/')
 points=[[109,-18],[73,-6.7],[5,-22],[10,-6.4],[3,51],[16,42],[16,137],[-71.7,175.2]]
-root=Path(__file__).resolve().parent
+root=Path(os.environ.get('SHOTS','.')).resolve()
 t0=time.monotonic()
 def log(*args):print(round(time.monotonic()-t0,2),*args,flush=True)
 routes="""async input=>{
@@ -86,7 +86,7 @@ def off(p,touch=False):
     wait(p,'!soundProof().enabled && soundProof().rms<.0001')
 def finish(p,urls,errors):
     assert not errors,errors
-    assert all(url.startswith(base) or url.startswith(('data:','blob:')) for url in urls),[u for u in urls if not u.startswith(base)]
+    assert all(url.startswith(base) or url==urljoin(base,'../crystal.svg') or url.startswith(('data:','blob:')) for url in urls),[u for u in urls if not u.startswith(base)]
     p.close()
 def checkroutes(p):
     check=p.evaluate(routes,dict(points=points))
@@ -104,6 +104,39 @@ def fast(b):
     p.goto(base+'district.js')
     checkroutes(p)
     p.close()
+def checklook(p):
+    # Browser input only. No replacement for the Pointer Lock API or its events.
+    locked="document.pointerLockElement===document.querySelector('#street') && document.querySelector('#street').dataset.look==='locked'"
+    free="!document.pointerLockElement && document.querySelector('#street').dataset.look==='ready'"
+    p.evaluate("""()=>{ window.deltas=[];
+     document.addEventListener('mousemove',e=>{
+      if(document.pointerLockElement&&e.isTrusted)deltas.push([e.movementX,e.movementY,e.buttons])
+     }) }""")
+    p.mouse.click(405,230);wait(p,locked)
+    prior=origin(p);p.mouse.move(510,280)
+    wait(p,'Math.abs(districtProof.player.yaw-'+str(prior['yaw'])+')>.01')
+    delta=p.evaluate('deltas')
+    assert delta and all(row[2]==0 for row in delta),delta
+    log('native pointer lock, no buttons',delta,prior['yaw'],origin(p)['yaw'])
+    p.keyboard.down('w')
+    wait(p,'districtProof.player.y>'+str(prior['y']+.12))
+    p.keyboard.press('Escape');wait(p,free)
+    # Repeat from a still-held key must not restart walking after capture loss.
+    p.keyboard.down('w')
+    p.evaluate('afterExit=framesN');wait(p,'framesN>afterExit+1')
+    stopped=origin(p)
+    p.mouse.move(430,270)
+    p.evaluate('afterExit=framesN');wait(p,'framesN>afterExit+1')
+    assert all(stopped[k]==origin(p)[k] for k in ('x','y','yaw','pitch'))
+    p.keyboard.up('w')
+    p.mouse.click(425,255);wait(p,locked)
+    jump(p)
+    p.keyboard.press('b');wait(p,'districtProof.player.x===10')
+    p.keyboard.press('Shift+b');wait(p,'districtProof.player.x===5')
+    assert p.evaluate(locked)
+    p.keyboard.press('i');wait(p,"!document.pointerLockElement && document.querySelector('#about').open")
+    p.keyboard.press('Escape');wait(p,"!document.querySelector('#about').open")
+    log('Esc, held W reset, recapture, jump, B, help and menu OK')
 def desktop(b):
     p,urls,errors=startup(b,False)
     capture(p,'pc')
@@ -117,13 +150,12 @@ def desktop(b):
     jump(p)
     p.keyboard.down('w');wait(p,'districtProof.player.y>-21.3');p.keyboard.up('w')
     log('W position',origin(p))
-    y=origin(p)['yaw'];p.mouse.move(401,255);p.mouse.down();p.mouse.move(502,260);p.mouse.up()
-    wait(p,'districtProof.player.yaw>'+str(y+.31))
+    checklook(p)
     for v in [.5,0,1]:
         p.keyboard.press('c');wait(p,'r7Test.density==='+str(v))
         if v==0:wait(p,'!r7Test.actors.some(a=>a.alpha)')
         else:wait(p,'r7Test.actors.some(a=>a.alpha)')
-    log('density/drag OK')
+    log('density and mouse look OK')
     p.keyboard.press('j');wait(p,'districtProof.player.x===-57.49')
     p.locator('#loop-go').click();wait(p,'districtProof.player.y>81.7')
     p.locator('#loop-go').click();wait(p,"document.querySelector('#journey').dataset.state==='paused'")
@@ -159,6 +191,7 @@ def mobile(b):
     event('Start',(x,y));event('Move',(x,y-45));wait(p,'districtProof.player.y>-21.6')
     event('Start',(x,y-45),(210,306));event('Move',(x,y-45),(268,327));wait(p,'districtProof.player.yaw>.29')
     event('End')
+    assert p.evaluate("!document.pointerLockElement && document.querySelector('#street').dataset.look==='touch'")
     log('two touches',origin(p))
     tap(p,'#density');wait(p,"r7Test.density===.5")
     tap(p,'#help');tap(p,'#corners8 button:last-child');wait(p,'districtProof.player.x===-71.7')

@@ -3,7 +3,7 @@ import {district7} from './crowd7.js';
 import * as T from './vendor/three.module.min.js';
 import {railPose,walkerPose,buildingIndex,soundScene,trackFor} from './district.js';
 import * as gl from './city.glsl.js';
-import {collision,controls,guidedWalk} from './motion.js';
+import {collision,controls,guidedWalk} from './motion.js?fps=1';
 const q=id=>document.querySelector(id),canvas=q('#street');
 const search=new URLSearchParams(location.search),capture=search.has('still');
 const U=value=>({value}),V=(x=0,y=0)=>new T.Vector2(x,y);
